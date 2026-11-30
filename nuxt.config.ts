@@ -66,7 +66,10 @@ export default defineNuxtConfig({
     '/products/high-security-road-blocker-pas68': { redirect: { to: '/products/high-security-road-blocker', statusCode: 301 } },
     '/en/products/high-security-road-blocker-pas68': { redirect: { to: '/en/products/high-security-road-blocker', statusCode: 301 } },
     '/products/high-security-shallow-road-blocker-pas68': { redirect: { to: '/products/high-security-shallow-road-blocker', statusCode: 301 } },
-    '/en/products/high-security-shallow-road-blocker-pas68': { redirect: { to: '/en/products/high-security-shallow-road-blocker', statusCode: 301 } }
+    '/en/products/high-security-shallow-road-blocker-pas68': { redirect: { to: '/en/products/high-security-shallow-road-blocker', statusCode: 301 } },
+    // The steel press is rated 35 t, not 50 t (Bestolex brochure, 30 Nov 2026) → the old slug moves permanently.
+    '/products/steel-press-50t': { redirect: { to: '/products/steel-press-35t', statusCode: 301 } },
+    '/en/products/steel-press-50t': { redirect: { to: '/en/products/steel-press-35t', statusCode: 301 } }
   },
   modules: [
     '@nuxtjs/tailwindcss',

@@ -462,5 +462,159 @@
       "ar": "المصدر: جدول المواصفات في صفحة كل موديل. «غير مذكور في الكتالوج» تعني أن الكتالوج لا يذكر القيمة لهذا الموديل، لا أنها غير متاحة. وتصنيف اختبار التصادم يخص العرض المختبَر (3 م) والتأسيس المختبَر فقط.",
       "en": "Source: the specification table on each model’s own page. “Not listed in the catalogue” means the catalogue gives no figure for that model, not that it is unavailable. A crash-test rating covers only the tested width (3 m) and the tested foundation."
     }
+  },
+  "metal-balers": {
+    "title": {
+      "ar": "مقارنة مكبس الصلب 35 طن ومكبس المعادن 60 طن",
+      "en": "Steel Press 35T vs Metal Baler 60T"
+    },
+    "intro": {
+      "ar": "الموديلان مكبسان هيدروليكيان للخردة المعدنية بمحرك 22 كيلوواط، وينتجان بالة بالمقاس نفسه 150 × 600 × 500 مم، وتغذيتهما 240/415 فولت ثلاثي الطور 50 هرتز، وضمانهما سنة. وهذه الفروق بينهما كما في كتيّب كل منتج:",
+      "en": "Both are hydraulic scrap-metal balers with a 22 kW motor, the same 150 × 600 × 500 mm bale, a 240/415V 3-phase 50Hz supply and a 1-year warranty. These are the differences, as listed in each product's brochure:"
+    },
+    "columns": [
+      "steel-press-35t",
+      "metal-baler-60t"
+    ],
+    "columnLabels": [
+      {
+        "ar": "مكبس الصلب 35 طن",
+        "en": "Steel Press 35T"
+      },
+      {
+        "ar": "مكبس المعادن 60 طن",
+        "en": "Metal Baler 60T"
+      }
+    ],
+    "rows": [
+      {
+        "label": {
+          "ar": "قوة الضغط",
+          "en": "Pressing force"
+        },
+        "values": [
+          {
+            "ar": "35 طناً",
+            "en": "35 tons"
+          },
+          {
+            "ar": "60 طناً",
+            "en": "60 tons"
+          }
+        ]
+      },
+      {
+        "label": {
+          "ar": "مقاس صندوق الكبس",
+          "en": "Press box (L × W × H)"
+        },
+        "values": [
+          {
+            "ar": "1000 × 600 × 500 مم",
+            "en": "1000 × 600 × 500 mm"
+          },
+          {
+            "ar": "1075 × 600 × 500 مم",
+            "en": "1075 × 600 × 500 mm"
+          }
+        ]
+      },
+      {
+        "label": {
+          "ar": "وزن البالة",
+          "en": "Bale weight"
+        },
+        "values": [
+          {
+            "ar": "حتى 70 كجم (صلب)",
+            "en": "Up to 70 kg (steel)"
+          },
+          {
+            "ar": "حسب نوع الخامة",
+            "en": "Varies by material"
+          }
+        ]
+      },
+      {
+        "label": {
+          "ar": "زمن الدورة",
+          "en": "Cycle time"
+        },
+        "values": [
+          {
+            "ar": "75–90 ثانية",
+            "en": "75–90 s"
+          },
+          {
+            "ar": "80–100 ثانية",
+            "en": "80–100 s"
+          }
+        ]
+      },
+      {
+        "label": {
+          "ar": "أبعاد الماكينة",
+          "en": "Machine size (L × W × H)"
+        },
+        "values": [
+          {
+            "ar": "2872 × 1120 × 980 مم",
+            "en": "2872 × 1120 × 980 mm"
+          },
+          {
+            "ar": "3528 × 1296 × 1957 مم",
+            "en": "3528 × 1296 × 1957 mm"
+          }
+        ]
+      },
+      {
+        "label": {
+          "ar": "المواد",
+          "en": "Materials"
+        },
+        "values": [
+          {
+            "ar": "الصلب والنحاس والألومنيوم والفولاذ المقاوم للصدأ",
+            "en": "Steel, copper, aluminium, stainless steel"
+          },
+          {
+            "ar": "الخردة المعدنية",
+            "en": "Scrap metal"
+          }
+        ]
+      },
+      {
+        "label": {
+          "ar": "مناسب لـ",
+          "en": "Ideal for"
+        },
+        "values": [
+          {
+            "ar": "مصانع إعادة التدوير وشركات تصنيع الصلب",
+            "en": "Recycling plants, steel manufacturers"
+          },
+          {
+            "ar": "مصانع إعادة التدوير وساحات الخردة المعدنية",
+            "en": "Recycling plants, scrap metal yards"
+          }
+        ]
+      },
+      {
+        "label": {
+          "ar": "المنشأ",
+          "en": "Origin"
+        },
+        "values": [
+          {
+            "ar": "صناعة سعودية",
+            "en": "Saudi made"
+          },
+          {
+            "ar": "صناعة صينية",
+            "en": "Made in China"
+          }
+        ]
+      }
+    ]
   }
 }

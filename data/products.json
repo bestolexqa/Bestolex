@@ -661,59 +661,71 @@
         "brand": "SAB TECH"
       },
       {
-        "id": "steel-press-50t",
+        "id": "steel-press-35t",
         "name": {
-          "ar": "مكبس الحديد 50 طن",
-          "en": "Steel Press 50T"
+          "ar": "مكبس الصلب 35 طن",
+          "en": "Steel Press 35T"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/1.png",
         "description": {
-          "ar": "منتجنا مكبس الحديد 50 طن مناسب تماماً لمصانع إعادة التدوير وشركات تصنيع الصلب التي تهدف إلى معالجة المعادن المختلفة مثل الفولاذ والألومنيوم بكفاءة عالية. سواء في إعادة تدوير المعادن أو إنتاج الصلب، من خلال ضغط مواد النفايات في بالات كثيفة، يمكن للشركات تحقيق ربح كبير من خلال توفير تكاليف المساحة والنقل لتعزيز الربحية.\n\nمجهز بميزات متقدمة مثل هيكل الإطار القوي والأسطوانات الهيدروليكية القوية، يضمن مكبس الحديد التشغيل الفعال والموثوق حتى عند معالجة كميات كبيرة من النفايات المعدنية. يسمح نظامه الهيدروليكي بالتحكم الدقيق في عملية الضغط، مما يضمن كثافة البالات وتناسقها.",
-          "en": "Our Steel Press 50T is perfectly suited for recycling plants and steel manufacturing companies aiming to efficiently process various metals such as steel and aluminum. Whether in metal recycling or steel production, by compacting waste materials into dense bales, businesses can significantly profit by saving space and transportation costs to boost profitability.\n\nEquipped with advanced features such as a robust frame structure and powerful hydraulic cylinders, the Steel Press ensures efficient and reliable operation even when processing large volumes of metal waste. Its hydraulic system allows for precise control over the compression process, ensuring consistent bale density and uniformity."
+          "ar": "مكبس الصلب 35 طن مكبس هيدروليكي يضغط خردة الصلب والنحاس والألومنيوم والفولاذ المقاوم للصدأ في بالات كثيفة يصل وزنها إلى 70 كجم، فيحوّل الكميات الكبيرة من الحديد الطري إلى إيرادات ويوفّر في تكاليف النقل. يناسب مصانع إعادة التدوير وشركات تصنيع الصلب.\n\nيعتمد على هيكل إطار قوي مخصص للخدمة الشاقة والتشغيل الصناعي المستمر، وطاقة هيدروليكية بقوة ضغط 35 طناً، ومحرك 22 كيلوواط، ودورة كبس من 75 إلى 90 ثانية. ويتوفر أيضاً موديل جديد بقوة 60 طناً: مكبس المعادن 60 طن.",
+          "en": "The Steel Press 35T is a hydraulic press that compacts steel, copper, aluminium and stainless steel scrap into dense bales of up to 70 kg, turning high volumes of mild steel into revenue and saving on transport. It suits recycling plants and steel manufacturers.\n\nIt is built on a heavy-duty frame for continuous industrial operation, with 35 tons of hydraulic pressing force, a 22 kW motor and a 75–90 second cycle. A new 60-ton model is also available: the Metal Baler 60T."
         },
         "stats": {
           "ar": [
             {
               "label": "قوة الضغط",
-              "value": "50 طناً"
+              "value": "35 طناً"
             },
             {
-              "label": "قدرة المحرك",
-              "value": "22 كيلوواط"
+              "label": "أقصى وزن للبالة",
+              "value": "70 كجم"
             },
             {
               "label": "زمن الدورة",
               "value": "75 - 90 ثانية"
+            },
+            {
+              "label": "قوة المحرك",
+              "value": "22 كيلوواط"
             }
           ],
           "en": [
             {
-              "label": "Compaction Force",
-              "value": "50 Tons"
+              "label": "Pressing Force",
+              "value": "35 Tons"
             },
             {
-              "label": "Motor Power",
-              "value": "22 kW"
+              "label": "Max. Bale Weight",
+              "value": "70 kg"
             },
             {
               "label": "Cycle Time",
               "value": "75 - 90 sec"
+            },
+            {
+              "label": "Motor Power",
+              "value": "22 kW"
             }
           ]
         },
         "features": {
           "ar": [
             "هيكل إطار قوي مخصص للخدمة الشاقة والاستخدام الصناعي المستمر",
-            "طاقة هيدروليكية عالية لتحقيق ضغط كثيف بقوة 50 طن",
-            "سهولة تامة في التحميل، التركيب، والتشغيل",
-            "خدمة ما بعد البيع والدعم الفني الميداني مع توفر كافة قطع الغيار",
+            "طاقة هيدروليكية عالية لتحقيق ضغط كثيف بقوة 35 طناً",
+            "يحقق عائداً مرتفعاً على الاستثمار",
+            "يتوفر أيضاً موديل جديد بقوة 60 طناً (مكبس المعادن 60 طن)",
+            "سهولة تامة في التحميل والتركيب والتشغيل",
+            "خدمة ما بعد البيع وتوفر عقود الصيانة",
             "ضمان لمدة سنة واحدة من المصنع"
           ],
           "en": [
-            "Heavy duty frame structure designed for continuous industrial operation",
-            "High hydraulic power for dense compaction with 50-ton pressing force",
+            "Heavy-duty frame structure designed for continuous industrial operation",
+            "High hydraulic power for dense compaction with 35-ton pressing force",
+            "Delivers a high return on investment",
+            "New 60-ton model also available (Metal Baler 60T)",
             "Easy to load, install and operate with user-friendly controls",
-            "Reliable after-sales service and technical field support with available spare parts",
+            "After-sales service and maintenance contracts available",
             "1-year comprehensive factory warranty"
           ]
         },
@@ -756,8 +768,8 @@
           {
             "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-hydraulic-gauge.png",
             "label": {
-              "ar": "مقياس زيت هيدروليكي",
-              "en": "Hydraulic Gauge"
+              "ar": "مؤشر مستوى الزيت",
+              "en": "Oil Level Gauge"
             }
           },
           {
@@ -779,7 +791,7 @@
           "ar": [
             {
               "label": "قوة الضغط",
-              "value": "50 طناً"
+              "value": "35 طناً"
             },
             {
               "label": "مقاس صندوق البالة",
@@ -791,7 +803,7 @@
             },
             {
               "label": "وزن البالة",
-              "value": "يصل إلى 70 كجم كحد أقصى (فولاذ / حديد)"
+              "value": "حتى 70 كجم (صلب)"
             },
             {
               "label": "زمن الدورة",
@@ -803,17 +815,25 @@
             },
             {
               "label": "قوة المحرك",
-              "value": "22.0 كيلوواط (29.5 حصان)"
+              "value": "22 كيلوواط"
             },
             {
               "label": "التغذية الكهربائية",
               "value": "240/415 فولت، ثلاثي الطور، 50 هرتز"
+            },
+            {
+              "label": "الضمان",
+              "value": "سنة واحدة"
+            },
+            {
+              "label": "المنشأ",
+              "value": "صناعة سعودية"
             }
           ],
           "en": [
             {
               "label": "Pressing Force",
-              "value": "50 Tons"
+              "value": "35 Tons"
             },
             {
               "label": "Press Box Size",
@@ -825,7 +845,7 @@
             },
             {
               "label": "Bale Weight",
-              "value": "Up to 70 kg max. (Steel)"
+              "value": "Up to 70 kg (steel)"
             },
             {
               "label": "Cycle Time",
@@ -837,11 +857,19 @@
             },
             {
               "label": "Motor Power",
-              "value": "22.0 kW (29.5 HP)"
+              "value": "22 kW"
             },
             {
               "label": "Electrical Supply",
               "value": "240/415V, 3-Phase, 50Hz"
+            },
+            {
+              "label": "Warranty",
+              "value": "1 year"
+            },
+            {
+              "label": "Origin",
+              "value": "Saudi made"
             }
           ]
         },
@@ -854,28 +882,28 @@
         "cardImage": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/1.png",
         "seo": {
           "title": {
-            "en": "Steel Press 50T for Metal Scrap in Qatar",
-            "ar": "مكبس حديد 50 طناً للخردة المعدنية في قطر"
+            "en": "Steel Press 35T for Metal Scrap in Qatar",
+            "ar": "مكبس الصلب 35 طن للخردة المعدنية في قطر"
           },
           "description": {
-            "ar": "مكبس حديد بقوة 50 طناً لخردة الفولاذ والحديد والألومنيوم، بدورة 75–90 ثانية وبالات حتى 70 كجم، لمصانع التدوير والحديد في قطر. اطلب عرض سعر من بيستوليكس.",
-            "en": "50-ton steel press for steel, iron and aluminium scrap, with a 75–90 second cycle and bales of up to 70 kg, for recycling plants in Qatar. Get a quote."
+            "ar": "مكبس صلب بقوة 35 طناً لخردة الصلب والنحاس والألومنيوم والستانلس، ببالات حتى 70 كجم ودورة 75–90 ثانية، لمصانع التدوير في قطر. اطلب عرض سعر.",
+            "en": "35-ton steel press for steel, copper, aluminium and stainless scrap, with bales up to 70 kg and a 75–90 s cycle, for recycling plants in Qatar. Get a quote."
           }
         },
         "brand": "SAB TECH",
         "summary": {
-          "ar": "مكبس هيدروليكي بقوة 50 طناً يضغط خردة الفولاذ والحديد والألومنيوم في بالات كثيفة يصل وزنها إلى 70 كجم، فيوفر مساحة التخزين ويسهّل النقل وإعادة التدوير. مناسب لمصانع إعادة التدوير ومنشآت الصلب في قطر، وتورّده بيستوليكس، الوكيل الحصري لمنتجات ساب تك في قطر.",
-          "en": "A 50-tonne hydraulic press that compresses steel, iron and aluminium scrap into dense bales of up to 70 kg, saving storage space and making transport and recycling easier. Suited to recycling plants and steel facilities in Qatar; supplied by Bestolex, the exclusive SAB TECH agent in Qatar."
+          "ar": "مكبس هيدروليكي بقوة 35 طناً يضغط خردة الصلب والنحاس والألومنيوم والفولاذ المقاوم للصدأ في بالات كثيفة يصل وزنها إلى 70 كجم، فيحوّل الكميات الكبيرة من الحديد الطري إلى إيرادات ويوفر في النقل. ويتوفر أيضاً موديل جديد بقوة 60 طناً. مناسب لمصانع إعادة التدوير وشركات تصنيع الصلب في قطر، وتورّده بيستوليكس، الوكيل الحصري لمنتجات ساب تك في قطر.",
+          "en": "A 35-tonne hydraulic press that compacts steel, copper, aluminium and stainless steel scrap into dense bales of up to 70 kg, turning high volumes of mild steel into revenue and saving on transport. A new 60-tonne model is also available. Suited to recycling plants and steel manufacturers in Qatar; supplied by Bestolex, the exclusive SAB TECH agent in Qatar."
         },
         "faq": {
           "ar": [
             {
-              "q": "ما المعادن التي يكبسها المكبس؟",
-              "a": "الفولاذ والحديد والألومنيوم."
+              "q": "ما المعادن التي يكبسها مكبس الصلب 35 طن؟",
+              "a": "الصلب والنحاس والألومنيوم والفولاذ المقاوم للصدأ."
             },
             {
               "q": "ما مقاس البالة ووزنها؟",
-              "a": "مقاس البالة 150 × 600 × 500 مم، ووزنها حتى 70 كجم من الفولاذ أو الحديد، ومقاس صندوق الكبس 1000 × 600 × 500 مم."
+              "a": "مقاس البالة 150 × 600 × 500 مم، ووزنها حتى 70 كجم من الصلب، ومقاس صندوق الكبس 1000 × 600 × 500 مم."
             },
             {
               "q": "كم تستغرق دورة الكبس؟",
@@ -883,21 +911,25 @@
             },
             {
               "q": "ما قدرة المحرك وأبعاد الماكينة؟",
-              "a": "المحرك 22 كيلوواط، والماكينة 2872 × 1120 × 980 مم (طول × عرض × ارتفاع)."
+              "a": "المحرك 22 كيلوواط على تغذية 240/415 فولت ثلاثية الطور 50 هرتز، والماكينة 2872 × 1120 × 980 مم (طول × عرض × ارتفاع)."
             },
             {
-              "q": "ما الذي تتولاه بيستوليكس في قطر عند توريد «مكبس الحديد 50 طن»؟",
-              "a": "نعم. التغذية الكهربائية (240/415 فولت، ثلاثي الطور، 50 هرتز) وقوة الضغط (50 طناً) — هذه هي الأرقام التي نثبّتها في المعاينة قبل إصدار العرض الفني. ونعاين الموقع أولاً: مساحة الوضع وارتفاع السقف ومصدر الكهرباء ومسار إخراج البالات أو الحاوية. ثم نورّد الوحدة ونركّبها ونوصّلها كهربائياً، ونشغّلها ونسلّمها بعد دورة ضغط كاملة، وندرّب المشغلين على التلقيم والربط والإخراج الآمن. وتستمر بعد التسليم الصيانة الوقائية والتصحيحية وقطع الغيار الأصلية، ويشمل المنتج ضماناً لمدة سنة."
+              "q": "ما الفرق بينه وبين مكبس المعادن 60 طن؟",
+              "a": "مكبس المعادن 60 طن موديل جديد بقوة كبس 60 طناً، وصندوق كبس 1075 × 600 × 500 مم، ودورة 80–100 ثانية، وماكينة أكبر (3528 × 1296 × 1957 مم). والبالة في الموديلين بالمقاس نفسه 150 × 600 × 500 مم، والمحرك 22 كيلوواط."
+            },
+            {
+              "q": "ما الذي تتولاه بيستوليكس في قطر عند توريد مكبس الصلب 35 طن؟",
+              "a": "نعاين الموقع أولاً: مساحة الوضع وارتفاع السقف ومصدر الكهرباء ومسار إخراج البالات، ونثبّت في المعاينة التغذية الكهربائية (240/415 فولت، ثلاثي الطور، 50 هرتز) قبل إصدار العرض الفني. ثم نورّد الوحدة ونركّبها ونوصّلها كهربائياً، ونشغّلها ونسلّمها بعد دورة ضغط كاملة، وندرّب المشغلين على التلقيم والربط والإخراج الآمن للبالة. وبعد التسليم نوفّر الصيانة الوقائية والتصحيحية وقطع الغيار الأصلية، ويشمل المنتج ضماناً لمدة سنة. وتتوفر عقود صيانة."
             }
           ],
           "en": [
             {
-              "q": "Which metals can it press?",
-              "a": "Steel, iron and aluminium."
+              "q": "Which metals does the Steel Press 35T press?",
+              "a": "Steel, copper, aluminium and stainless steel."
             },
             {
               "q": "What size and weight are the bales?",
-              "a": "Bales measure 150 × 600 × 500 mm and weigh up to 70 kg of steel or iron; the baling chamber is 1,000 × 600 × 500 mm."
+              "a": "Bales measure 150 × 600 × 500 mm and weigh up to 70 kg of steel; the press box is 1,000 × 600 × 500 mm."
             },
             {
               "q": "How long is the pressing cycle?",
@@ -905,14 +937,273 @@
             },
             {
               "q": "What are the motor power and machine size?",
-              "a": "A 22 kW motor, and the machine measures 2,872 × 1,120 × 980 mm (L × W × H)."
+              "a": "A 22 kW motor on a 240/415V, 3-phase, 50Hz supply, and the machine measures 2,872 × 1,120 × 980 mm (L × W × H)."
             },
             {
-              "q": "What does Bestolex handle in Qatar when supplying the Steel Press 50T?",
-              "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the pressing force (50 Tons) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
+              "q": "How does it differ from the Metal Baler 60T?",
+              "a": "The Metal Baler 60T is a new model with 60 tons of pressing force, a 1,075 × 600 × 500 mm press box, an 80–100 second cycle and a larger machine (3,528 × 1,296 × 1,957 mm). Both models make the same 150 × 600 × 500 mm bale and use a 22 kW motor."
+            },
+            {
+              "q": "What does Bestolex handle in Qatar when supplying the Steel Press 35T?",
+              "a": "We survey the site first: floor space, ceiling height, power supply and the route out for bales, and the survey fixes the electrical supply (240/415V, 3-phase, 50Hz) before the technical proposal is issued. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe bale discharge. After handover we provide preventive and corrective maintenance and genuine spare parts, and the product carries a 1-year warranty. Maintenance contracts are available."
             }
           ]
-        }
+        },
+        "comparisonGroup": "metal-balers"
+      },
+      {
+        "id": "metal-baler-60t",
+        "name": {
+          "ar": "مكبس المعادن 60 طن",
+          "en": "Metal Baler 60T"
+        },
+        "coverImage": "/products/metal-baler-60t/1.webp",
+        "description": {
+          "ar": "مكبس المعادن 60 طن (الموديل MB60T) مكبس هيدروليكي يكبس الخردة المعدنية في بالات كثيفة لتسهيل المناولة والتخزين والنقل. تبلغ قوة الكبس 60 طناً، ومقاس صندوق الكبس 1075 × 600 × 500 مم، وينتج بالات بمقاس 150 × 600 × 500 مم يختلف وزنها حسب نوع الخامة المكبوسة.\n\nيعمل بمحرك 22 كيلوواط ودورة كبس من 80 إلى 100 ثانية، ويناسب مصانع إعادة التدوير وساحات الخردة المعدنية. وتتولى بيستوليكس في قطر خدمة ما بعد البيع وقطع الغيار.",
+          "en": "The Metal Baler 60T (model MB60T) is a hydraulic baler that compacts scrap metal into dense bales to make handling, storage and transport easier. It delivers 60 tons of pressing force from a 1,075 × 600 × 500 mm press box and forms 150 × 600 × 500 mm bales whose weight varies with the material pressed.\n\nIt runs on a 22 kW motor with an 80–100 second cycle and suits recycling plants and scrap metal yards. Bestolex provides after-sales service and spare parts in Qatar."
+        },
+        "stats": {
+          "ar": [
+            {
+              "label": "قوة الكبس",
+              "value": "60 طناً"
+            },
+            {
+              "label": "قدرة المحرك",
+              "value": "22 كيلوواط"
+            },
+            {
+              "label": "زمن الدورة",
+              "value": "80 - 100 ثانية"
+            },
+            {
+              "label": "طول صندوق الكبس",
+              "value": "1075 مم"
+            }
+          ],
+          "en": [
+            {
+              "label": "Pressing Force",
+              "value": "60 Tons"
+            },
+            {
+              "label": "Motor Power",
+              "value": "22 kW"
+            },
+            {
+              "label": "Cycle Time",
+              "value": "80 - 100 sec"
+            },
+            {
+              "label": "Press Box Length",
+              "value": "1075 mm"
+            }
+          ]
+        },
+        "features": {
+          "ar": [
+            "مكبس هيدروليكي يكبس الخردة المعدنية في بالات كثيفة",
+            "قوة كبس تبلغ 60 طناً",
+            "البالات الكثيفة تسهّل المناولة والتخزين والنقل",
+            "صندوق كبس بمقاس 1075 × 600 × 500 مم",
+            "وزن البالة يختلف حسب نوع الخامة المكبوسة",
+            "خدمة ما بعد البيع وقطع الغيار من بيستوليكس في قطر"
+          ],
+          "en": [
+            "Hydraulic baler that compacts scrap metal into dense bales",
+            "60-ton pressing force",
+            "Dense bales make handling, storage and transport easier",
+            "Press box of 1075 × 600 × 500 mm",
+            "Bale weight varies with the material pressed",
+            "After-sales service and spare parts from Bestolex in Qatar"
+          ]
+        },
+        "featureImages": [],
+        "specDrawings": [
+          {
+            "image": "/products/metal-baler-60t/drawing-front-view.webp",
+            "label": {
+              "ar": "منظر أمامي (رسم توضيحي، الأبعاد بالمليمتر)",
+              "en": "Front view (illustrative, dimensions in mm)"
+            }
+          },
+          {
+            "image": "/products/metal-baler-60t/drawing-side-view.webp",
+            "label": {
+              "ar": "منظر جانبي (رسم توضيحي، الأبعاد بالمليمتر)",
+              "en": "Side view (illustrative, dimensions in mm)"
+            }
+          }
+        ],
+        "specs": {
+          "ar": [
+            {
+              "label": "الموديل",
+              "value": "MB60T"
+            },
+            {
+              "label": "قوة الكبس",
+              "value": "60 طناً"
+            },
+            {
+              "label": "مقاس صندوق الكبس",
+              "value": "1075(طول) × 600(عرض) × 500(ارتفاع) مم"
+            },
+            {
+              "label": "مقاس البالة",
+              "value": "150(طول) × 600(عرض) × 500(ارتفاع) مم"
+            },
+            {
+              "label": "وزن البالة",
+              "value": "حسب نوع الخامة"
+            },
+            {
+              "label": "زمن الدورة",
+              "value": "80 – 100 ثانية"
+            },
+            {
+              "label": "أبعاد الماكينة",
+              "value": "3528(طول) × 1296(عرض) × 1957(ارتفاع) مم"
+            },
+            {
+              "label": "قدرة المحرك",
+              "value": "22 كيلوواط"
+            },
+            {
+              "label": "التغذية الكهربائية",
+              "value": "240/415 فولت، ثلاثي الطور، 50 هرتز"
+            },
+            {
+              "label": "الضمان",
+              "value": "سنة واحدة"
+            },
+            {
+              "label": "المنشأ",
+              "value": "صناعة صينية"
+            }
+          ],
+          "en": [
+            {
+              "label": "Model",
+              "value": "MB60T"
+            },
+            {
+              "label": "Pressing Force",
+              "value": "60 Tons"
+            },
+            {
+              "label": "Press Box Size",
+              "value": "1075(L) × 600(W) × 500(H) mm"
+            },
+            {
+              "label": "Bale Size",
+              "value": "150(L) × 600(W) × 500(H) mm"
+            },
+            {
+              "label": "Bale Weight",
+              "value": "Varies by material"
+            },
+            {
+              "label": "Cycle Time",
+              "value": "80 – 100 s"
+            },
+            {
+              "label": "Machine Dimensions",
+              "value": "3528(L) × 1296(W) × 1957(H) mm"
+            },
+            {
+              "label": "Motor Power",
+              "value": "22 kW"
+            },
+            {
+              "label": "Electrical Supply",
+              "value": "240/415V, 3-Phase, 50Hz"
+            },
+            {
+              "label": "Warranty",
+              "value": "1 year"
+            },
+            {
+              "label": "Origin",
+              "value": "Made in China"
+            }
+          ]
+        },
+        "images": [
+          "/products/metal-baler-60t/1.webp"
+        ],
+        "image": "/products/metal-baler-60t/1.webp",
+        "cardImage": "/products/metal-baler-60t/1.webp",
+        "seo": {
+          "title": {
+            "en": "Metal Baler 60T for Scrap Metal in Qatar",
+            "ar": "مكبس المعادن 60 طن للخردة المعدنية في قطر"
+          },
+          "description": {
+            "ar": "مكبس معادن هيدروليكي بقوة 60 طناً يكبس الخردة في بالات 150 × 600 × 500 مم، بمحرك 22 كيلوواط ودورة 80–100 ثانية، لمصانع التدوير وساحات الخردة في قطر.",
+            "en": "60-ton hydraulic metal baler that presses scrap into 150 × 600 × 500 mm bales, with a 22 kW motor and an 80–100 s cycle, for recycling plants in Qatar."
+          }
+        },
+        "brand": "SAB TECH",
+        "summary": {
+          "ar": "مكبس هيدروليكي يكبس الخردة المعدنية في بالات كثيفة لتسهيل المناولة والتخزين والنقل. تبلغ قوة الكبس 60 طناً، وينتج بالات بمقاس 150 × 600 × 500 مم. مناسب لمصانع إعادة التدوير وساحات الخردة المعدنية في قطر، وتورّده بيستوليكس، الوكيل الحصري لمنتجات ساب تك في قطر.",
+          "en": "A hydraulic metal baler that compacts scrap metal into dense bales to make handling, storage and transport easier. It delivers 60 tons of pressing force and forms 150 × 600 × 500 mm bales. Suited to recycling plants and scrap metal yards in Qatar; supplied by Bestolex, the exclusive SAB TECH agent in Qatar."
+        },
+        "faq": {
+          "ar": [
+            {
+              "q": "ما الذي يكبسه مكبس المعادن 60 طن؟",
+              "a": "يكبس الخردة المعدنية في بالات كثيفة تسهّل المناولة والتخزين والنقل، ويناسب مصانع إعادة التدوير وساحات الخردة المعدنية."
+            },
+            {
+              "q": "ما مقاس البالة ووزنها؟",
+              "a": "مقاس البالة 150 × 600 × 500 مم، ووزنها يختلف حسب نوع الخامة المكبوسة. ومقاس صندوق الكبس 1075 × 600 × 500 مم."
+            },
+            {
+              "q": "كم تستغرق دورة الكبس وما قدرة المحرك؟",
+              "a": "الدورة من 80 إلى 100 ثانية، والمحرك 22 كيلوواط على تغذية 240/415 فولت ثلاثية الطور 50 هرتز."
+            },
+            {
+              "q": "ما أبعاد الماكينة؟",
+              "a": "3528 × 1296 × 1957 مم (طول × عرض × ارتفاع)."
+            },
+            {
+              "q": "ما الفرق بينه وبين مكبس الصلب 35 طن؟",
+              "a": "قوة الكبس 60 طناً مقابل 35، وصندوق الكبس 1075 × 600 × 500 مم مقابل 1000 × 600 × 500 مم، والدورة 80–100 ثانية مقابل 75–90، والماكينة 3528 × 1296 × 1957 مم مقابل 2872 × 1120 × 980 مم. والبالة في الموديلين بالمقاس نفسه 150 × 600 × 500 مم، والمحرك 22 كيلوواط. ومكبس الصلب 35 طن مخصص للصلب والنحاس والألومنيوم والفولاذ المقاوم للصدأ ببالة حتى 70 كجم."
+            },
+            {
+              "q": "ما الذي تتولاه بيستوليكس في قطر عند توريد مكبس المعادن 60 طن؟",
+              "a": "نعاين الموقع أولاً: مساحة الوضع وارتفاع السقف ومصدر الكهرباء ومسار إخراج البالات، ونثبّت في المعاينة التغذية الكهربائية (240/415 فولت، ثلاثي الطور، 50 هرتز) قبل إصدار العرض الفني. ثم نورّد الوحدة ونركّبها ونوصّلها كهربائياً، ونشغّلها ونسلّمها بعد دورة ضغط كاملة، وندرّب المشغلين على التلقيم والربط والإخراج الآمن للبالة. وبعد التسليم نوفّر الصيانة الوقائية والتصحيحية وقطع الغيار الأصلية، ويشمل المنتج ضماناً لمدة سنة."
+            }
+          ],
+          "en": [
+            {
+              "q": "What does the Metal Baler 60T press?",
+              "a": "It compacts scrap metal into dense bales that make handling, storage and transport easier, and suits recycling plants and scrap metal yards."
+            },
+            {
+              "q": "What size and weight are the bales?",
+              "a": "Bales measure 150 × 600 × 500 mm, and their weight varies with the material pressed. The press box is 1,075 × 600 × 500 mm."
+            },
+            {
+              "q": "How long is the cycle, and what is the motor power?",
+              "a": "The cycle takes 80 to 100 seconds, and the motor is 22 kW on a 240/415V, 3-phase, 50Hz supply."
+            },
+            {
+              "q": "How big is the machine?",
+              "a": "3,528 × 1,296 × 1,957 mm (L × W × H)."
+            },
+            {
+              "q": "How does it differ from the Steel Press 35T?",
+              "a": "60 tons of pressing force against 35, a 1,075 × 600 × 500 mm press box against 1,000 × 600 × 500 mm, an 80–100 second cycle against 75–90, and a 3,528 × 1,296 × 1,957 mm machine against 2,872 × 1,120 × 980 mm. Both make the same 150 × 600 × 500 mm bale and use a 22 kW motor. The Steel Press 35T is listed for steel, copper, aluminium and stainless steel, with bales of up to 70 kg."
+            },
+            {
+              "q": "What does Bestolex handle in Qatar when supplying the Metal Baler 60T?",
+              "a": "We survey the site first: floor space, ceiling height, power supply and the route out for bales, and the survey fixes the electrical supply (240/415V, 3-phase, 50Hz) before the technical proposal is issued. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe bale discharge. After handover we provide preventive and corrective maintenance and genuine spare parts, and the product carries a 1-year warranty."
+            }
+          ]
+        },
+        "comparisonGroup": "metal-balers"
       },
       {
         "id": "cardboard-plastic-baler-100",
