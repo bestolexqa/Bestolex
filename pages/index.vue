@@ -49,7 +49,7 @@
           <div v-for="(category, index) in products" :key="category.id" class="bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden shadow hover:shadow-xl transition group flex flex-col justify-between" :data-aos="'fade-up'" :data-aos-delay="index * 100">
             <div>
               <NuxtLink :to="localePath(categoryPath(category.id))" class="block h-52 overflow-hidden relative">
-                <NuxtImg :src="category.image" :alt="category.title[locale]" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" format="webp" loading="lazy" />
+                <SiteImage :src="category.image" :alt="category.title[locale]" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" format="webp" loading="lazy" />
                 <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition"></div>
               </NuxtLink>
               <div class="p-6 pb-2">
@@ -184,7 +184,7 @@
           >
             <!-- Article Image -->
             <div class="relative h-52 overflow-hidden bg-gray-100 dark:bg-gray-700">
-              <BlogImage
+              <SiteImage
                 :src="article.image"
                 :alt="article.title?.[locale] || article.title_ar"
                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700"

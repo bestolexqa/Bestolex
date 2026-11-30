@@ -97,7 +97,7 @@
         >
           <!-- Article Image -->
           <div class="relative h-56 overflow-hidden bg-gray-100 dark:bg-gray-700">
-            <BlogImage
+            <SiteImage
               :src="article.image"
               :alt="article.title?.[locale] || article.title_ar"
               class="w-full h-full object-cover group-hover:scale-110 transition duration-700"

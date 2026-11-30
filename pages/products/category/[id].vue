@@ -55,7 +55,7 @@
             >
               <div>
                 <NuxtLink :to="localePath(`/products/${product.id}`)" class="block w-full aspect-square overflow-hidden relative bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800">
-                  <NuxtImg 
+                  <SiteImage 
                     :src="product.cardImage || product.coverImage || product.images?.[0] || product.image" 
                     :alt="product.name?.[locale]" 
                     class="w-full h-full object-contain transition duration-500 group-hover:scale-[1.03]"
@@ -100,7 +100,7 @@
         >
           <div>
             <NuxtLink :to="localePath(`/products/${product.id}`)" class="block w-full aspect-square overflow-hidden relative bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800">
-              <NuxtImg 
+              <SiteImage 
                 :src="product.cardImage || product.coverImage || product.images?.[0] || product.image" 
                 :alt="product.name?.[locale]" 
                 class="w-full h-full object-contain transition duration-500 group-hover:scale-[1.03]"

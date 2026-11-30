@@ -86,7 +86,7 @@
                 <div class="bg-[#F4F5F5] dark:bg-gray-800 border border-[#E1E3E3] dark:border-gray-700 rounded-xl p-4 md:p-6">
                   <div class="aspect-[4/5] md:aspect-[4/4.4] flex items-center justify-center overflow-hidden relative">
                     <transition name="fade">
-                      <NuxtImg
+                      <SiteImage
                         :key="currentDisplayImage"
                         :src="currentDisplayImage"
                         :alt="product.name[locale]"
@@ -126,7 +126,7 @@
                   class="w-14 h-14 md:w-16 md:h-16 bg-white rounded-lg overflow-hidden border p-1 transition"
                   :class="currentImageIndex === idx ? 'border-[#191919]' : 'border-[#E1E3E3] opacity-70 hover:opacity-100'"
                 >
-                  <NuxtImg :src="img" :alt="`${product.name[locale]} — ${idx + 1}`" sizes="64px" class="w-full h-full object-contain" format="webp" loading="lazy" />
+                  <SiteImage :src="img" :alt="`${product.name[locale]} — ${idx + 1}`" sizes="64px" class="w-full h-full object-contain" format="webp" loading="lazy" />
                 </button>
               </div>
             </div>
@@ -243,7 +243,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             <figure v-for="(drawing, idx) in product.specDrawings" :key="idx" class="m-0 bg-white dark:bg-gray-900 border border-[#E1E3E3] dark:border-gray-700 rounded-xl overflow-hidden">
               <div class="aspect-square bg-white p-4 flex items-center justify-center">
-                <NuxtImg :src="drawing.image" :alt="drawing.label[locale]" class="w-full h-full object-contain" format="webp" loading="lazy" />
+                <SiteImage :src="drawing.image" :alt="drawing.label[locale]" class="w-full h-full object-contain" format="webp" loading="lazy" />
               </div>
               <figcaption class="px-4 py-3 border-t border-[#E1E3E3] dark:border-gray-700 text-sm md:text-base font-bold text-[#191919] dark:text-gray-200">{{ drawing.label[locale] }}</figcaption>
             </figure>
@@ -290,7 +290,7 @@
             <figure class="m-0 flex-1 flex flex-col gap-4">
               <div class="relative border border-[#4A4B4B] bg-[#F4F5F5] overflow-hidden">
                 <span aria-hidden="true" class="bp-num font-display absolute top-2 start-5 font-extrabold text-[92px] md:text-[132px] leading-none text-[#191919]/[0.07]" dir="ltr">{{ String(activePart + 1).padStart(2, '0') }}</span>
-                <NuxtImg
+                <SiteImage
                   v-for="(part, idx) in partsList"
                   v-show="activePart === idx"
                   :key="idx"
@@ -321,7 +321,7 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <figure v-for="(featImg, idx) in partsList" :key="idx" class="m-0 bg-white dark:bg-gray-800 border border-[#E1E3E3] dark:border-gray-700 rounded-xl overflow-hidden">
               <div class="w-full aspect-[4/3] overflow-hidden bg-[#F4F5F5] dark:bg-gray-900 flex items-center justify-center p-4">
-                <NuxtImg :src="featImg.image" :alt="featImg.label[locale]" class="w-full h-full object-contain" format="webp" loading="lazy" />
+                <SiteImage :src="featImg.image" :alt="featImg.label[locale]" class="w-full h-full object-contain" format="webp" loading="lazy" />
               </div>
               <figcaption class="px-5 py-4 border-t border-[#E1E3E3] dark:border-gray-700 text-base md:text-lg font-bold text-[#191919] dark:text-white">{{ featImg.label[locale] }}</figcaption>
             </figure>
@@ -390,7 +390,7 @@
               class="group flex flex-col border border-[#E1E3E3] dark:border-gray-700 rounded-xl overflow-hidden hover:border-[#191919] dark:hover:border-[#E99E05] transition"
             >
               <div class="aspect-[4/3] bg-[#F4F5F5] dark:bg-gray-800 flex items-center justify-center p-3">
-                <NuxtImg :src="rel.cardImage || rel.image" :alt="rel.name[locale]" class="w-full h-full object-contain" format="webp" loading="lazy" />
+                <SiteImage :src="rel.cardImage || rel.image" :alt="rel.name[locale]" class="w-full h-full object-contain" format="webp" loading="lazy" />
               </div>
               <span class="px-4 py-3 text-sm md:text-base font-bold leading-relaxed text-[#191919] dark:text-white">{{ rel.name[locale] }}</span>
             </NuxtLink>
