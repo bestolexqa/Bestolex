@@ -97,12 +97,10 @@
         >
           <!-- Article Image -->
           <div class="relative h-56 overflow-hidden bg-gray-100 dark:bg-gray-700">
-            <NuxtImg 
-              :src="article.image" 
-              :alt="article.title?.[locale] || article.title_ar" 
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-700" 
-              format="webp" 
-              loading="lazy" 
+            <BlogImage
+              :src="article.image"
+              :alt="article.title?.[locale] || article.title_ar"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
             

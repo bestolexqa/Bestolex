@@ -264,7 +264,7 @@
     },
     {
       "id": "waste-compactor-vs-baler",
-      "status": "planned",
+      "status": "published",
       "category": "النفايات وإعادة التدوير",
       "keyword": {
         "en": "waste compactor",
@@ -284,11 +284,13 @@
       ],
       "avoidOverlapWith": [
         "كيف تساعد مكابس المخلفات في تقليل مساحة التخزين وتكاليف نقل الكرتون والبلاستيك؟"
-      ]
+      ],
+      "publishedAt": "2026-11-30T23:00:00+03:00",
+      "file": "server/assets/blog/waste-compactor-vs-baler.json"
     },
     {
       "id": "lifting-equipment-qatar-overview",
-      "status": "planned",
+      "status": "published",
       "category": "أنظمة التحميل والمستودعات",
       "keyword": {
         "en": "lifting equipment suppliers in qatar",
@@ -306,11 +308,13 @@
       "tables": [
         "compare_table of the four"
       ],
-      "avoidOverlapWith": []
+      "avoidOverlapWith": [],
+      "publishedAt": "2026-11-30T23:05:00+03:00",
+      "file": "server/assets/blog/lifting-equipment-qatar-overview.json"
     },
     {
       "id": "scissor-lift-cost-factors-qatar",
-      "status": "planned",
+      "status": "published",
       "category": "أنظمة التحميل والمستودعات",
       "keyword": {
         "en": "scissor lift price in qatar",
@@ -326,11 +330,13 @@
       "tables": [
         "cost factor table (factor, why it matters, what to tell us)"
       ],
-      "avoidOverlapWith": []
+      "avoidOverlapWith": [],
+      "publishedAt": "2026-11-30T23:10:00+03:00",
+      "file": "server/assets/blog/scissor-lift-cost-factors-qatar.json"
     },
     {
       "id": "automatic-hydraulic-bollard-how-it-works",
-      "status": "planned",
+      "status": "published",
       "category": "الحماية المحيطية",
       "keyword": {
         "en": "automatic bollards",
@@ -348,7 +354,9 @@
       ],
       "avoidOverlapWith": [
         "كيف تساعد المصدات العمودية الأوتوماتيكية في تنظيم مداخل المركبات وحماية المنشآت؟"
-      ]
+      ],
+      "publishedAt": "2026-11-30T23:15:00+03:00",
+      "file": "server/assets/blog/automatic-hydraulic-bollard-how-it-works.json"
     },
     {
       "id": "vertical-baler-size-selection",

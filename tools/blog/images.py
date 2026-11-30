@@ -26,6 +26,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -73,18 +74,29 @@ def fetch_photo(url: str, width: int = 1280) -> Image.Image:
         if local.exists():
             return Image.open(local).convert('RGB')
         url = SITE + url
-    proxied = f"{SITE}/_vercel/image?url={urllib.parse.quote(url, safe='')}&w={width}&q=80"
+    # Since 30 Nov 2026 the optimiser answers 402 (plan quota) for any variant it has not
+    # cached yet, so the requested width is tried first and then every other width: the
+    # variants the live product pages already use are cached and still served.
+    widths = [width] + sorted((w for w in ALLOWED_WIDTHS if w != width), key=lambda w: (w < 1024, -w))
     last = None
-    for attempt in range(4):
-        try:
-            req = urllib.request.Request(proxied, headers={'User-Agent': 'bestolex-blog-images', 'Accept': 'image/webp,image/*'})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                data = r.read()
-            time.sleep(1.0)
-            return Image.open(io.BytesIO(data)).convert('RGB')
-        except Exception as e:  # one at a time, back off before retrying
-            last = e
-            time.sleep(5 * (attempt + 1))
+    for w in widths:
+        proxied = f"{SITE}/_vercel/image?url={urllib.parse.quote(url, safe='')}&w={w}&q=80"
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(proxied, headers={'User-Agent': 'bestolex-blog-images', 'Accept': 'image/webp,image/*'})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    data = r.read()
+                time.sleep(1.0)
+                return Image.open(io.BytesIO(data)).convert('RGB')
+            except urllib.error.HTTPError as e:
+                last = e
+                if e.code == 402:  # not cached and no quota: try the next width
+                    time.sleep(1.0)
+                    break
+                time.sleep(5 * (attempt + 1))
+            except Exception as e:  # one at a time, back off before retrying
+                last = e
+                time.sleep(5 * (attempt + 1))
     raise RuntimeError(f'could not fetch {url}: {last}')
 
 

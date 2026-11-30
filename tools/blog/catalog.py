@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PRODUCTS = ROOT / 'data' / 'products.json'
 
 # Rows withheld from articles until confirmed (supply voltage/frequency for Qatar).
-EXCLUDED_LABEL = re.compile(r'(كهرب|التغذية|الجهد|الفولت|مصدر الطاقة|مصدر التيار|electric|power supply|voltage|supply)', re.I)
+EXCLUDED_LABEL = re.compile(r'(كهرب|التغذية|جهد|فولت|مصدر الطاقة|مصدر التيار|electric|power supply|voltage|supply)', re.I)
 
 MOTOR_LABEL = re.compile(r'(محرك|موتور|منفاخ|قدرة|قوة|motor|blower)', re.I)
 SUPPLY_VALUE = re.compile(r'(\d{2,3}\s*/\s*\d{2,3}\s*V|\b\d0\s*Hz|هرتز)', re.I)

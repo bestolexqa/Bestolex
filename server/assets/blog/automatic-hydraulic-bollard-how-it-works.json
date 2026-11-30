@@ -1,0 +1,125 @@
+{
+  "id": "automatic-hydraulic-bollard-how-it-works",
+  "slug": "automatic-hydraulic-bollard-how-it-works",
+  "publishAt": "2026-11-30T23:15:00+03:00",
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "category": {
+    "ar": "الحماية المحيطية",
+    "en": "Perimeter Protection"
+  },
+  "title": {
+    "ar": "كيف يعمل البولارد الأوتوماتيكي الهيدروليكي؟ الأجزاء ودورة التشغيل وتجهيز الموقع والصيانة",
+    "en": "How an Automatic Hydraulic Bollard Works: Parts, Operating Cycle, Site Preparation and Maintenance"
+  },
+  "seoTitle": {
+    "ar": "كيف يعمل البولارد الأوتوماتيكي؟ دليل فني | بيستوليكس",
+    "en": "How Automatic Bollards Work: A Technical Guide"
+  },
+  "desc": {
+    "ar": "كيف يعمل البولارد الأوتوماتيكي الهيدروليكي: أجزاؤه ودورة التشغيل والتشغيل اليدوي للطوارئ، وما يحتاجه موقع التركيب، وجدول صيانة لظروف قطر.",
+    "en": "How automatic bollards work: the parts, the operating cycle and emergency override, what the installation site needs, and a maintenance routine for Qatar."
+  },
+  "keyword": {
+    "ar": "بولارد أوتوماتيكي",
+    "en": "automatic bollards",
+    "volume": 20,
+    "kd": 9,
+    "source": "Semrush qa, tools/blog/topics.json (Nov 2026)"
+  },
+  "image": "/blog/automatic-hydraulic-bollard-how-it-works.webp",
+  "imageAlt": {
+    "ar": "بولارد أوتوماتيكي هيدروليكي مع الغلاف الذي يُدفن في الأرض",
+    "en": "Automatic hydraulic bollard shown with its in-ground housing"
+  },
+  "readTime": {
+    "ar": "8 دقائق قراءة",
+    "en": "7 min read"
+  },
+  "content": {
+    "ar": "<p>يبدو <strong>البولارد الأوتوماتيكي</strong> من الخارج عموداً فولاذياً يرتفع وينخفض عند المدخل، لكن خلف هذه الحركة البسيطة منظومة متكاملة: عمود وغلاف مدفون في الأرض، ونظام هيدروليكي يحرك العمود، ووحدة تحكم تستقبل الأوامر من نظام الدخول، وعناصر سلامة تمنع إغلاق المدخل على مركبة أو شخص. فهم هذه الأجزاء يساعدك على تجهيز الموقع قبل التوريد، وعلى وضع خطة صيانة تحفظ المدخل عاملاً في حر قطر وغبارها. يشرح هذا الدليل من بيستوليكس، الوكيل الحصري لساب تك في قطر، كيف يعمل البولارد الهيدروليكي خطوة بخطوة، وما الذي يحتاجه موقع التركيب، وكيف تحافظ عليه بعد التشغيل.</p>\n\n<div class=\"key-takeaways\"><strong>باختصار</strong><ul>\n<li>البولارد الأوتوماتيكي منظومة متكاملة: عمود وغلاف مدفون، ونظام رفع هيدروليكي، ووحدة تحكم، وعناصر سلامة.</li>\n<li>يرتفع العمود أو ينخفض خلال 3 إلى 5 ثوانٍ، وارتفاعه عند الرفع 600 إلى 800 مم حسب الموديل.</li>\n<li>حلقة إضاءة LED وحساسات فوتوسيل للسلامة، وحماية IP67، ونطاق تشغيل من -20 إلى +65 درجة مئوية.</li>\n<li>نجاح التركيب يعتمد على الحفرة والتصريف ومجاري الكابلات، وهي أعمال تُخطط قبل وصول المعدات.</li>\n</ul></div>\n\n<h2>مما يتكون البولارد الأوتوماتيكي؟</h2>\n<p>قبل الحديث عن طريقة العمل، تعرّف على الأجزاء التي يتكون منها النظام، لأن كل جزء منها يحدد جانباً من أعمال الموقع والصيانة:</p>\n<div class=\"table-wrap\"><table><thead><tr><th>الجزء</th><th>وظيفته</th><th>ما يعنيه لك</th></tr></thead><tbody>\n<tr><td>العمود الفولاذي</td><td>الحاجز المادي الظاهر فوق الأرض عند الرفع</td><td>قطره وسماكة جداره من المواصفة، ولونه وتصميمه يمكن اختيارهما لتناسب واجهة المبنى</td></tr>\n<tr><td>الغلاف المدفون (الأساس)</td><td>يستقبل العمود عند الخفض ويثبت المنظومة في الأرض</td><td>يحتاج حفرة وصبّاً خرسانياً وتصريفاً للمياه</td></tr>\n<tr><td>النظام الهيدروليكي</td><td>يرفع العمود ويخفضه بحركة سلسة وسريعة</td><td>يحتاج فحصاً دورياً للزيت والتسربات</td></tr>\n<tr><td>وحدة التحكم</td><td>تستقبل أوامر الفتح والإغلاق وتنفذ دورة العمل</td><td>تُربط بالبطاقات أو الريموت كنترول أو قارئ اللوحات</td></tr>\n<tr><td>عناصر الرؤية والسلامة</td><td>حلقة LED تجعل العمود مرئياً، وحساسات فوتوسيل ترصد وجود مركبة</td><td>تُختبر ضمن كل زيارة صيانة</td></tr>\n</tbody></table></div>\n\n<h2>كيف يعمل البولارد الأوتوماتيكي خطوة بخطوة؟</h2>\n<h3>1. وضع الإغلاق</h3>\n<p>في الوضع الطبيعي يكون العمود مرفوعاً ليمنع مرور المركبات، وتعمل حلقة LED العلوية لتنبيه السائقين إلى وجوده، خصوصاً ليلاً وفي الغبار.</p>\n<h3>2. أمر الفتح</h3>\n<p>يقدم السائق بطاقته، أو يضغط الحارس على جهاز التحكم، أو يقرأ نظام قراءة اللوحات (ANPR) رقم المركبة المسموح لها. يصل الأمر إلى وحدة التحكم، فيبدأ النظام الهيدروليكي خفض العمود داخل غلافه حتى يصبح سطحه مستوياً تقريباً مع الطريق.</p>\n<h3>3. المرور</h3>\n<p>تعبر المركبة فوق العمود المنخفض. وخلال ذلك ترصد حساسات الفوتوسيل وجودها، فلا يسمح النظام برفع العمود ما دامت المركبة فوقه أو قريبة منه.</p>\n<h3>4. العودة إلى الإغلاق</h3>\n<p>بعد أن تخلو منطقة العبور، يرفع النظام العمود مجدداً خلال 3 إلى 5 ثوانٍ. وتُضبط طريقة الإغلاق، تلقائياً بعد المرور أو بأمر من الحارس، حسب سياسة الدخول في المنشأة.</p>\n<h3>5. التشغيل اليدوي للطوارئ</h3>\n<p>عند انقطاع الكهرباء أو تعطل وحدة التحكم، يتيح التشغيل اليدوي للطوارئ خفض العمود حتى لا يبقى المدخل مغلقاً أمام سيارات الإسعاف أو الدفاع المدني. ويجب أن يعرف فريق الأمن مكان هذه الوسيلة وطريقة استخدامها، وأن تُجرب في التدريب لا في الحالة الطارئة.</p>\n\n<h2>مواصفات البولارد الأوتوماتيكي من ساب تك</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>المواصفة</th><th>القيمة</th></tr></thead><tbody><tr><td>قطر العمود</td><td>220 – 275 مم</td></tr><tr><td>ارتفاع العمود عند الرفع</td><td>600 – 800 مم</td></tr><tr><td>سماكة الجدار الفولاذي</td><td>6 – 10 مم</td></tr><tr><td>سرعة الفتح والرفع</td><td>3 – 5 ثوانٍ</td></tr><tr><td>عناصر الرؤية والسلامة</td><td>حلقة إضاءة LED مدمجة وحساسات فوتوسيل</td></tr><tr><td>درجة حماية الطقس</td><td>IP67 مقاومة للماء والأتربة</td></tr><tr><td>درجة حرارة التشغيل</td><td>من -20° م إلى +65° م</td></tr></tbody></table></div>\n<p class=\"table-source\">المصدر: كتالوج المنتج المعتمد لدى بيستوليكس.</p>\n<p>درجة حماية IP67 تعني أن الأجزاء محمية من الغبار ومن غمر الماء المؤقت، وهذا مهم في مدخل مكشوف يتعرض للعواصف الرملية وأمطار الشتاء. أما نطاق التشغيل فيصل في المواصفات إلى +65 درجة مئوية، لذلك نختار لوحدة التحكم مكاناً مظللاً بعيداً عن الشمس المباشرة في صيف قطر.</p>\n<p>وللتوضيح، هذه المواصفات لا تتضمن تصنيف اختبار صدم. إن كان مدخلك يحتاج حاجزاً بتصنيف صدم موثق، فالحل موديلات محددة من مصد الطريق عالي الأمان لها شهادة اختبار رسمية، ويخص التصنيف العرض والتأسيس المختبَرين. وراجع في ذلك <a href=\"/blog/كيف-يتم-تقييم-قدرة-حواجز-الطرق-الأمنية-على-مقاومة-اقتحام-المركبات-\">كيف تُقيّم قدرة حواجز الطرق على مقاومة اقتحام المركبات</a>.</p>\n\n<h2>ما الذي يحتاجه موقع التركيب؟</h2>\n<p>معظم مشكلات البولارد بعد التشغيل سببها الموقع لا الآلة: حفرة بلا تصريف، أو مجرى كابلات ضيق، أو موقع يعترض حركة المشاة. هذه قائمة جاهزية نراجعها مع العميل قبل التوريد:</p>\n<div class=\"table-wrap\"><table><thead><tr><th>البند</th><th>ما المطلوب</th><th>من ينفذه عادة</th></tr></thead><tbody>\n<tr><td>معاينة الموقع</td><td>تحديد مكان كل عمود، والمسافات بين الأعمدة، ومسار المركبات والمشاة</td><td>بيستوليكس مع العميل</td></tr>\n<tr><td>كشف الخدمات المدفونة</td><td>التأكد من عدم وجود كابلات أو أنابيب في مكان الحفر</td><td>العميل أو مقاول الموقع</td></tr>\n<tr><td>الحفرة والأساس</td><td>حفر وصب خرساني وفق مخطط التركيب</td><td>مقاول الموقع حسب مخطط نقدمه</td></tr>\n<tr><td>تصريف المياه</td><td>وصلة تصريف من قاع الحفرة إلى شبكة التصريف حتى لا تتجمع المياه حول الغلاف</td><td>مقاول الموقع</td></tr>\n<tr><td>مجاري الكابلات</td><td>أنابيب من كل عمود إلى موقع وحدة التحكم، بقطر يسمح بسحب الكابلات لاحقاً</td><td>مقاول الموقع</td></tr>\n<tr><td>موقع وحدة التحكم</td><td>مكان محمي من الشمس المباشرة والمياه، يسهل وصول فني الصيانة إليه</td><td>العميل مع بيستوليكس</td></tr>\n<tr><td>الربط بنظام الدخول</td><td>تحديد وسيلة الفتح: بطاقات أو ريموت كنترول أو قارئ لوحات</td><td>العميل ومورد نظام الدخول</td></tr>\n<tr><td>طريقة الطوارئ</td><td>الاتفاق على خطة الخفض اليدوي ومن يملك صلاحيتها</td><td>فريق الأمن في المنشأة</td></tr>\n</tbody></table></div>\n\n<h2>جدول صيانة مقترح للبولارد الهيدروليكي</h2>\n<ul>\n<li><strong>يومياً:</strong> ملاحظة سرعة الرفع والخفض وأي صوت غير معتاد، والتأكد من عمل حلقة LED.</li>\n<li><strong>أسبوعياً:</strong> إزالة الرمال والأوراق من حول العمود، وتنظيف عدسات حساسات الفوتوسيل من الغبار.</li>\n<li><strong>شهرياً:</strong> تجربة التشغيل اليدوي للطوارئ، وفحص غطاء الغلاف والتأكد من أن التصريف لا يحتجز المياه.</li>\n<li><strong>كل زيارة صيانة وقائية:</strong> فحص مستوى الزيت الهيدروليكي والتسربات، واختبار عناصر السلامة، ومراجعة الربط مع نظام الدخول.</li>\n</ul>\n<p>وتزداد أهمية هذه الفحوص بعد العواصف الرملية وبعد أول أمطار الشتاء، لأن الرمال والمياه أكثر ما يؤثر في الأجزاء المدفونة. ونقترح تسجيل كل فحص في سجل بسيط عند غرفة الأمن: التاريخ، وما لوحظ، وما أُصلح. هذا السجل يكشف أي تراجع تدريجي في الأداء قبل أن يتحول إلى عطل يغلق المدخل.</p>\n\n<h2>متى يناسبك البولارد الأوتوماتيكي؟</h2>\n<p>يناسب البولارد المداخل التي تحتاج تنظيماً يومياً لحركة المركبات مع مظهر نظيف لا يحجب الواجهة: مداخل الفنادق والأبراج السكنية والمكاتب ومواقف السيارات الخاصة والمنشآت الحكومية والساحات المخصصة للمشاة. أما إن كنت تقارن بين البولارد وأنواع الحواجز الأخرى، فابدأ بقراءة <a href=\"/blog/bollards-types-guide-qatar\">أنواع البولارد وكيف تختار المناسب لمدخلك</a>، وللاطلاع على دور البولارد في تنظيم المداخل راجع <a href=\"/blog/كيف-تساعد-المصدات-العمودية-الأوتوماتيكية-في-تنظيم-مداخل-المركبات-وحماية-المنشآت-\">كيف تساعد المصدات العمودية الأوتوماتيكية في تنظيم مداخل المركبات</a>.</p>\n\n<h2>من المعاينة إلى الصيانة في قطر</h2>\n<p>تنفذ بيستوليكس مشاريع البولارد بمراحل واضحة: دراسة الاحتياج ومعاينة الموقع، واختيار الحل وتقديم العرض الفني والتجاري، والتوريد، والتركيب أو الإشراف الفني عليه، والاختبار والتشغيل والتسليم، وتدريب فريق الأمن على التشغيل والطوارئ، والصيانة الوقائية والتصحيحية، وقطع الغيار الأصلية، مع ضمان سنة.</p>\n<p>اطلع على صفحة <a href=\"/products/road-bollard\">البولارد الأوتوماتيكي الهيدروليكي</a> أو على <a href=\"/products/category/perimeter-protection\">حلول الحماية المحيطية</a>. ثم <a href=\"/contact\">اطلب معاينة موقعك أو عرض سعر</a>، أو راسلنا على واتساب <a href=\"https://wa.me/97451505014\">‎+974 51505014</a>.</p>",
+    "en": "<p>From the outside, <strong>automatic bollards</strong> look like steel posts that rise and lower at an entrance. Behind that simple movement sits a complete system: a post and a buried housing, a hydraulic system that drives the post, a controller that takes commands from access control, and safety devices that stop the entrance closing on a vehicle or a person. Knowing these parts helps you prepare the site before delivery and plan maintenance that keeps the entrance working through Qatar's heat and dust. This guide from Bestolex, the exclusive SAB TECH agent in Qatar, explains how a hydraulic bollard works step by step, what the installation site needs, and how to look after it once it is running.</p>\n\n<div class=\"key-takeaways\"><strong>In short</strong><ul>\n<li>An automatic bollard is a complete system: a post and buried housing, a hydraulic lifting system, a controller, and safety devices.</li>\n<li>The post rises or lowers in 3 to 5 seconds and stands 600 to 800 mm high when raised, depending on the model.</li>\n<li>An LED light ring and photocell sensors for safety, IP67 protection, and an operating range of -20°C to +65°C.</li>\n<li>A successful installation depends on the pit, drainage and cable ducts, which are planned before the equipment arrives.</li>\n</ul></div>\n\n<h2>What an automatic bollard is made of</h2>\n<p>Before looking at how it works, it helps to know the parts of the system, because each one shapes part of the site works and the maintenance:</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Part</th><th>What it does</th><th>What it means for you</th></tr></thead><tbody>\n<tr><td>Steel post</td><td>The physical barrier visible above ground when raised</td><td>Diameter and wall thickness come from the specification; colour and design can be chosen to suit the building</td></tr>\n<tr><td>Buried housing (foundation)</td><td>Receives the post when lowered and anchors the system in the ground</td><td>Needs a pit, a concrete pour and water drainage</td></tr>\n<tr><td>Hydraulic system</td><td>Raises and lowers the post smoothly and quickly</td><td>Needs regular checks of the oil and for leaks</td></tr>\n<tr><td>Controller</td><td>Receives open and close commands and runs the operating cycle</td><td>Connects to card readers, remote controls or ANPR</td></tr>\n<tr><td>Visibility and safety devices</td><td>The LED ring makes the post visible; photocell sensors detect a vehicle</td><td>Tested at every maintenance visit</td></tr>\n</tbody></table></div>\n\n<h2>How automatic bollards work, step by step</h2>\n<h3>1. Closed position</h3>\n<p>In its normal state the post is raised to stop vehicles, and the LED ring on top warns drivers that it is there, especially at night and in dust.</p>\n<h3>2. Open command</h3>\n<p>The driver presents a card, the guard presses the remote, or the ANPR camera reads an authorised plate. The command reaches the controller, and the hydraulic system lowers the post into its housing until the top sits almost level with the road.</p>\n<h3>3. Passage</h3>\n<p>The vehicle drives over the lowered post. The photocell sensors detect it, and the system will not raise the post while the vehicle is over it or close to it.</p>\n<h3>4. Back to closed</h3>\n<p>Once the crossing zone is clear, the system raises the post again in 3 to 5 seconds. Whether it closes automatically after each vehicle or on the guard's command is set to match the facility's access policy.</p>\n<h3>5. Emergency manual override</h3>\n<p>If power fails or the controller is out of service, the emergency manual override lets the post be lowered so the entrance is not left closed to ambulances or civil defence. The security team should know where the override is and how to use it, and should practise it in training rather than for the first time in an emergency.</p>\n\n<h2>SAB TECH automatic bollard specifications</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Specification</th><th>Value</th></tr></thead><tbody><tr><td>Bollard Diameter</td><td>220 – 275 mm</td></tr><tr><td>Raised Height</td><td>600 – 800 mm</td></tr><tr><td>Steel Wall Thickness</td><td>6 – 10 mm</td></tr><tr><td>Deployment Speed</td><td>3 – 5 Seconds</td></tr><tr><td>Visibility &amp; Safety</td><td>Integrated LED light ring &amp; photocell sensors</td></tr><tr><td>Protection Rating</td><td>IP67 Water &amp; Dustproof</td></tr><tr><td>Operating Temp</td><td>-20°C to +65°C</td></tr></tbody></table></div>\n<p class=\"table-source\">Source: the product catalogue approved by Bestolex.</p>\n<p>IP67 means the parts are protected against dust and temporary immersion in water, which matters at an open entrance exposed to sandstorms and winter rain. The specified operating range goes up to +65°C, so the controller goes in a shaded spot away from direct sun in Qatar's summer.</p>\n<p>To be clear, these specifications do not include a crash rating. If your entrance needs a barrier with a documented impact rating, that calls for specific high-security road blocker models with an official test certificate, and the rating applies to the tested width and foundation; see <a href=\"/en/blog/road-blocker-pas-68-impact-ratings\">how road blockers are rated against vehicle attack</a>.</p>\n\n<h2>What the installation site needs</h2>\n<p>Most bollard problems after commissioning come from the site, not the machine: a pit without drainage, a cable duct that is too narrow, or a position that blocks pedestrians. This is the readiness checklist we review with the client before delivery:</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>What is needed</th><th>Usually done by</th></tr></thead><tbody>\n<tr><td>Site survey</td><td>Position of each post, spacing between posts, vehicle and pedestrian routes</td><td>Bestolex with the client</td></tr>\n<tr><td>Buried services check</td><td>Confirm there are no cables or pipes where the pit will be dug</td><td>The client or the site contractor</td></tr>\n<tr><td>Pit and foundation</td><td>Excavation and concrete pour to the installation drawing</td><td>Site contractor, to a drawing we provide</td></tr>\n<tr><td>Water drainage</td><td>A drain from the bottom of the pit to the drainage network so water does not collect around the housing</td><td>Site contractor</td></tr>\n<tr><td>Cable ducts</td><td>Ducts from each post to the controller location, wide enough to pull cables later</td><td>Site contractor</td></tr>\n<tr><td>Controller location</td><td>A spot protected from direct sun and water, easy for a technician to reach</td><td>The client with Bestolex</td></tr>\n<tr><td>Access control link</td><td>Decide how the bollard opens: cards, remote control or ANPR</td><td>The client and the access control supplier</td></tr>\n<tr><td>Emergency plan</td><td>Agree the manual lowering procedure and who is authorised to use it</td><td>The facility's security team</td></tr>\n</tbody></table></div>\n\n<h2>A suggested maintenance routine for a hydraulic bollard</h2>\n<ul>\n<li><strong>Daily:</strong> watch the raising and lowering speed for changes, listen for unusual noise, and check that the LED ring works.</li>\n<li><strong>Weekly:</strong> clear sand and leaves from around the post, and wipe dust off the photocell lenses.</li>\n<li><strong>Monthly:</strong> test the emergency manual override, check the housing cover, and make sure the drain is not holding water.</li>\n<li><strong>Each preventive maintenance visit:</strong> check the hydraulic oil level and for leaks, test the safety devices, and review the link with access control.</li>\n</ul>\n<p>These checks matter most after sandstorms and after the first winter rains, because sand and water are what affect the buried parts most. We suggest recording each check in a simple log at the security room: the date, what was noticed and what was fixed. The log shows a gradual drop in performance before it becomes a fault that closes the entrance.</p>\n\n<h2>When an automatic bollard is the right choice</h2>\n<p>Bollards suit entrances that need daily control of vehicle traffic with a clean look that does not hide the frontage: hotel and residential tower entrances, offices, private car parks, government facilities and pedestrian plazas. If you are comparing bollards with other barrier types, start with our guide to <a href=\"/en/blog/bollards-types-guide-qatar\">bollard types and how to choose one</a>, and for the role of bollards in managing entrances, read <a href=\"/en/blog/automatic-bollards-vehicle-access\">how automatic bollards manage vehicle access</a>.</p>\n\n<h2>From site survey to maintenance in Qatar</h2>\n<p>Bestolex delivers bollard projects in clear stages: requirements study and site survey, solution selection with a technical and commercial proposal, supply, installation or technical supervision, testing, commissioning and handover, training the security team on operation and emergencies, preventive and corrective maintenance, and genuine spare parts, with a 1-year warranty.</p>\n<p>See the <a href=\"/en/products/road-bollard\">automatic hydraulic bollard</a> page or our <a href=\"/en/products/category/perimeter-protection\">perimeter protection range</a>. Then <a href=\"/en/contact\">request a site survey or a quotation</a>, or message us on WhatsApp at <a href=\"https://wa.me/97451505014\">+974 51505014</a>.</p>"
+  },
+  "faq": [
+    {
+      "q": {
+        "ar": "كم يستغرق رفع البولارد الأوتوماتيكي أو خفضه؟",
+        "en": "How long does an automatic bollard take to rise or lower?"
+      },
+      "a": {
+        "ar": "بين 3 و5 ثوانٍ حسب الموديل، وفق كتالوج ساب تك.",
+        "en": "Between 3 and 5 seconds depending on the model, per the SAB TECH catalogue."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يحدث للبولارد عند انقطاع الكهرباء؟",
+        "en": "What happens to the bollard during a power cut?"
+      },
+      "a": {
+        "ar": "يتيح التشغيل اليدوي للطوارئ خفض العمود حتى لا يبقى المدخل مغلقاً، ويجب تدريب فريق الأمن عليه.",
+        "en": "The emergency manual override lets the post be lowered so the entrance does not stay closed; the security team should be trained on it."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل يتحمل البولارد الغبار والمطر في قطر؟",
+        "en": "Can the bollard cope with dust and rain in Qatar?"
+      },
+      "a": {
+        "ar": "درجة حمايته IP67 ونطاق تشغيله من -20 إلى +65 درجة مئوية، مع تصريف جيد للحفرة وتنظيف دوري.",
+        "en": "It is rated IP67 and operates from -20°C to +65°C, provided the pit drains well and the area is cleaned regularly."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل يمكن ربط البولارد بقارئ اللوحات؟",
+        "en": "Can the bollard work with number plate recognition?"
+      },
+      "a": {
+        "ar": "نعم، يدعم الربط بالبطاقات والريموت كنترول وقارئ اللوحات ANPR.",
+        "en": "Yes. It integrates with card readers, remote controls and ANPR."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل للبولارد الأوتوماتيكي تصنيف اختبار صدم؟",
+        "en": "Does the automatic bollard have a crash rating?"
+      },
+      "a": {
+        "ar": "مواصفات هذا البولارد لا تتضمن تصنيف صدم. للمداخل التي تتطلب تصنيفاً موثقاً نقترح موديلات محددة من مصد الطريق عالي الأمان لها شهادة اختبار.",
+        "en": "Its specifications do not include a crash rating. For entrances that need a documented rating, we propose specific high-security road blocker models with a test certificate."
+      }
+    }
+  ],
+  "relatedProducts": [
+    {
+      "id": "road-bollard",
+      "name": {
+        "ar": "بولارد أوتوماتيكي هيدروليكي",
+        "en": "Automatic Hydraulic Bollard"
+      },
+      "image": "https://cdn.bestolex.com/bestolex/products/road-bollard/1.png"
+    },
+    {
+      "id": "high-security-road-blocker",
+      "name": {
+        "ar": "مصد طريق عالي الأمان",
+        "en": "High Security Road Blocker"
+      },
+      "image": "https://cdn.bestolex.com/bestolex/products/high-security-road-blocker-pas68/1.png"
+    }
+  ],
+  "reviewer": null,
+  "review": {
+    "qa": "PASS",
+    "reviewedAt": "2026-11-30T23:30:00+03:00",
+    "reviewer": "independent agent (tools/blog/README.md checklist)",
+    "notes": [
+      "Related product road-blocker replaced by high-security-road-blocker; crash-rating paragraph names certified models only, no codes",
+      "Unverifiable road-surface heat claim replaced by the +65 C limit and shaded controller advice",
+      "Key takeaway \"four parts\" changed to \"a complete system\"; table label uses العمود",
+      "No inline figure: the other product photos are not cached by the optimiser (402)"
+    ]
+  }
+}
