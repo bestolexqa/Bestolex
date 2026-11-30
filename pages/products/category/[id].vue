@@ -25,6 +25,14 @@
           <p class="text-base md:text-xl text-gray-300 max-w-3xl leading-relaxed">
             {{ category.description?.[locale] }}
           </p>
+
+          <!-- Section catalogue (our own Bestolex-identity PDF in /public/catalogues) -->
+          <a v-if="category.catalogue" :href="category.catalogue.url" download target="_blank" rel="noopener" @click="trackCatalogue"
+            class="mt-8 inline-flex flex-wrap items-center gap-x-3 gap-y-1 min-h-[52px] px-6 py-2 rounded-[10px] bg-[#E99E05] text-[#191919] font-extrabold text-base md:text-lg hover:bg-[#d08f04] transition">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+            {{ isAr ? 'نزّل كتالوج القسم' : 'Download the section catalogue' }}
+            <span class="text-sm font-semibold text-[#191919]/75"><bdi dir="ltr">PDF</bdi> · <bdi>{{ category.catalogue.pages }} {{ isAr ? 'صفحة' : 'pages' }}</bdi><template v-if="category.catalogue.sizeMb"> · <bdi dir="ltr">{{ category.catalogue.sizeMb }} MB</bdi></template></span>
+          </a>
         </div>
       </div>
 
@@ -179,6 +187,12 @@ if (!category.value) {
 }
 
 const isAr = computed(() => locale.value === 'ar')
+
+const trackCatalogue = () => {
+  try {
+    $fetch('/api/analytics/track', { method: 'POST', body: { event_type: 'catalogue_download', target_name: `كتالوج ${category.value?.title?.ar || catId}` } })
+  } catch (e) {}
+}
 
 const catTitle = computed(() => category.value?.title?.[locale.value] || category.value?.title?.ar || '')
 const catUrl = computed(() => `${SITE_URL}${localePath(`/products/category/${route.params.id}`)}`)

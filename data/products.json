@@ -10,6 +10,12 @@
       "en": "Industrial balers and compactors that reduce waste volume and haulage costs and keep recyclables ready for collection.",
       "ar": "مكابس وضواغط صناعية تقلل حجم النفايات وتكاليف نقلها، وتجهّز المواد القابلة لإعادة التدوير للجمع."
     },
+    "catalogue": {
+      "url": "/catalogues/Bestolex_Waste-Recycling_Catalogue_2026.pdf",
+      "pages": 30,
+      "edition": "2026",
+      "sizeMb": 8.9
+    },
     "products": [
       {
         "id": "persi-compactor",
@@ -214,6 +220,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the compactor dimensions (6400L × 2550W × 2650H mm) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_German-Refuse-Compactor_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -419,6 +429,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the bale weight (300 – 400 kg) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Horizontal-Auto-Baler_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -658,7 +672,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Horizontal-Baling-Press-70T_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "steel-press-35t",
@@ -949,7 +967,11 @@
             }
           ]
         },
-        "comparisonGroup": "metal-balers"
+        "comparisonGroup": "metal-balers",
+        "brochure": {
+          "url": "/brochures/Bestolex_Steel-Press-35T_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "metal-baler-60t",
@@ -1203,7 +1225,11 @@
             }
           ]
         },
-        "comparisonGroup": "metal-balers"
+        "comparisonGroup": "metal-balers",
+        "brochure": {
+          "url": "/brochures/Bestolex_Metal-Baler-60T_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "cardboard-plastic-baler-100",
@@ -1434,7 +1460,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Vertical-Baling-Press-BP100_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "cardboard-plastic-baler-200",
@@ -1673,6 +1703,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the feeding opening (420L × 970H mm) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Vertical-Baling-Press-BP200_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -1926,6 +1960,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the feeding opening (700L × 1400H mm) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Vertical-Baling-Press-BP500_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -2157,6 +2195,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the feed opening (1200L × 550H mm) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Vertical-PET-Baling-Press-80T_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -2375,6 +2417,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the model (TCB30T) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Textile-Baling-Press-30T_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -2591,6 +2637,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the feed opening (1380 mm × 2090 mm) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Beringer-Refuse-Compactor_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -2853,6 +2903,10 @@
               "a": "Yes. The feed opening dimensions — 169 mm (H) × 330 mm (W) and the overall dimensions (h × l × w) — 1518 mm (H) × 698 mm (L) × 761 mm (W) are the figures the survey fixes before the technical proposal is issued. We survey the site first: floor space, ceiling height, power supply and the route out for bales or the bin. We then supply the unit, install it, connect it electrically, commission it after a full compression cycle and hand it over, and train the operators on feeding, tying and safe discharge. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Solar-Bin-Waste-Compactor_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -3134,7 +3188,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Vertical-Garbage-Compactor-2CY_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       }
     ],
     "seo": {
@@ -3161,6 +3219,12 @@
     "description": {
       "ar": "معدات متكاملة لتسهيل وتسريع عمليات التحميل والتفريغ بأمان.",
       "en": "Integrated equipment to facilitate and accelerate safe loading and unloading operations."
+    },
+    "catalogue": {
+      "url": "/catalogues/Bestolex_Loading-Systems_Catalogue_2026.pdf",
+      "pages": 28,
+      "edition": "2026",
+      "sizeMb": 9.4
     },
     "products": [
       {
@@ -3398,6 +3462,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the platform dimensions (1500 × 1500 mm) are the figures the survey fixes before the technical proposal is issued. We survey the working area first: the floor and its slope, the trailer or forklift route, the truck bed heights that reach it, and the room available to manoeuvre. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Mast-Cargo-Hydraulic-Lift_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -3646,7 +3714,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Scissor-Lift-Table_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "movable-scissors-lifts",
@@ -3916,6 +3988,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the available models (MSL9M0.5t | MSL11M0.5t | MSL14M0.5t) are the figures the survey fixes before the technical proposal is issued. We survey the working area first: the floor and its slope, the trailer or forklift route, the truck bed heights that reach it, and the room available to manoeuvre. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Movable-Scissor-Lift_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -4206,6 +4282,10 @@
               "a": "Yes. The electrical supply (240V, Single-Phase, 50Hz) and the platform size — 1430 × 1000 mm (skid-proof checkered plate) are the figures the survey fixes before the technical proposal is issued. We survey the working area first: the floor and its slope, the trailer or forklift route, the truck bed heights that reach it, and the room available to manoeuvre. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Wheelchair-Hydraulic-Lift_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -4442,7 +4522,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Hydraulic-Dock-Leveler_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "dock-leveler-inkema",
@@ -4631,6 +4715,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the platform size (2000 × 2500 mm) are the figures the survey fixes before the technical proposal is issued. We measure the loading bay first: warehouse floor height, the highest and lowest truck beds that reach it, the pit if there is one, and the forklift route. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Dock-Leveler-RH1_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -4811,6 +4899,10 @@
               "a": "Yes. The max dynamic load — Up to 4 Tons (4000 kg) and the bridge width (1750 mm – 2000 mm) are the figures the survey fixes before the technical proposal is issued. We survey the working area first: the floor and its slope, the trailer or forklift route, the truck bed heights that reach it, and the room available to manoeuvre. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Manual-Loading-Bridge_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -5000,7 +5092,11 @@
             }
           ]
         },
-        "brand": "Inkema"
+        "brand": "Inkema",
+        "brochure": {
+          "url": "/brochures/Bestolex_Inflatable-Dock-Shelter_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "retractable-dock-shelter",
@@ -5152,6 +5248,10 @@
               "a": "Yes. The standard shelter size — 3400 (W) × 3400 (H) mm and the shelter depth (600 mm) are the figures the survey fixes before the technical proposal is issued. We measure the loading bay first: warehouse floor height, the highest and lowest truck beds that reach it, the pit if there is one, and the forklift route. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Retractable-Dock-Shelter_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -5406,6 +5506,10 @@
               "a": "Yes. The loading capacity — 10000 kg (10 Tons) and the ramp length (11300 mm) are the figures the survey fixes before the technical proposal is issued. We survey the working area first: the floor and its slope, the trailer or forklift route, the truck bed heights that reach it, and the room available to manoeuvre. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Movable-Dock-Ramp_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -5617,6 +5721,10 @@
               "a": "Yes. The max dynamic load — 6 Tons (6000 kg) and the hinged lip width (352 mm) are the figures the survey fixes before the technical proposal is issued. We survey the working area first: the floor and its slope, the trailer or forklift route, the truck bed heights that reach it, and the room available to manoeuvre. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Mini-Dock_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -5852,6 +5960,10 @@
               "a": "Yes. The electrical supply (240/415V, 3-Phase, 50Hz) and the platform size (1600 × 2000 mm) are the figures the survey fixes before the technical proposal is issued. We survey the working area first: the floor and its slope, the trailer or forklift route, the truck bed heights that reach it, and the room available to manoeuvre. We then supply the unit, install it or supervise its installation, test, commission and hand it over, and train the operators on safe operation and stopping. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Mobile-Loading-Dock_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       }
     ],
