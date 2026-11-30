@@ -12,12 +12,12 @@
               &larr; {{ locale === 'ar' ? 'العودة لجميع الأقسام' : 'Back to All Categories' }}
             </NuxtLink>
             <span class="bg-white/10 text-[#E99E05] px-4 py-1.5 rounded-full text-xs md:text-sm font-bold border border-white/10">
-              {{ category.title?.[locale] }}
+              {{ category.seo?.h1?.[locale] || category.title?.[locale] }}
             </span>
           </div>
 
           <h1 class="text-3xl md:text-5xl font-black mb-4 text-white">
-            {{ category.title?.[locale] }}
+            {{ category.seo?.h1?.[locale] || category.title?.[locale] }}
           </h1>
           
           <div class="w-16 h-1 bg-[#E99E05] mb-6"></div>

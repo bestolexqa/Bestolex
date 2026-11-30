@@ -9,7 +9,8 @@ export default defineEventHandler(async (event) => {
   const stored = admin ? await getStoredArticles() : await getCachedArticles()
   const list = await withRepoArticles(stored, { admin })
 
-  const found = list.find((a: any) => a.id === id || a.slug === id)
+  // The English slug (server/blog-meta/en-slugs.json) finds the article too.
+  const found = list.find((a: any) => a.id === id || a.slug === id || (a.enSlug && a.enSlug === id))
   if (found) {
     // Up to three related articles: same category first, then the newest others.
     const catOf = (a: any) => String(a?.category?.ar || a?.category_ar || '').trim()
@@ -17,7 +18,7 @@ export default defineEventHandler(async (event) => {
     const sameCat = others.filter((a: any) => catOf(a) && catOf(a) === catOf(found))
     const related = [...sameCat, ...others.filter((a: any) => !sameCat.includes(a))]
       .slice(0, 3)
-      .map((a: any) => ({ id: a.id || a.slug, title: a.title, image: a.image, date: a.date, category: a.category }))
+      .map((a: any) => ({ id: a.id || a.slug, enSlug: a.enSlug, title: a.title, image: a.image, date: a.date, category: a.category }))
     return {
       ...found,
       related,

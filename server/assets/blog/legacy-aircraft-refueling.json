@@ -89,6 +89,30 @@
         "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 1, about 4,645 hours"
       },
       "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/card-v3.png"
+    },
+    {
+      "id": "garsite-10000-gallon-truck-2",
+      "name": {
+        "ar": "شاحنة تزويد الطائرات بالوقود جارسيت 2011 سعة 10,000 جالون – رقم 2، فلترة 27 عنصراً",
+        "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 2, 27-element filtration"
+      },
+      "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/1.PNG"
+    },
+    {
+      "id": "garsite-10000-gallon-truck-3",
+      "name": {
+        "ar": "شاحنة تزويد الطائرات بالوقود جارسيت 2011 سعة 10,000 جالون – رقم 3، خزان فولاذ مقاوم للصدأ",
+        "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 3, stainless steel tank"
+      },
+      "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/1.jpeg"
+    },
+    {
+      "id": "garsite-10000-gallon-truck-4",
+      "name": {
+        "ar": "شاحنة تزويد الطائرات بالوقود جارسيت 2011 سعة 10,000 جالون – رقم 4، خزان مقاوم للصدأ و6,093 ساعة",
+        "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 4, stainless tank, 6,093 hours"
+      },
+      "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/1.jpeg"
     }
   ],
   "review": {

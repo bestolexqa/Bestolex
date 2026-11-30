@@ -127,7 +127,7 @@
               </div>
 
               <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-3 group-hover:text-primary transition-colors leading-tight line-clamp-2">
-                <NuxtLink :to="localePath(`/blog/${article.id}`)">
+                <NuxtLink :to="localePath(`/blog/${blogSlug(article, locale)}`)">
                   {{ article.title?.[locale] || article.title_ar }}
                 </NuxtLink>
               </h2>
@@ -140,7 +140,7 @@
             <!-- Read Article Button -->
             <div class="pt-4 border-t border-gray-100 dark:border-gray-700/60 mt-auto">
               <NuxtLink 
-                :to="localePath(`/blog/${article.id}`)" 
+                :to="localePath(`/blog/${blogSlug(article, locale)}`)" 
                 class="inline-flex items-center gap-2 text-primary hover:text-orange-600 font-black text-sm group-hover:underline transition"
               >
                 <span>{{ locale === 'ar' ? 'قراءة المقال كاملاً' : 'Read Full Article' }}</span>

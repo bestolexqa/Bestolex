@@ -18,20 +18,22 @@ const xmlEscape = (s: string) => s
 const arUrl = (p: string) => `${BASE}${p === '/' ? '' : p}`
 const enUrl = (p: string) => `${BASE}/en${p === '/' ? '' : p}`
 
-function entry(path: string, lastmod?: string): string {
+// enPath: the English page's path when it differs from the Arabic one (articles with an English slug).
+function entry(path: string, lastmod?: string, enPath?: string): string {
+  const en = enPath || path
   const alternates = [
     `<xhtml:link rel="alternate" hreflang="ar-QA" href="${xmlEscape(arUrl(path))}"/>`,
-    `<xhtml:link rel="alternate" hreflang="en" href="${xmlEscape(enUrl(path))}"/>`,
+    `<xhtml:link rel="alternate" hreflang="en" href="${xmlEscape(enUrl(en))}"/>`,
     `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(arUrl(path))}"/>`
   ].join('')
   const mod = lastmod ? `<lastmod>${lastmod}</lastmod>` : ''
-  return [arUrl(path), enUrl(path)]
+  return [arUrl(path), enUrl(en)]
     .map(loc => `<url><loc>${xmlEscape(loc)}</loc>${mod}${alternates}</url>`)
     .join('\n')
 }
 
 export default defineEventHandler(async (event) => {
-  const paths: Array<{ path: string, lastmod?: string }> = STATIC_PATHS.map(path => ({ path }))
+  const paths: Array<{ path: string, lastmod?: string, enPath?: string }> = STATIC_PATHS.map(path => ({ path }))
 
   // Gold mining: its section page and the stage pages that already list families (the others are noindex).
   paths.push({ path: '/gold-mining' })
@@ -58,7 +60,8 @@ export default defineEventHandler(async (event) => {
     if (article.isPublished === false || article.is_published === false) continue
     const raw = article.updatedAt || article.date
     const date = typeof raw === 'string' && /^\d{4}-\d{2}-\d{2}/.test(raw) ? raw.slice(0, 10) : undefined
-    paths.push({ path: `/blog/${encodeURIComponent(String(id))}`, lastmod: date })
+    const enPath = article.enSlug ? `/blog/${encodeURIComponent(String(article.enSlug))}` : undefined
+    paths.push({ path: `/blog/${encodeURIComponent(String(id))}`, lastmod: date, enPath })
   }
 
   // De-duplicate (some products are listed in more than one sub-category)
@@ -67,7 +70,7 @@ export default defineEventHandler(async (event) => {
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${unique.map(p => entry(p.path, p.lastmod)).join('\n')}
+${unique.map(p => entry(p.path, p.lastmod, p.enPath)).join('\n')}
 </urlset>`
 
   setResponseHeader(event, 'Content-Type', 'application/xml; charset=utf-8')

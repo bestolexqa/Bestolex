@@ -4,6 +4,7 @@
 
 redirects.json  merged articles: old id -> id of the article it was merged into (301 on the site)
 overrides.json  category, SEO title and description for dashboard (Bunny) articles
+en-slugs.json   English URL slug for an article whose id is Arabic (/en/blog/<slug>; 301 from the old URL)
 
 Rules:
 - a redirect target exists (a repo file or a live article) and is not itself redirected (no chains);
@@ -11,7 +12,9 @@ Rules:
 - an override is for a live dashboard article, not a repo file (repo files carry their own metadata);
 - category is one of the five fixed blog categories, in both languages;
 - seoTitle 20–60 characters and desc 120–155 characters, in both languages;
-- the text follows the content rules (company name, glossary, claims, superlatives, prices).
+- the text follows the content rules (company name, glossary, claims, superlatives, prices);
+- an English slug is lowercase ASCII words joined by hyphens, unique, never an existing article id,
+  and belongs to an existing article that is not redirected.
 """
 from __future__ import annotations
 
@@ -114,7 +117,21 @@ def main() -> int:
         if titles[0] and sum(1 for x in overrides.values() if ((x.get('seoTitle') or {}).get('ar') or '').strip() == titles[0]) > 1:
             errors.append(f'{tag}: the same Arabic seoTitle is used twice')
 
-    print(f'redirects: {len(redirects)}  overrides: {len(overrides)}  repo files: {len(repo_ids)}  live: {len(live)}')
+    en_slugs = json.loads((META / 'en-slugs.json').read_text(encoding='utf-8')).get('slugs', {})
+    if len(set(en_slugs.values())) != len(en_slugs):
+        errors.append('en-slugs: the same English slug is used twice')
+    for aid, slug in en_slugs.items():
+        tag = f'en-slug {aid[:40]} -> {slug}'
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', str(slug)) or len(str(slug)) > 70:
+            errors.append(f'{tag}: use lowercase ASCII words joined by hyphens, at most 70 characters')
+        if slug in repo_ids or slug in live_ids or slug in from_set:
+            errors.append(f'{tag}: the slug is already an article id')
+        if aid in from_set:
+            errors.append(f'{tag}: the article is redirected; give the slug to its target')
+        if aid not in repo_ids and live and aid not in live_ids:
+            errors.append(f'{tag}: no such article')
+
+    print(f'redirects: {len(redirects)}  overrides: {len(overrides)}  repo files: {len(repo_ids)}  live: {len(live)}  en-slugs: {len(en_slugs)}')
     for w in warnings:
         print('  WARN  ', w)
     for e in errors:

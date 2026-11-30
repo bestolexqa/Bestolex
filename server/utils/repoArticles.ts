@@ -9,6 +9,7 @@
 
 import blogRedirects from '~~/server/blog-meta/redirects.json'
 import blogOverrides from '~~/server/blog-meta/overrides.json'
+import blogEnSlugs from '~~/server/blog-meta/en-slugs.json'
 import { normalizeBlogCategory } from '~~/server/utils/blogCategories'
 
 type RepoArticle = Record<string, any>
@@ -21,6 +22,25 @@ const REDIRECTS = new Map<string, string>(
 
 export function blogRedirectTarget(id: string): string | undefined {
   return REDIRECTS.get(id)
+}
+
+// English URLs for articles whose id is Arabic (server/blog-meta/en-slugs.json):
+// /en/blog/<English slug> serves the article; /en/blog/<arabic id> and /blog/<English slug>
+// answer 301 (server/middleware/blog-redirects.ts).
+const EN_SLUGS = new Map<string, string>(Object.entries((blogEnSlugs as any).slugs || {}).map(([id, slug]) => [String(id), String(slug)]))
+const ID_BY_EN_SLUG = new Map<string, string>([...EN_SLUGS].map(([id, slug]) => [slug, id]))
+
+export function blogEnSlug(id: string): string | undefined {
+  return EN_SLUGS.get(id)
+}
+
+export function blogIdForEnSlug(slug: string): string | undefined {
+  return ID_BY_EN_SLUG.get(slug)
+}
+
+function withEnSlug(article: any): any {
+  const slug = article && EN_SLUGS.get(String(article.id || article.slug))
+  return slug ? { ...article, enSlug: slug } : article
 }
 
 // Metadata corrections for dashboard articles (category, SEO title, description, image alt)
@@ -91,6 +111,6 @@ export async function withRepoArticles(list: any[], opts: { admin?: boolean } = 
   const taken = new Set(repo.flatMap((a) => [a.id, a.slug]))
   const kept = (a: any) => opts.admin || (!REDIRECTS.has(a?.id) && !REDIRECTS.has(a?.slug))
   const dashboard = list.filter((a) => a && !taken.has(a?.id) && !taken.has(a?.slug) && kept(a))
-  const merged = [...repo.filter(kept), ...(opts.admin ? dashboard : dashboard.map(withOverride))]
+  const merged = [...repo.filter(kept), ...(opts.admin ? dashboard : dashboard.map(withOverride))].map(withEnSlug)
   return merged.sort((a, b) => String(b?.date || '').localeCompare(String(a?.date || '')))
 }

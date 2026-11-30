@@ -68,7 +68,8 @@ export default defineEventHandler(async (event) => {
     for (const a of articles) {
       const id = encodeURIComponent(String(a.id || a.slug))
       const title = clean(a.title?.ar || a.title?.en || '')
-      lines.push(`- [${title}](${SITE_URL}/blog/${id})`)
+      const en = a.enSlug ? ` (English: ${SITE_URL}/en/blog/${encodeURIComponent(String(a.enSlug))})` : ''
+      lines.push(`- [${title}](${SITE_URL}/blog/${id})${en}`)
     }
     lines.push('')
   }
