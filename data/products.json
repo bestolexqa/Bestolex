@@ -666,7 +666,7 @@
           "ar": "مكبس الصلب 35 طن",
           "en": "Steel Press 35T"
         },
-        "coverImage": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/1.png",
+        "coverImage": "/products/steel-press-35t/1.webp",
         "description": {
           "ar": "مكبس الصلب 35 طن مكبس هيدروليكي يضغط خردة الصلب والنحاس والألومنيوم والفولاذ المقاوم للصدأ في بالات كثيفة يصل وزنها إلى 70 كجم، فيحوّل الكميات الكبيرة من الحديد الطري إلى إيرادات ويوفّر في تكاليف النقل. يناسب مصانع إعادة التدوير وشركات تصنيع الصلب.\n\nيعتمد على هيكل إطار قوي مخصص للخدمة الشاقة والتشغيل الصناعي المستمر، وطاقة هيدروليكية بقوة ضغط 35 طناً، ومحرك 22 كيلوواط، ودورة كبس من 75 إلى 90 ثانية. ويتوفر أيضاً موديل جديد بقوة 60 طناً: مكبس المعادن 60 طن.",
           "en": "The Steel Press 35T is a hydraulic press that compacts steel, copper, aluminium and stainless steel scrap into dense bales of up to 70 kg, turning high volumes of mild steel into revenue and saving on transport. It suits recycling plants and steel manufacturers.\n\nIt is built on a heavy-duty frame for continuous industrial operation, with 35 tons of hydraulic pressing force, a 22 kW motor and a 75–90 second cycle. A new 60-ton model is also available: the Metal Baler 60T."
@@ -731,56 +731,56 @@
         },
         "featureImages": [
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-upper-loading-door.png",
+            "image": "/products/steel-press-35t/component-upper-loading-door.webp",
             "label": {
               "ar": "باب التحميل العلوي",
               "en": "Upper Loading Door"
             }
           },
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-movable-pusher.png",
+            "image": "/products/steel-press-35t/component-movable-pusher.webp",
             "label": {
               "ar": "دافع متحرك",
               "en": "Movable Pusher"
             }
           },
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-discharge-door.png",
+            "image": "/products/steel-press-35t/component-discharge-door.webp",
             "label": {
               "ar": "باب التفريغ",
               "en": "Discharge Door"
             }
           },
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-manual-control-valve.png",
+            "image": "/products/steel-press-35t/component-manual-control-valve.webp",
             "label": {
               "ar": "صمام التحكم اليدوي",
               "en": "Manual Control Valve"
             }
           },
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-hydraulic-pump.png",
+            "image": "/products/steel-press-35t/component-hydraulic-pump.webp",
             "label": {
               "ar": "مضخة هيدروليكية",
               "en": "Hydraulic Pump"
             }
           },
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-hydraulic-gauge.png",
+            "image": "/products/steel-press-35t/component-oil-level-gauge.webp",
             "label": {
               "ar": "مؤشر مستوى الزيت",
               "en": "Oil Level Gauge"
             }
           },
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-electric-motor.png",
+            "image": "/products/steel-press-35t/component-electric-motor.webp",
             "label": {
               "ar": "محرك كهربائي",
               "en": "Electric Motor"
             }
           },
           {
-            "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/component-electrical-panel.png",
+            "image": "/products/steel-press-35t/component-electrical-panel.webp",
             "label": {
               "ar": "لوحة كهرباء",
               "en": "Electrical Panel"
@@ -874,12 +874,12 @@
           ]
         },
         "images": [
-          "https://cdn.bestolex.com/bestolex/products/steel-press-50t/1.png",
-          "https://cdn.bestolex.com/bestolex/products/steel-press-50t/2.png",
-          "https://cdn.bestolex.com/bestolex/products/steel-press-50t/3.png"
+          "/products/steel-press-35t/1.webp",
+          "/products/steel-press-35t/2.webp",
+          "/products/steel-press-35t/3.webp"
         ],
-        "image": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/1.png",
-        "cardImage": "https://cdn.bestolex.com/bestolex/products/steel-press-50t/1.png",
+        "image": "/products/steel-press-35t/1.webp",
+        "cardImage": "/products/steel-press-35t/1.webp",
         "seo": {
           "title": {
             "en": "Steel Press 35T for Metal Scrap in Qatar",
