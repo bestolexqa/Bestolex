@@ -918,7 +918,7 @@
         "id": "cardboard-plastic-baler-100",
         "name": {
           "ar": "مكبس الكرتون والبلاستيك العمودي 10 أطنان",
-          "en": "Vertical Baling Press 100 (10T)"
+          "en": "Vertical Cardboard Baler 10T"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/cardboard-plastic-baler-100/1.png",
         "description": {
@@ -1149,7 +1149,7 @@
         "id": "cardboard-plastic-baler-200",
         "name": {
           "ar": "مكبس الكرتون والبلاستيك العمودي 20 طناً",
-          "en": "Vertical Baling Press 20T"
+          "en": "Vertical Cardboard Baler 20T"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/cardboard-plastic-baler-200/1.png",
         "description": {
@@ -1388,7 +1388,7 @@
         "id": "cardboard-plastic-baler-500",
         "name": {
           "ar": "مكبس الكرتون والبلاستيك العمودي 50 طناً",
-          "en": "Vertical Baling Press 50T"
+          "en": "Vertical Cardboard Baler 50T"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/cardboard-plastic-baler-500/1.png",
         "description": {
@@ -1641,7 +1641,7 @@
         "id": "can-bottle-baler-80",
         "name": {
           "ar": "مكبس عبوات PET والعلب العمودي 80 طناً",
-          "en": "Vertical PET Baling Press 80T"
+          "en": "Vertical PET & Can Baler 80T"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/can-bottle-baler-80/1.png",
         "description": {
@@ -2568,7 +2568,7 @@
         "id": "vertical-garbage-compactor-2cy",
         "name": {
           "ar": "مكبس النفايات الرأسي 2CY",
-          "en": "Vertical Garbage Compactor 2CY"
+          "en": "Commercial Vertical Garbage Compactor 2CY"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/vertical-garbage-compactor-2cy/1.png",
         "description": {
@@ -2785,7 +2785,7 @@
         "cardImage": "https://cdn.bestolex.com/bestolex/products/vertical-garbage-compactor-2cy/1.png",
         "seo": {
           "title": {
-            "en": "Vertical Garbage Compactor 2CY in Qatar",
+            "en": "Commercial Vertical Garbage Compactor 2CY in Qatar",
             "ar": "مكبس نفايات عمودي 2 ياردة مكعبة في قطر"
           },
           "description": {
@@ -2854,6 +2854,9 @@
       "description": {
         "en": "Vertical and horizontal balers, refuse compactors and smart solar bins for malls, hotels, factories and recycling sites in Qatar. Get a quote.",
         "ar": "مكابس عمودية وأفقية وضواغط نفايات وحاويات ذكية بالطاقة الشمسية للمجمعات والفنادق والمصانع ومواقع إعادة التدوير في قطر. اطلب عرض سعر من بيستوليكس."
+      },
+      "h1": {
+        "en": "Waste Balers & Compactors"
       }
     }
   },
@@ -5569,6 +5572,9 @@
       "description": {
         "en": "Dock levelers, dock shelters, loading ramps, scissor lifts and cargo lifts for warehouses and logistics centres in Qatar. Request a quote from Bestolex.",
         "ar": "أرصفة تحميل ومظلات أرصفة ومنحدرات تحميل ورافعات مقصية ومصاعد بضائع للمستودعات والمراكز اللوجستية في قطر. اطلب عرض سعر من بيستوليكس."
+      },
+      "h1": {
+        "en": "Loading Dock Equipment & Scissor Lifts"
       }
     }
   },
@@ -6138,7 +6144,7 @@
         "id": "high-security-shallow-road-blocker",
         "name": {
           "ar": "مصد طريق عالي الأمان بحفرة ضحلة",
-          "en": "High Security Shallow Road Blocker"
+          "en": "High-Security Shallow-Mount Road Blocker"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/high-security-shallow-road-blocker-pas68/1.png",
         "description": {
@@ -6443,7 +6449,7 @@
         "id": "road-blocker",
         "name": {
           "ar": "مصد طريق هيدروليكي",
-          "en": "Road Blocker"
+          "en": "Hydraulic Road Blocker"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/road-blocker/1.png",
         "description": {
@@ -7123,7 +7129,7 @@
         "id": "turnstiles",
         "name": {
           "ar": "بوابات دوارة أمنية",
-          "en": "Turnstiles"
+          "en": "Security Turnstile Gates"
         },
         "coverImage": "https://cdn.bestolex.com/bestolex/products/turnstiles/1.png",
         "description": {
@@ -7699,6 +7705,9 @@
       "description": {
         "en": "Road blockers, tyre killers, automatic bollards, turnstiles and under-vehicle inspection systems for sensitive sites in Qatar. Get a quote from Bestolex.",
         "ar": "مصدات طرق ومفجرات إطارات وأعمدة أمنية أوتوماتيكية وبوابات دوارة وأنظمة كشف أسفل المركبات للمنشآت الحساسة في قطر. اطلب عرض سعر من بيستوليكس."
+      },
+      "h1": {
+        "en": "Road Blockers, Tyre Killers & Bollards"
       }
     }
   },
@@ -9079,7 +9088,7 @@
         "seo": {
           "title": {
             "ar": "شاحنة تزويد طائرات جارسيت رقم 1: نحو 4,645 ساعة تشغيل",
-            "en": "Garsite Refueller No. 1: About 4,645 Operating Hours"
+            "en": "Garsite Aircraft Refueling Truck No. 1: About 4,645 Hours"
           },
           "description": {
             "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 لتزويد الطائرات بالوقود سعة 10,000 جالون، ساعات تشغيلها نحو 4,644.5، وهي الأقل بين شاحناتنا الأربع.",
@@ -9427,7 +9436,7 @@
         "seo": {
           "title": {
             "ar": "شاحنة تزويد طائرات جارسيت رقم 2: فلترة 27 عنصراً",
-            "en": "Garsite Refueller No. 2: 27-Element Filtration"
+            "en": "Garsite Aircraft Refueling Truck No. 2: 27-Element Filter"
           },
           "description": {
             "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 لتزويد الطائرات بالوقود سعة 10,000 جالون، بفلترة 27 عنصراً حتى 810 جالون/دقيقة ونحو 5,055.9 ساعة تشغيل.",
@@ -9800,7 +9809,7 @@
         "seo": {
           "title": {
             "ar": "شاحنة تزويد طائرات جارسيت رقم 3: خزان مقاوم للصدأ",
-            "en": "Garsite Refueller No. 3: Stainless Steel Tank"
+            "en": "Garsite Aircraft Refueling Truck No. 3: Stainless Tank"
           },
           "description": {
             "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 سعة 10,000 جالون، بخزان فولاذ مقاوم للصدأ SA-240 304 وفلترة 27 عنصراً، ونحو 5,865 ساعة تشغيل في مطار حمد.",
@@ -10173,7 +10182,7 @@
         "seo": {
           "title": {
             "ar": "شاحنة جارسيت رقم 4: خزان مقاوم للصدأ و6,093 ساعة",
-            "en": "Garsite Refueller No. 4: Stainless Tank, 6,093 Hours"
+            "en": "Garsite Aircraft Refueling Truck No. 4: 6,093 Hours"
           },
           "description": {
             "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 سعة 10,000 جالون، بخزان فولاذ مقاوم للصدأ SA-240 304 وفلترة 27 عنصراً، ونحو 6,093 ساعة تشغيل في مطار حمد.",

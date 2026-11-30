@@ -203,7 +203,7 @@
                   <NuxtLink
                     v-for="art in getCategoryArticles(activeBlogCategory)"
                     :key="art.id"
-                    :to="localePath(`/blog/${art.id}`)"
+                    :to="localePath(`/blog/${blogSlug(art, locale)}`)"
                     class="p-3 bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 hover:border-primary/50 dark:hover:border-primary/50 transition flex items-center gap-3 group/art shadow-sm hover:shadow"
                   >
                     <img 
@@ -392,7 +392,7 @@
                   v-for="art in getCategoryArticles(cat.name_ar)" 
                   :key="art.id" 
                   @click="isMobileMenuOpen = false" 
-                  :to="localePath(`/blog/${art.id}`)" 
+                  :to="localePath(`/blog/${blogSlug(art, locale)}`)" 
                   class="block text-xs text-gray-600 dark:text-gray-400 hover:text-primary"
                 >
                   • {{ art.title?.[locale] || art.title_ar }}

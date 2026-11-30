@@ -144,11 +144,11 @@
             </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <h4 class="font-bold text-gray-900 dark:text-white mb-3 group-hover:text-primary transition line-clamp-2">
-                <NuxtLink :to="localePath(`/blog/${rel.id}`)">
+                <NuxtLink :to="localePath(`/blog/${blogSlug(rel, locale)}`)">
                   {{ rel.title[locale] }}
                 </NuxtLink>
               </h4>
-              <NuxtLink :to="localePath(`/blog/${rel.id}`)" class="text-primary font-bold text-sm hover:underline inline-flex items-center gap-1">
+              <NuxtLink :to="localePath(`/blog/${blogSlug(rel, locale)}`)" class="text-primary font-bold text-sm hover:underline inline-flex items-center gap-1">
                 <span>{{ locale === 'ar' ? 'قراءة المزيد' : 'Read More' }}</span>
                 <span class="rtl:rotate-180">&rarr;</span>
               </NuxtLink>
@@ -210,7 +210,15 @@ const quoteLink = (p) => {
 const isAr = computed(() => locale.value === 'ar')
 
 const articleTitle = computed(() => article.value?.title?.[locale.value] || article.value?.title?.ar || '')
-const articleUrl = computed(() => `${SITE_URL}${localePath(`/blog/${articleId.value}`)}`)
+const articleUrl = computed(() => `${SITE_URL}${localePath(`/blog/${blogSlug(article.value, locale.value) || articleId.value}`)}`)
+
+// Language switcher and hreflang: the Arabic page keeps the article id, the English page uses
+// the English slug when the article has one (server/blog-meta/en-slugs.json).
+const setI18nParams = useSetI18nParams()
+setI18nParams({
+  ar: { id: blogSlug(article.value, 'ar') || articleId.value },
+  en: { id: blogSlug(article.value, 'en') || articleId.value }
+})
 // Article bodies may contain their own <h1>; keep the page title as the only H1.
 const articleHtml = computed(() => demoteH1(article.value?.content?.[locale.value] || article.value?.content?.ar || ''))
 const articleDesc = computed(() => seoDescription(

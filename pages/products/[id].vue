@@ -413,7 +413,7 @@
             <NuxtLink
               v-for="art in relatedArticles"
               :key="art.id"
-              :to="localePath(`/blog/${art.id}`)"
+              :to="localePath(`/blog/${blogSlug(art, locale)}`)"
               class="flex flex-col gap-3 bg-white dark:bg-gray-900 border border-[#E1E3E3] dark:border-gray-700 rounded-xl p-5 hover:border-[#191919] dark:hover:border-[#E99E05] transition"
             >
               <span class="flex items-center gap-2 text-xs font-bold text-[#5E5F5F] dark:text-gray-400"><span aria-hidden="true" class="w-2 h-2 rounded-full bg-[#E99E05]"></span>{{ art.category?.[locale] || art.category?.ar }}</span>
