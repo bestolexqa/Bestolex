@@ -8167,6 +8167,12 @@
       "ar": "أبواب سريعة بخمسة أنواع، وأبواب مقطعية معزولة، وشتر صناعي، وأبواب صناعية وخاصة للحظائر والانفجار والحريق، للمصانع والمستودعات وغرف التبريد والمراكز اللوجستية.",
       "en": "High-speed doors in five types, insulated sectional doors, industrial roller shutters, and industrial and special doors for hangars, blast and fire, for factories, warehouses, cold rooms and logistics centres."
     },
+    "catalogue": {
+      "url": "/catalogues/Bestolex_Industrial-Doors_Catalogue_2026.pdf",
+      "pages": 12,
+      "edition": "2026",
+      "sizeMb": 4.9
+    },
     "products": [
       {
         "id": "industrial-sectional-doors",
@@ -8415,6 +8421,10 @@
               "label": "Maximum size"
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Industrial-Sectional-Doors_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -8660,6 +8670,10 @@
               "label": "Widest door"
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_High-Speed-Industrial-Doors_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -8879,6 +8893,10 @@
               "label": "Opening width"
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Industrial-Roller-Shutters_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
