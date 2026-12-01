@@ -5992,6 +5992,12 @@
       "en": "Road blockers, tyre killers, bollards and turnstiles to protect facilities and control vehicle and pedestrian access.",
       "ar": "مصدات طرق ومفجرات إطارات وأعمدة أمنية وبوابات دوارة لحماية المنشآت والتحكم في دخول المركبات والأفراد."
     },
+    "catalogue": {
+      "url": "/catalogues/Bestolex_Perimeter-Protection_Catalogue_2026.pdf",
+      "pages": 22,
+      "edition": "2026",
+      "sizeMb": 2.8
+    },
     "products": [
       {
         "id": "above-ground-tyre-killer",
@@ -6226,6 +6232,10 @@
               "a": "Yes. The surface ramp height (100 – 120 mm above ground) and the spike projection height (150 – 200 mm) are the figures the survey fixes before the technical proposal is issued. We survey the entrance first: lane width, the underground services that decide whether excavation is possible, drainage, and the access control already in place. We then supply the system, install it or supervise its installation, tie it into access control, test, commission and hand it over, and train the operators on normal and manual operation. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Above-Ground-Tyre-Killer_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -6541,6 +6551,10 @@
               }
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_High-Security-Road-Blocker_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -6846,6 +6860,10 @@
               }
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_High-Security-Shallow-Road-Blocker_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -7114,7 +7132,11 @@
           ]
         },
         "brand": "SAB TECH",
-        "comparisonGroup": "road-blockers"
+        "comparisonGroup": "road-blockers",
+        "brochure": {
+          "url": "/brochures/Bestolex_Hydraulic-Road-Blocker_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "surface-mount-hydraulic-road-blocker",
@@ -7328,7 +7350,11 @@
             }
           ]
         },
-        "comparisonGroup": "road-blockers"
+        "comparisonGroup": "road-blockers",
+        "brochure": {
+          "url": "/brochures/Bestolex_Surface-Mount-Road-Blocker_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "road-bollard",
@@ -7526,7 +7552,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Automatic-Hydraulic-Bollard_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "turnstiles",
@@ -7695,7 +7725,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Security-Turnstile-Gates_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       },
       {
         "id": "under-vehicle-surveillance-system",
@@ -7871,6 +7905,10 @@
               "a": "Yes. The image resolution (4096 Pixels Full Underbody Image) and the vehicle drive speed (1 – 60 km/h) are the figures the survey fixes before the technical proposal is issued. We survey the entrance first: lane width, the underground services that decide whether excavation is possible, drainage, and the access control already in place. We then supply the system, install it or supervise its installation, tie it into access control, test, commission and hand it over, and train the operators on normal and manual operation. Preventive and corrective maintenance and genuine spare parts continue after handover, and the product carries a 1-year warranty."
             }
           ]
+        },
+        "brochure": {
+          "url": "/brochures/Bestolex_Under-Vehicle-Surveillance-System_Brochure_AR-EN.pdf",
+          "pages": 4
         }
       },
       {
@@ -8097,7 +8135,11 @@
             }
           ]
         },
-        "brand": "SAB TECH"
+        "brand": "SAB TECH",
+        "brochure": {
+          "url": "/brochures/Bestolex_Tyre-Killer_Brochure_AR-EN.pdf",
+          "pages": 4
+        }
       }
     ],
     "seo": {
