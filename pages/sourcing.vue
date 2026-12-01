@@ -23,7 +23,7 @@
               <a href="#request" class="inline-flex items-center gap-2 bg-primary text-[#191919] font-bold px-7 py-3.5 rounded-lg hover:bg-[#f2b02a] transition">
                 {{ t('صف ما تحتاجه', 'Describe what you need') }}
               </a>
-              <a :href="waLink" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-gray-500 text-white font-bold px-7 py-3.5 rounded-lg hover:border-primary hover:text-primary transition" @click="trackWa">
+              <a :href="waLink" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-gray-500 text-white font-bold px-7 py-3.5 rounded-lg hover:border-primary hover:text-primary transition">
                 {{ t('واتساب', 'WhatsApp') }} <span dir="ltr" class="font-normal">+974 5150 5014</span>
               </a>
             </div>
@@ -222,7 +222,7 @@
           <h2 class="font-display text-3xl font-bold mb-4">{{ t('صف ما تحتاجه', 'Describe what you need') }}</h2>
           <p class="text-slate dark:text-gray-400 mb-8 leading-relaxed">{{ t('املأ النموذج، أو أرسل لنا رسالة واتساب بوصف مختصر. نرد عليك بأسئلة فنية قصيرة إن لزم، ثم بالعرض.', 'Fill in the form, or send us a short WhatsApp message. We reply with a few technical questions if needed, then with the offer.') }}</p>
           <dl class="space-y-4 text-sm">
-            <div><dt class="text-slate dark:text-gray-400">{{ t('واتساب', 'WhatsApp') }}</dt><dd><a :href="waLink" target="_blank" rel="noopener" class="font-bold hover:text-primary" dir="ltr" @click="trackWa">+974 5150 5014</a></dd></div>
+            <div><dt class="text-slate dark:text-gray-400">{{ t('واتساب', 'WhatsApp') }}</dt><dd><a :href="waLink" target="_blank" rel="noopener" class="font-bold hover:text-primary" dir="ltr">+974 5150 5014</a></dd></div>
             <div><dt class="text-slate dark:text-gray-400">{{ t('هاتف', 'Phone') }}</dt><dd class="space-y-1"><a href="tel:+97451505014" class="block font-bold hover:text-primary" dir="ltr">+974 5150 5014</a><a href="tel:+97450708833" class="block font-bold hover:text-primary" dir="ltr">+974 5070 8833</a></dd></div>
             <div><dt class="text-slate dark:text-gray-400">{{ t('البريد', 'Email') }}</dt><dd><a href="mailto:info@bestolex.com" class="font-bold hover:text-primary">info@bestolex.com</a></dd></div>
             <div><dt class="text-slate dark:text-gray-400">{{ t('ساعات العمل', 'Working hours') }}</dt><dd class="font-bold"><span dir="ltr">7:00–18:00</span>{{ t('، الأحد إلى الخميس والسبت', ', Sunday to Thursday and Saturday') }}</dd></div>
@@ -295,7 +295,6 @@ const isAr = computed(() => locale.value === 'ar')
 const t = (ar, en) => (isAr.value ? ar : en)
 
 const waLink = computed(() => whatsappLink(t('مرحباً بيستوليكس، أحتاج توريد: ', 'Hello Bestolex, I need to source: ')))
-const trackWa = () => trackLead({ formName: 'sourcing_whatsapp', requestType: 'sourcing' })
 
 const heroExamples = [
   { icon: 'construction', ar: 'سقالات وخلاطات خرسانة لمشروع بناء', en: 'Scaffolding and concrete mixers for a building project' },
