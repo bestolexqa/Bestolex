@@ -352,7 +352,7 @@
     },
     {
       "id": "vertical-baler-size-selection",
-      "status": "planned",
+      "status": "deferred",
       "category": "النفايات وإعادة التدوير",
       "keyword": {
         "en": "baling press",
@@ -373,17 +373,19 @@
       "avoidOverlapWith": [
         "مكبس الكرتون والبلاستيك العمودي 20 طن",
         "مكبس عبوات PET والعلب العمودي 80 طن"
-      ]
+      ],
+      "note": "Deferred 2026-12-01 by the daily task: same intent as the live post cardboard-baler-vertical-vs-horizontal (24 Nov), which already sizes the 10/20/50T balers by volume, box size, ceiling height, operator and collector, and as waste-balers-recycling. Semrush qa 2026-12-01: vertical baler, baling press, baling machine and مكبس بالات have no measured volume. Revive only with a new angle approved by the owner."
     },
     {
       "id": "loading-dock-design-checklist",
-      "status": "planned",
+      "status": "published",
       "category": "أنظمة التحميل والمستودعات",
       "keyword": {
         "en": "loading dock",
         "ar": "رصيف التحميل",
         "volume": 20,
-        "kd": 0
+        "kd": 0,
+        "checked": "Semrush qa, 2026-12-01: loading dock 20, KD 0; loading bay 20, KD 0"
       },
       "angle": "Planning a loading dock in a new or existing warehouse in Qatar: dock height, truck types, leveler, shelter, bumpers, door, lighting; a checklist the client can fill before the site survey.",
       "products": [
@@ -396,11 +398,13 @@
       ],
       "avoidOverlapWith": [
         "كفاءة مناطق التحميل والتفريغ: الحلقة الأساسية في نجاح العمليات اللوجستية"
-      ]
+      ],
+      "publishedAt": "2026-12-01T07:00:00+03:00",
+      "file": "server/assets/blog/loading-dock-design-checklist.json"
     },
     {
       "id": "manual-bridge-vs-hydraulic-leveler",
-      "status": "planned",
+      "status": "deferred",
       "category": "أنظمة التحميل والمستودعات",
       "keyword": {
         "en": "loading bridge",
@@ -418,7 +422,8 @@
       ],
       "avoidOverlapWith": [
         "الحلول البسيطة تصنع فرقًا كبيرًا في كفاءة التحميل والتفريغ"
-      ]
+      ],
+      "note": "Deferred 2026-12-01 by the daily task: dock-leveler-selection-guide (25 Nov) already compares the SAB TECH leveler, Inkema RH1 and manual loading bridge side by side, with an FAQ on exactly this difference."
     },
     {
       "id": "horizontal-baler-manual-vs-automatic",
@@ -441,17 +446,19 @@
       "avoidOverlapWith": [
         "مكبس نفايات أفقي: الحل الفعال لضغط النفايات وتحويلها إلى بالات كثيفة",
         "مكبس البلاستيك الأفقي: ضغط آلي عالي الكفاءة"
-      ]
+      ],
+      "note": "Overlap risk: legacy-horizontal-plastic-baler (FAQ on manual vs automatic tying), legacy-horizontal-baler-engineering-guide and legacy-plastic-waste-horizontal-baling. Write only as a decision piece (staffing, throughput, cycle time 24–34 s vs manual tying, bale weight) and link to those posts."
     },
     {
       "id": "baler-safety-operation-checklist",
-      "status": "planned",
+      "status": "published",
       "category": "النفايات وإعادة التدوير",
       "keyword": {
         "en": "baler safety",
         "ar": "سلامة تشغيل المكبس",
         "volume": null,
-        "kd": null
+        "kd": null,
+        "checked": "Semrush qa, 2026-12-01: no measured volume"
       },
       "angle": "Safe operation of vertical balers: interlocks, operator training, daily and monthly checks, bale handling; a printable checklist table. Use safety features named in the catalog only.",
       "products": [
@@ -461,7 +468,9 @@
       "tables": [
         "daily/weekly/monthly checklist table"
       ],
-      "avoidOverlapWith": []
+      "avoidOverlapWith": [],
+      "publishedAt": "2026-12-01T07:05:00+03:00",
+      "file": "server/assets/blog/baler-safety-operation-checklist.json"
     },
     {
       "id": "dock-leveler-maintenance-checklist",
@@ -482,7 +491,8 @@
       ],
       "avoidOverlapWith": [
         "حماية مناطق التحميل: استثمار ذكي لتعزيز كفاءة المستودعات"
-      ]
+      ],
+      "note": "Overlap risk: heavy-machinery-preventive-maintenance (schedule by equipment type) and dock-levelers-efficiency (maintenance section). Go deeper than both: leveler-specific daily/monthly checks, lip and free-fall protection, brush seals."
     },
     {
       "id": "mobile-loading-dock-when-to-use",
@@ -505,11 +515,12 @@
       "avoidOverlapWith": [
         "حلول التحميل المتنقلة: مرونة تشغيلية تواكب متطلبات المستودعات الحديثة",
         "مرونة أكبر في عمليات التحميل: كيف تساعد الحلول المتنقلة على تطوير الخدمات اللوجستية"
-      ]
+      ],
+      "note": "Overlap risk: the legacy post on mobile loading solutions (FAQ: when a mobile ramp replaces a fixed dock) and loading-dock-design-checklist (1 Dec, no-dock options). Consider the keyword \"forklift ramp\" (Semrush qa 2026-12-01: 20/month, KD 16) and a narrower angle (container loading in yards)."
     },
     {
       "id": "pet-can-baler-recycling",
-      "status": "planned",
+      "status": "deferred",
       "category": "النفايات وإعادة التدوير",
       "keyword": {
         "en": "pet bottle baler",
@@ -526,7 +537,8 @@
       ],
       "avoidOverlapWith": [
         "مكبس عبوات PET والعلب العمودي 80 طن"
-      ]
+      ],
+      "note": "Deferred 2026-12-01 by the daily task: the live legacy post on the 80-ton PET and can baler (legacy-vertical-baler-80t) covers PET bottles and cans in depth."
     },
     {
       "id": "industrial-door-types-warehouse",
@@ -571,6 +583,167 @@
         "qualitative comparison"
       ],
       "avoidOverlapWith": []
+    },
+    {
+      "id": "recycling-machines-by-material-qatar",
+      "status": "planned",
+      "category": "النفايات وإعادة التدوير",
+      "keyword": {
+        "en": "recycling machines",
+        "ar": "آلات إعادة التدوير",
+        "volume": 20,
+        "kd": 0,
+        "checked": "Semrush qa, 2026-12-01 (recycling machine 20; Arabic term: no measured volume)"
+      },
+      "angle": "A map of recycling machines by material for businesses in Qatar: cardboard and plastic (vertical and horizontal balers), PET and cans (80T), textiles (textile baler), metal scrap (steel press 35T, metal baler 60T); what each produces and who collects it. Hub that links to the existing guides, not a repeat of them.",
+      "products": [
+        "cardboard-plastic-baler-200",
+        "horizontal-plastic-baler-70",
+        "can-bottle-baler-80",
+        "textile-baler",
+        "steel-press-35t",
+        "metal-baler-60t"
+      ],
+      "tables": [
+        "material-to-machine selection table",
+        "compare_table of bale weight and size"
+      ],
+      "avoidOverlapWith": [
+        "مكابس الكرتون والبلاستيك: كيف تقلل تكاليف إدارة النفايات في المنشآت",
+        "مكبس الخردة المعدنية: كيف يساعد ضغط الحديد والصلب والألومنيوم في تحسين عمليات إعادة التدوير؟"
+      ]
+    },
+    {
+      "id": "cardboard-recycling-program-qatar",
+      "status": "planned",
+      "category": "النفايات وإعادة التدوير",
+      "keyword": {
+        "en": "cardboard recycling",
+        "ar": "إعادة تدوير الكرتون",
+        "volume": 20,
+        "kd": 24,
+        "checked": "Semrush qa, 2026-12-01"
+      },
+      "angle": "Setting up an in-house cardboard recycling stream in a mall, supermarket or warehouse in Qatar: collection points, flattening, the baling station, bale storage, the agreement with the collector and simple records. Process, not machine selection.",
+      "products": [
+        "cardboard-plastic-baler-100",
+        "cardboard-plastic-baler-200",
+        "cardboard-plastic-baler-500"
+      ],
+      "tables": [
+        "programme steps table (step, who, what is needed)"
+      ],
+      "avoidOverlapWith": [
+        "مكبس كرتون عمودي أم أفقي؟ كيف تختار حسب الكمية والمساحة والعمالة في قطر",
+        "سلامة تشغيل المكبس العمودي: إجراء عمل يومي لمكابس الكرتون والبلاستيك في قطر"
+      ]
+    },
+    {
+      "id": "loading-dock-safety-checklist",
+      "status": "planned",
+      "category": "أنظمة التحميل والمستودعات",
+      "keyword": {
+        "en": "loading dock safety",
+        "ar": "سلامة رصيف التحميل",
+        "volume": null,
+        "kd": null,
+        "checked": "Semrush qa, 2026-12-01: no measured volume (loading dock 20, KD 0)"
+      },
+      "angle": "Hazards at the dock edge (truck moving off early, forklift at the edge, platform descent, impact) and the controls in the catalogue: free-fall protection, safety support, interlocking with sectional doors and vehicle restraints, rubber fenders, anti-slip lips; daily checks for the dock team.",
+      "products": [
+        "hydraulic-dock-leveler",
+        "dock-leveler-inkema",
+        "minidock",
+        "retractable-dock-shelter"
+      ],
+      "tables": [
+        "hazard / control / daily check table"
+      ],
+      "avoidOverlapWith": [
+        "كيف تحدد مواصفات رصيف التحميل؟ الحمولة وفرق الارتفاع والتركيب قبل طلب عرض السعر",
+        "تخطيط رصيف التحميل في قطر: القرارات التي تحسمها قبل المعاينة"
+      ]
+    },
+    {
+      "id": "dock-lift-scissor-table-vs-mobile-dock",
+      "status": "planned",
+      "category": "أنظمة التحميل والمستودعات",
+      "keyword": {
+        "en": "dock lift",
+        "ar": "رافعة تحميل للرصيف",
+        "volume": 20,
+        "kd": 7,
+        "checked": "Semrush qa, 2026-12-01 (Arabic term: no measured volume)"
+      },
+      "angle": "Lifting goods between ground level and the truck bed where there is no dock: a fixed scissor lift table vs the mobile loading dock; capacity, lift height, platform, operation. Confirm with SAB TECH whether the scissor lift table is offered for dock use (pit mounting is not in products.json).",
+      "products": [
+        "scissors-lift",
+        "mobile-loading-dock"
+      ],
+      "tables": [
+        "compare_table of the two",
+        "selection table by site"
+      ],
+      "avoidOverlapWith": [
+        "الرافعة المقصية في قطر: طاولة رفع للمواد أم رافعة متحركة للعمل على الارتفاعات؟",
+        "حلول التحميل المتنقلة: مرونة تشغيلية تواكب متطلبات المستودعات الحديثة"
+      ]
+    },
+    {
+      "id": "uvss-specification-checklist",
+      "status": "planned",
+      "category": "الحماية المحيطية",
+      "keyword": {
+        "en": "uvss",
+        "ar": "نظام فحص أسفل المركبات",
+        "volume": 20,
+        "kd": 0,
+        "checked": "Semrush qa, 2026-12-01 (under vehicle inspection system: no measured volume)"
+      },
+      "angle": "What to specify for an under-vehicle surveillance lane at a facility gate in Qatar: vehicle speed range, axle load, IP68, ANPR and central integration, operating temperature, where it sits relative to the road blocker and the guard post. A buyer specification sheet, not a repeat of the live explainer.",
+      "products": [
+        "under-vehicle-surveillance-system",
+        "road-blocker"
+      ],
+      "tables": [
+        "specification checklist table (item, catalogue value, what to confirm on site)"
+      ],
+      "avoidOverlapWith": [
+        "فحص المركبات من الأسفل: تقنية مهمة لتعزيز أمن المداخل الحساسة"
+      ]
+    },
+    {
+      "id": "platform-lift-buildings-qatar",
+      "status": "planned",
+      "blockedBy": "wheelchair-lift in data/products.json: specs give a 60 mm minimum platform height while the features say 0.6 m to 6 m lifting height (PR #61 note); reconcile with SAB TECH first",
+      "category": "أنظمة التحميل والمستودعات",
+      "keyword": {
+        "en": "platform lift",
+        "ar": "رافعة منصة لذوي الاحتياجات الخاصة",
+        "volume": 30,
+        "kd": 0,
+        "checked": "Semrush qa, 2026-12-01 (wheelchair lift and disabled lift: no measured volume)"
+      },
+      "angle": "Where a hydraulic platform lift fits in a building in Qatar (steps at entrances, stages, mezzanines) and what to prepare for the survey: rise, platform size, capacity, enclosure.",
+      "products": [
+        "wheelchair-lift"
+      ],
+      "tables": [
+        "selection table by location"
+      ],
+      "avoidOverlapWith": [
+        "إمكانية الوصول للجميع: كيف تساهم حلول التنقل الحديثة في بناء بيئات أكثر شمولاً واستقلالية؟"
+      ]
     }
-  ]
+  ],
+  "skipWhileOpen": {
+    "pr": 61,
+    "topics": [
+      "waste-compactor-vs-baler",
+      "lifting-equipment-qatar-overview",
+      "scissor-lift-cost-factors-qatar",
+      "automatic-hydraulic-bollard-how-it-works"
+    ],
+    "note": "These four articles are already written in PR #61 (branch content/2026-11-30, open and awaiting the owner because it also changes site code). The daily task skips them while PR #61 is open; once it is merged they are marked published by that PR. Remove this block after PR #61 is merged or closed."
+  }
 }
