@@ -69,7 +69,13 @@ export default defineNuxtConfig({
     '/en/products/high-security-shallow-road-blocker-pas68': { redirect: { to: '/en/products/high-security-shallow-road-blocker', statusCode: 301 } },
     // The steel press is rated 35 t, not 50 t (Bestolex brochure, 30 Nov 2026) → the old slug moves permanently.
     '/products/steel-press-50t': { redirect: { to: '/products/steel-press-35t', statusCode: 301 } },
-    '/en/products/steel-press-50t': { redirect: { to: '/en/products/steel-press-35t', statusCode: 301 } }
+    '/en/products/steel-press-50t': { redirect: { to: '/en/products/steel-press-35t', statusCode: 301 } },
+    // The four Garsite refueller pages became one page with a comparison table (owner, 2 Dec 2026).
+    // Each old URL lands on its own truck's tab.
+    ...Object.fromEntries([1, 2, 3, 4].flatMap(n => [
+      [`/products/garsite-10000-gallon-truck-${n}`, { redirect: { to: `/products/garsite-aircraft-refuellers?truck=${n}`, statusCode: 301 } }],
+      [`/en/products/garsite-10000-gallon-truck-${n}`, { redirect: { to: `/en/products/garsite-aircraft-refuellers?truck=${n}`, statusCode: 301 } }]
+    ]))
   },
   modules: [
     '@nuxtjs/tailwindcss',

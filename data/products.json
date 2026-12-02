@@ -9247,413 +9247,99 @@
       "ar": "آلات ومعدات ثقيلة",
       "en": "Heavy Machinery & Equipment"
     },
-    "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/card-v3.png",
+    "image": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
     "description": {
       "ar": "تشكيلة متخصصة من الآلات والمعدات الثقيلة ومعدات تزويد الوقود ذات الكفاءة العالية.",
       "en": "Specialized heavy machinery, refueling equipment, and heavy-duty industrial solutions."
     },
     "products": [
       {
-        "id": "garsite-10000-gallon-truck-1",
+        "id": "garsite-aircraft-refuellers",
         "name": {
-          "ar": "شاحنة تزويد الطائرات بالوقود جارسيت 2011 سعة 10,000 جالون – رقم 1، نحو 4,645 ساعة تشغيل",
-          "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 1, about 4,645 hours"
+          "ar": "شاحنات جارسيت لتزويد الطائرات بالوقود سعة 10,000 جالون (2011) – 4 شاحنات",
+          "en": "Garsite 10,000-Gallon Aircraft Refuellers (2011) – 4 Trucks"
         },
-        "coverImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/1.jpg",
-        "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/1.jpg",
+        "brand": "Garsite",
+        "image": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
+        "coverImage": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
+        "cardImage": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
+        "images": [
+          "/products/garsite-aircraft-refuellers/truck-1/card.webp",
+          "/products/garsite-aircraft-refuellers/truck-2/card.webp",
+          "/products/garsite-aircraft-refuellers/truck-3/card.webp",
+          "/products/garsite-aircraft-refuellers/truck-4/card.webp"
+        ],
         "description": {
-          "ar": "تقدم بيستوليكس شاحنة تزويد الطائرات بالوقود المستعملة طراز جارسيت 2011 بسعة خزان اسمية تبلغ 10,000 جالون أمريكي (ما يعادل 37,854 لتر تقريباً).\n\nتم تشغيل الشاحنة سابقاً في مطار حمد الدولي في دولة قطر، وهي مصممة خصيصاً لعمليات ومناولة وقود الطيران والمطارات. تجمع الشاحنة بين نظام جارسيت لتزويد وقود الطائرات، ومحرك QSC240، وناقل حركة 3000HS، مع مكونات قياس وتحكم مخصصة لوقود الطيران.\n\nالشاحنة متواجدة حالياً في دولة قطر ومتاحة للمعاينة والفحص الفني والشراء التجاري.",
-          "en": "Bestolex offers this used 2011 Garsite aircraft refueller truck with a nominal tank capacity of 10,000 US gallons, equivalent to approximately 37,854 litres.\n\nThe unit was previously operated at Hamad International Airport in Qatar and is designed for airport and aviation fuel-handling applications. It combines a Garsite aviation refuelling system, a QSC240 engine, a 3000HS transmission and dedicated aviation-grade metering and fuel-control components.\n\nThe truck is currently located in Qatar and is available for buyer inspection, technical evaluation and commercial purchase."
+          "en": "Four used 2011 Garsite aircraft refuellers that previously operated at Hamad International Airport in Qatar. Each carries a 10,000 US gallon (about 37,854 litre) tank, a 10MSD-2 aviation meter rated at 300 GPM and 150 PSI, a QSC240 engine and a 3000HS transmission on an RF10RD-1-1C chassis rated at 105,000 lb GVWR. Recorded hours run from about 4,645 to 6,093. The trucks are in Doha, Qatar, open to inspection before purchase, and shipped to any country.",
+          "ar": "أربع شاحنات جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، عملت سابقاً في مطار حمد الدولي في قطر. في كل شاحنة خزان سعته 10,000 جالون أمريكي (نحو 37,854 لتراً)، وعداد وقود طيران 10MSD-2 بتدفق مقنن 300 جالون/دقيقة وضغط 150 PSI، ومحرك QSC240 وناقل حركة 3000HS، على شاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093 ساعة. الشاحنات موجودة في الدوحة، قطر، ومتاحة للمعاينة قبل الشراء، ونشحنها إلى أي دولة."
+        },
+        "summary": {
+          "en": "Four used 2011 Garsite aircraft refuellers, 10,000 US gallons each, ex-Hamad International Airport, with about 4,645 to 6,093 recorded hours. All four are in Doha, Qatar, open to inspection, sold singly or together, and shipped to any country.",
+          "ar": "أربع شاحنات جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، سعة كل منها 10,000 جالون أمريكي، عملت في مطار حمد الدولي، وساعات تشغيلها المسجلة من نحو 4,645 إلى 6,093. الأربع في الدوحة، قطر، ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة."
         },
         "stats": {
+          "en": [
+            {
+              "label": "Trucks available",
+              "value": "4"
+            },
+            {
+              "label": "Tank, each",
+              "value": "10,000 US gal"
+            },
+            {
+              "label": "Recorded hours",
+              "value": "4,645 – 6,093"
+            },
+            {
+              "label": "Meter",
+              "value": "300 GPM / 150 PSI"
+            }
+          ],
           "ar": [
             {
-              "label": "سعة الخزان",
+              "label": "الشاحنات المتاحة",
+              "value": "4"
+            },
+            {
+              "label": "سعة خزان كل شاحنة",
               "value": "10,000 جالون"
             },
             {
-              "label": "سنة الصنع",
-              "value": "2011"
+              "label": "ساعات التشغيل المسجلة",
+              "value": "4,645 – 6,093"
             },
             {
-              "label": "ساعات التشغيل",
-              "value": "4,644.5 ساعة"
-            },
-            {
-              "label": "المحرك",
-              "value": "QSC240"
-            },
-            {
-              "label": "ناقل الحركة",
-              "value": "3000HS"
-            },
-            {
-              "label": "الموقع",
-              "value": "دولة قطر"
+              "label": "العداد",
+              "value": "300 جالون/دقيقة / 150 PSI"
             }
-          ],
-          "en": [
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gal"
-            },
-            {
-              "label": "Year Built",
-              "value": "2011"
-            },
-            {
-              "label": "Operating Hours",
-              "value": "4,644.5 Hrs"
-            },
-            {
-              "label": "Engine",
-              "value": "QSC240"
-            },
-            {
-              "label": "Transmission",
-              "value": "3000HS"
-            },
-            {
-              "label": "Location",
-              "value": "Qatar"
-            }
-          ]
-        },
-        "features": {
-          "ar": [
-            "خزان وقود عالي السعة 10,000 جالون أمريكي (37,854 لتر تقريباً).",
-            "نظام قياس Liquid Controls بمعدل تدفق مقنن 300 جالون/دقيقة وضغط 150 رطل/بوصة مربعة.",
-            "محرك قوي وموثوق QSC240 مع ناقل حركة أوتوماتيكي 3000HS.",
-            "لوحة تحكم متكاملة تشمل مؤشرات الضغط، وصمامات التحكم، وأنظمة تفريغ الهواء، ومفتاح إيقاف الطوارئ.",
-            "سجل تشغيلي في مطار حمد الدولي بقطر مع ساعات تشغيل مسجلة تقارب 4,644.5 ساعة.",
-            "متوافقة مع عمليات وقود الطائرات Jet A-1 ومزودة بوعاء ترشيح وفحص عالي الكفاءة."
-          ],
-          "en": [
-            "High-capacity 10,000 US Gallon (approx. 37,854 Litres) fuel tank.",
-            "Liquid Controls aviation meter with 300 GPM rated flow and 150 PSI max pressure.",
-            "Reliable QSC240 engine paired with 3000HS transmission.",
-            "Integrated control panel with pressure gauges, valve controls, air eliminator, and emergency shutdown.",
-            "Operational history at Hamad International Airport, Qatar with approx. 4,644.5 recorded hours.",
-            "Suitable for Jet A-1 aviation fuel operations with heavy-duty filtration and pressure control."
           ]
         },
         "specs": {
-          "ar": [
-            {
-              "label": "نوع المعدة",
-              "value": "شاحنة تزويد وقود الطائرات (Aircraft Refueller)"
-            },
-            {
-              "label": "رقم الوحدة",
-              "value": "Truck No. 1"
-            },
-            {
-              "label": "الشركة المصنعة",
-              "value": "Garsite LLC"
-            },
-            {
-              "label": "طراز جارسيت",
-              "value": "10MS-800A-FL-AEDAS"
-            },
-            {
-              "label": "الرقم التسلسلي لجارسيت",
-              "value": "6427"
-            },
-            {
-              "label": "تاريخ تصنيع جارسيت",
-              "value": "فبراير 2011"
-            },
-            {
-              "label": "سعة الخزان",
-              "value": "10,000 جالون أمريكي (~37,854 لتر)"
-            },
-            {
-              "label": "طراز المحرك",
-              "value": "QSC240 (رقم تسلسلي: 73170984)"
-            },
-            {
-              "label": "طراز ناقل الحركة",
-              "value": "3000HS (رقم تسلسلي: 6510984510)"
-            },
-            {
-              "label": "طراز الشاسيه",
-              "value": "RF10RD-1-1C (رقم تسلسلي: 1223)"
-            },
-            {
-              "label": "الوزن الإجمالي المقنن (GVWR)",
-              "value": "105,000 رطل"
-            },
-            {
-              "label": "ساعات التشغيل المسجلة",
-              "value": "نحو 4,644.5 ساعة"
-            },
-            {
-              "label": "العداد والقياس",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
-            },
-            {
-              "label": "مصنع الخزان",
-              "value": "Walker Transport (رقم تسلسلي: 1F9PC2023T1011111)"
-            },
-            {
-              "label": "وعاء الضغط",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "الحالة والموقع",
-              "value": "مستعملة - متواجدة في قطر (متاحة للمعاينة)"
-            }
-          ],
           "en": [
             {
-              "label": "Equipment Type",
-              "value": "Aircraft Refueller Truck"
-            },
-            {
-              "label": "Unit Reference",
-              "value": "Truck No. 1"
+              "label": "Equipment type",
+              "value": "Aircraft refueller truck (used)"
             },
             {
               "label": "Manufacturer",
               "value": "Garsite LLC"
             },
             {
-              "label": "Garsite Model",
-              "value": "10MS-800A-FL-AEDAS"
+              "label": "Units available",
+              "value": "4 (Truck No. 1 to 4)"
             },
             {
-              "label": "Garsite Serial Number",
-              "value": "6427"
-            },
-            {
-              "label": "Manufacturing Date",
-              "value": "February 2011"
-            },
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gallons (~37,854 Litres)"
-            },
-            {
-              "label": "Engine Model",
-              "value": "QSC240 (Serial: 73170984)"
-            },
-            {
-              "label": "Transmission Model",
-              "value": "3000HS (Serial: 6510984510)"
-            },
-            {
-              "label": "Chassis Model",
-              "value": "RF10RD-1-1C (Serial: 1223)"
-            },
-            {
-              "label": "GVWR",
-              "value": "105,000 lb"
-            },
-            {
-              "label": "Recorded Operating Hours",
-              "value": "Approx. 4,644.5 Hours"
-            },
-            {
-              "label": "Fuel Meter",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
-            },
-            {
-              "label": "Tank Manufacturer",
-              "value": "Walker Transport (VIN: 1F9PC2023T1011111)"
-            },
-            {
-              "label": "Pressure Vessel",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "Condition & Location",
-              "value": "Used - Located in Qatar (Inspection Available)"
-            }
-          ]
-        },
-        "featureImages": [
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/4.PNG",
-            "label": {
-              "ar": "وحدة الفلترة وتمديدات الأنابيب",
-              "en": "Filtration Vessel & Piping System"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/5.PNG",
-            "label": {
-              "ar": "المضخات ومحابس التحكم الهيدروليكية",
-              "en": "Pumps & Hydraulic Control Valves"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/7.PNG",
-            "label": {
-              "ar": "لوحة التحكم الرئيسية ومقاييس الضغط",
-              "en": "Main Control Panel & Pressure Gauges"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/10.PNG",
-            "label": {
-              "ar": "لوحة بيانات المصنع Garsite الرسمية",
-              "en": "Official Garsite Manufacturer ID Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/11.PNG",
-            "label": {
-              "ar": "عداد ساعات التشغيل (4,644.5 ساعة)",
-              "en": "Hour Meter Gauge (4,644.5 Hours)"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/12.PNG",
-            "label": {
-              "ar": "لوحة بيانات عداد الوقود Liquid Controls",
-              "en": "Liquid Controls Meter Nameplate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/13.PNG",
-            "label": {
-              "ar": "لوحة مواصفات خزان Walker Transport",
-              "en": "Walker Transport Tank Specification Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/14.PNG",
-            "label": {
-              "ar": "شهادة وعاء الضغط Superior Co.",
-              "en": "Superior Co. Pressure Vessel Nameplate"
-            }
-          }
-        ],
-        "images": [
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/card-v3.png",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/1.jpg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/2.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/3.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/4.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/5.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/6.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/7.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/8.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/9.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/10.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/11.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/12.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/13.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/14.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/15.PNG"
-        ],
-        "cardImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-1/card-v3.png",
-        "seo": {
-          "title": {
-            "ar": "شاحنة تزويد طائرات جارسيت رقم 1: نحو 4,645 ساعة تشغيل",
-            "en": "Garsite Aircraft Refueling Truck No. 1: About 4,645 Hours"
-          },
-          "description": {
-            "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 لتزويد الطائرات بالوقود سعة 10,000 جالون، ساعات تشغيلها نحو 4,644.5، وهي الأقل بين شاحناتنا الأربع.",
-            "en": "This used 2011 Garsite 10,000-gallon aircraft refueller has about 4,644.5 hours, the fewest of our four trucks. It is available to inspect in Qatar."
-          }
-        },
-        "brand": "Garsite",
-        "summary": {
-          "ar": "شاحنة جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، سعة 10,000 جالون أمريكي، وهي الأقل ساعات تشغيل بين الشاحنات الأربع (نحو 4,644.5 ساعة مسجلة). حزمة التزويد 10MS-800A-FL-AEDAS (الرقم التسلسلي 6427) من تصنيع فبراير 2011، وعملت في مطار حمد الدولي، ومتاحة للمعاينة في قطر.",
-          "en": "A used 2011 Garsite aircraft refueller, 10,000 US gallons, with the fewest operating hours of the four trucks (about 4,644.5 recorded hours). Its 10MS-800A-FL-AEDAS refuelling package (serial 6427) dates from February 2011; it worked at Hamad International Airport and is available to inspect in Qatar."
-        },
-        "faq": {
-          "ar": [
-            {
-              "q": "ما الذي يميز هذه الشاحنة عن الشاحنات الثلاث الأخرى؟",
-              "a": "أنها الأقل ساعات تشغيل: نحو 4,644.5 ساعة، مقابل 5,055.9 و5,865 و6,093 ساعة للشاحنات 2 و3 و4. وتذكر بياناتها وعاء ترشيح دون عدد العناصر أو معدل التدفق، ولا تذكر مادة الخزان، فيُتحقق منهما في المعاينة."
-            },
-            {
-              "q": "ما سعة الخزان ومعدل التزويد؟",
-              "a": "سعة الخزان 10,000 جالون أمريكي (نحو 37,854 لتراً)، ونظام القياس 10MSD-2 بمعدل تدفق مقنن 300 جالون/دقيقة وضغط أقصى 150 PSI. وهذه الوحدة هي الشاحنة رقم 1 بشاسيه RF10RD-1-1C (رقم تسلسلي: 1223) وساعات تشغيلها المسجَّلة نحو 4,644.5 ساعة."
-            },
-            {
-              "q": "هل يمكن معاينة الشاحنة وفحصها قبل الشراء؟",
-              "a": "نعم. الشاحنة موجودة في قطر ومتاحة للمعاينة والفحص الفني. ونوصي بفحص نظام التزويد والترشيح والقياس ومراجعة سجلات الصيانة قبل الشراء. ويُظهر سجلّ هذه الوحدة نحو 4,644.5 ساعة ومحركاً QSC240 (رقم تسلسلي: 73170984)."
-            },
-            {
-              "q": "كيف أحصل على عرض للشاحنة؟",
-              "a": "تواصل مع بيستوليكس عبر نموذج طلب عرض السعر أو واتساب على +974 51505014، ونرتب لك المعاينة ونرسل بيانات الشاحنة. واذكر رقم الوحدة (1) في طلبك لنرسل بياناتها ووثائقها."
-            }
-          ],
-          "en": [
-            {
-              "q": "What sets this truck apart from the other three?",
-              "a": "It has the fewest hours: about 4,644.5, against 5,055.9, 5,865 and 6,093 for trucks 2, 3 and 4. Its data mentions filtration but gives no element count or flow rate, and does not list the tank material, so check both at the viewing."
-            },
-            {
-              "q": "What are the tank capacity and delivery rate?",
-              "a": "The tank holds 10,000 US gallons (about 37,854 litres), and the 10MSD-2 meter is rated at 300 GPM with a 150 PSI maximum pressure. This unit is Truck No. 1, chassis RF10RD-1-1C (Serial: 1223), with Approx. 4,644.5 Hours recorded."
-            },
-            {
-              "q": "Can the truck be inspected before purchase?",
-              "a": "Yes. The truck is in Qatar and available for viewing and technical inspection. We recommend checking the fuelling, filtration and metering systems and the maintenance records before purchase. The record for this unit shows Approx. 4,644.5 Hours and a QSC240 (Serial: 73170984) engine."
-            },
-            {
-              "q": "How do I get an offer for this truck?",
-              "a": "Contact Bestolex through the quote form or WhatsApp on +974 51505014; we arrange the viewing and send the truck data. Quote the unit reference (Truck No. 1) in your request so we send its data and documents."
-            }
-          ]
-        },
-        "comparisonGroup": "garsite-refuellers"
-      },
-      {
-        "id": "garsite-10000-gallon-truck-2",
-        "name": {
-          "ar": "شاحنة تزويد الطائرات بالوقود جارسيت 2011 سعة 10,000 جالون – رقم 2، فلترة 27 عنصراً",
-          "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 2, 27-element filtration"
-        },
-        "coverImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/1.PNG",
-        "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/1.PNG",
-        "description": {
-          "ar": "تقدم بيستوليكس شاحنة تزويد الطائرات بالوقود المستعملة طراز جارسيت 2011 بسعة خزان اسمية تبلغ 10,000 جالون أمريكي (ما يعادل 37,854 لتر تقريباً).\n\nتم تشغيل الشاحنة سابقاً في مطار حمد الدولي في دولة قطر، وهي مصممة خصيصاً لعمليات ومناولة وقود الطيران والمطارات. تجمع الشاحنة بين نظام جارسيت لتزويد وقود الطائرات، ومحرك QSC240، وناقل حركة 3000HS، مع نظام فلترة وتنقية متطور من Parker Velcon ومكونات قياس وتحكم مخصصة لوقود الطيران.\n\nالشاحنة متواجدة حالياً في دولة قطر ومتاحة للمعاينة والفحص الفني والشراء التجاري.",
-          "en": "Bestolex offers this used 2011 Garsite aircraft refueller truck with a nominal tank capacity of 10,000 US gallons, equivalent to approximately 37,854 litres.\n\nThe unit was previously operated at Hamad International Airport in Qatar and is designed for airport and aviation fuel-handling applications. It combines a Garsite aviation refuelling package, a QSC240 engine, a 3000HS transmission, aviation-grade metering and Parker Velcon filtration components.\n\nThe truck is currently located in Qatar and is available for buyer inspection, technical evaluation and commercial purchase."
-        },
-        "stats": {
-          "ar": [
-            {
-              "label": "سعة الخزان",
-              "value": "10,000 جالون"
-            },
-            {
-              "label": "سنة الصنع",
+              "label": "Year",
               "value": "2011"
             },
             {
-              "label": "ساعات التشغيل",
-              "value": "5,055.9 ساعة"
+              "label": "Tank capacity",
+              "value": "10,000 US gallons (~37,854 litres) each"
             },
             {
-              "label": "المحرك",
-              "value": "QSC240"
-            },
-            {
-              "label": "ناقل الحركة",
-              "value": "3000HS"
-            },
-            {
-              "label": "الموقع",
-              "value": "دولة قطر"
-            }
-          ],
-          "en": [
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gal"
-            },
-            {
-              "label": "Year Built",
-              "value": "2011"
-            },
-            {
-              "label": "Operating Hours",
-              "value": "5,055.9 Hrs"
+              "label": "Aviation fuel meter",
+              "value": "10MSD-2, 300 GPM / 150 PSI"
             },
             {
               "label": "Engine",
@@ -9664,691 +9350,50 @@
               "value": "3000HS"
             },
             {
-              "label": "Location",
-              "value": "Qatar"
-            }
-          ]
-        },
-        "features": {
-          "ar": [
-            "خزان وقود عالي السعة 10,000 جالون أمريكي (37,854 لتر تقريباً).",
-            "نظام فلترة ومراقبة متطور Parker Velcon (طراز CDF-230P مع 27 عنصر ترشيح وتدفق تشغيلي حتى 810 جالون/دقيقة).",
-            "نظام قياس Liquid Controls بمعدل تدفق مقنن 300 جالون/دقيقة وضغط 150 رطل/بوصة مربعة.",
-            "محرك قوي وموثوق QSC240 مع ناقل حركة أوتوماتيكي 3000HS.",
-            "لوحة تحكم متكاملة تشمل مؤشرات الضغط، وصمامات التحكم، وأنظمة تفريغ الهواء، ومفتاح إيقاف الطوارئ.",
-            "سجل تشغيلي في مطار حمد الدولي بقطر مع ساعات تشغيل مسجلة تقارب 5,055.9 ساعة."
-          ],
-          "en": [
-            "High-capacity 10,000 US Gallon (approx. 37,854 Litres) fuel tank.",
-            "Advanced Parker Velcon filter monitor system (CDF-230P with 27 elements and up to 810 USGPM operating flow).",
-            "Liquid Controls aviation meter with 300 GPM rated flow and 150 PSI max pressure.",
-            "Reliable QSC240 engine paired with 3000HS transmission.",
-            "Integrated control panel with pressure gauges, valve controls, air eliminator, and emergency shutdown.",
-            "Operational history at Hamad International Airport, Qatar with approx. 5,055.9 recorded hours."
-          ]
-        },
-        "specs": {
-          "ar": [
-            {
-              "label": "نوع المعدة",
-              "value": "شاحنة تزويد وقود الطائرات (Aircraft Refueller)"
-            },
-            {
-              "label": "رقم الوحدة",
-              "value": "Truck No. 2"
-            },
-            {
-              "label": "حزمة التزويد",
-              "value": "Garsite Aviation Refuelling Equipment"
-            },
-            {
-              "label": "تاريخ تصنيع الشاسيه والخزان",
-              "value": "يناير 2011"
-            },
-            {
-              "label": "سعة الخزان",
-              "value": "10,000 جالون أمريكي (~37,854 لتر)"
-            },
-            {
-              "label": "طراز المحرك",
-              "value": "QSC240 (رقم تسلسلي: 73165606)"
-            },
-            {
-              "label": "طراز ناقل الحركة",
-              "value": "3000HS (رقم تسلسلي: 6510984509)"
-            },
-            {
-              "label": "طراز الشاسيه",
-              "value": "RF10RD-1-1C (رقم تسلسلي: 1293)"
-            },
-            {
-              "label": "الوزن الإجمالي المقنن (GVWR)",
-              "value": "105,000 رطل"
-            },
-            {
-              "label": "ساعات التشغيل المسجلة",
-              "value": "نحو 5,055.9 ساعة"
-            },
-            {
-              "label": "العداد والقياس",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
-            },
-            {
-              "label": "نظام الفلترة والترشيح",
-              "value": "Parker Velcon CDF-230P (27 عنصر - 810 USGPM)"
-            },
-            {
-              "label": "مصنع الخزان",
-              "value": "Walker Transport"
-            },
-            {
-              "label": "وعاء الضغط",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "الحالة والموقع",
-              "value": "مستعملة - متواجدة في قطر (متاحة للمعاينة)"
-            }
-          ],
-          "en": [
-            {
-              "label": "Equipment Type",
-              "value": "Aircraft Refueller Truck"
-            },
-            {
-              "label": "Unit Reference",
-              "value": "Truck No. 2"
-            },
-            {
-              "label": "Refuelling Package",
-              "value": "Garsite Aviation Refuelling Equipment"
-            },
-            {
-              "label": "Chassis & Tank Build Date",
-              "value": "January 2011"
-            },
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gallons (~37,854 Litres)"
-            },
-            {
-              "label": "Engine Model",
-              "value": "QSC240 (Serial: 73165606)"
-            },
-            {
-              "label": "Transmission Model",
-              "value": "3000HS (Serial: 6510984509)"
-            },
-            {
-              "label": "Chassis Model",
-              "value": "RF10RD-1-1C (Serial: 1293)"
+              "label": "Chassis model",
+              "value": "RF10RD-1-1C"
             },
             {
               "label": "GVWR",
-              "value": "105,000 lb"
+              "value": "105,000 lb (~47,600 kg)"
             },
             {
-              "label": "Recorded Operating Hours",
-              "value": "Approx. 5,055.9 Hours"
+              "label": "Recorded operating hours",
+              "value": "About 4,645 to 6,093"
             },
             {
-              "label": "Fuel Meter",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
-            },
-            {
-              "label": "Filtration System",
-              "value": "Parker Velcon CDF-230P (27 Elements - 810 USGPM)"
-            },
-            {
-              "label": "Tank Manufacturer",
-              "value": "Walker Transport"
-            },
-            {
-              "label": "Pressure Vessel",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "Condition & Location",
-              "value": "Used - Located in Qatar (Inspection Available)"
-            }
-          ]
-        },
-        "featureImages": [
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/5.PNG",
-            "label": {
-              "ar": "وحدة بكرات خراطيم التزويد والتمديدات",
-              "en": "Hose Reel & Refuelling Connections"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/6.PNG",
-            "label": {
-              "ar": "نظام فلترة وتنقية الوقود Parker Velcon",
-              "en": "Parker Velcon Aviation Fuel Filtration Vessel"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/7.PNG",
-            "label": {
-              "ar": "لوحة التحكم والمحابس ومقاييس الضغط",
-              "en": "Main Control Panel & Pressure Gauges"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/8.PNG",
-            "label": {
-              "ar": "مضخات الوقود ودوائر التحكم الهيدروليكية",
-              "en": "Fuel Pumps & Hydraulic Piping Circuits"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/9.PNG",
-            "label": {
-              "ar": "عداد ساعات التشغيل (5,055.9 ساعة)",
-              "en": "Hour Meter Gauge (5,055.9 Hours)"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/10.PNG",
-            "label": {
-              "ar": "لوحة بيانات عداد الوقود Liquid Controls",
-              "en": "Liquid Controls Meter Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/11.PNG",
-            "label": {
-              "ar": "شهادة وعاء الضغط Superior Co.",
-              "en": "Superior Co. Pressure Vessel Nameplate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/12.PNG",
-            "label": {
-              "ar": "لوحة مواصفات خزان Walker Transport",
-              "en": "Walker Transport Tank Specification Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/13.PNG",
-            "label": {
-              "ar": "لوحة بيانات نظام الفلترة Parker Velcon",
-              "en": "Parker Velcon Filter Monitor Data Plate"
-            }
-          }
-        ],
-        "images": [
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/card-v3.png",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/1.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/2.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/3.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/4.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/5.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/6.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/7.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/8.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/9.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/10.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/11.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/12.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/13.PNG",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/14.PNG"
-        ],
-        "cardImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-2/card-v3.png",
-        "seo": {
-          "title": {
-            "ar": "شاحنة تزويد طائرات جارسيت رقم 2: فلترة 27 عنصراً",
-            "en": "Garsite Aircraft Refueling Truck No. 2: 27-Element Filter"
-          },
-          "description": {
-            "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 لتزويد الطائرات بالوقود سعة 10,000 جالون، بفلترة 27 عنصراً حتى 810 جالون/دقيقة ونحو 5,055.9 ساعة تشغيل.",
-            "en": "This used 2011 Garsite 10,000-gallon refueller has 27-element filtration rated to 810 GPM and about 5,055.9 hours at Hamad International Airport."
-          }
-        },
-        "brand": "Garsite",
-        "summary": {
-          "ar": "شاحنة جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، سعة 10,000 جالون أمريكي، مزودة بنظام فلترة ومراقبة من 27 عنصر ترشيح بتدفق تشغيلي حتى 810 جالون/دقيقة، وساعات تشغيلها المسجلة نحو 5,055.9 ساعة. الشاسيه والخزان من تصنيع يناير 2011، وعملت في مطار حمد الدولي، ومتاحة للمعاينة في قطر.",
-          "en": "A used 2011 Garsite aircraft refueller, 10,000 US gallons, fitted with a 27-element filtration and monitoring system rated up to 810 GPM, with about 5,055.9 recorded operating hours. Chassis and tank date from January 2011; it worked at Hamad International Airport and is available to inspect in Qatar."
-        },
-        "faq": {
-          "ar": [
-            {
-              "q": "ما الذي يميز هذه الشاحنة عن الشاحنات الثلاث الأخرى؟",
-              "a": "أنها الأقل ساعات تشغيل بين الشاحنات المزودة بنظام فلترة من 27 عنصراً (نحو 5,055.9 ساعة، مقابل 5,865 و6,093 للشاحنتين 3 و4)، وأن الشاسيه والخزان من تصنيع يناير 2011."
-            },
-            {
-              "q": "ما سعة الخزان ومعدل التزويد؟",
-              "a": "سعة الخزان 10,000 جالون أمريكي (نحو 37,854 لتراً)، ونظام القياس 10MSD-2 بمعدل تدفق مقنن 300 جالون/دقيقة وضغط أقصى 150 PSI. وهذه الوحدة هي الشاحنة رقم 2 بشاسيه RF10RD-1-1C (رقم تسلسلي: 1293) وساعات تشغيلها المسجَّلة نحو 5,055.9 ساعة."
-            },
-            {
-              "q": "هل يمكن معاينة الشاحنة وفحصها قبل الشراء؟",
-              "a": "نعم. الشاحنة موجودة في قطر ومتاحة للمعاينة والفحص الفني. ونوصي بفحص نظام التزويد والترشيح والقياس ومراجعة سجلات الصيانة قبل الشراء. ويُظهر سجلّ هذه الوحدة نحو 5,055.9 ساعة ومحركاً QSC240 (رقم تسلسلي: 73165606)."
-            },
-            {
-              "q": "كيف أحصل على عرض للشاحنة؟",
-              "a": "تواصل مع بيستوليكس عبر نموذج طلب عرض السعر أو واتساب على +974 51505014، ونرتب لك المعاينة ونرسل بيانات الشاحنة. واذكر رقم الوحدة (2) في طلبك لنرسل بياناتها ووثائقها."
-            }
-          ],
-          "en": [
-            {
-              "q": "What sets this truck apart from the other three?",
-              "a": "Of the trucks with the 27-element filtration system, it has the fewest hours (about 5,055.9, against 5,865 and 6,093 for trucks 3 and 4); its chassis and tank date from January 2011."
-            },
-            {
-              "q": "What are the tank capacity and delivery rate?",
-              "a": "The tank holds 10,000 US gallons (about 37,854 litres), and the 10MSD-2 meter is rated at 300 GPM with a 150 PSI maximum pressure. This unit is Truck No. 2, chassis January 2011, with Approx. 5,055.9 Hours recorded."
-            },
-            {
-              "q": "Can the truck be inspected before purchase?",
-              "a": "Yes. The truck is in Qatar and available for viewing and technical inspection. We recommend checking the fuelling, filtration and metering systems and the maintenance records before purchase. The record for this unit shows Approx. 5,055.9 Hours and a QSC240 (Serial: 73165606) engine."
-            },
-            {
-              "q": "How do I get an offer for this truck?",
-              "a": "Contact Bestolex through the quote form or WhatsApp on +974 51505014; we arrange the viewing and send the truck data. Quote the unit reference (Truck No. 2) in your request so we send its data and documents."
-            }
-          ]
-        },
-        "comparisonGroup": "garsite-refuellers"
-      },
-      {
-        "id": "garsite-10000-gallon-truck-3",
-        "name": {
-          "ar": "شاحنة تزويد الطائرات بالوقود جارسيت 2011 سعة 10,000 جالون – رقم 3، خزان فولاذ مقاوم للصدأ",
-          "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 3, stainless steel tank"
-        },
-        "coverImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/1.jpeg",
-        "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/1.jpeg",
-        "description": {
-          "ar": "تقدم بيستوليكس شاحنة تزويد الطائرات بالوقود المستعملة طراز جارسيت 2011 بسعة خزان اسمية تبلغ 10,000 جالون أمريكي (ما يعادل 37,854 لتر تقريباً).\n\nتم تشغيل الشاحنة سابقاً في مطار حمد الدولي في دولة قطر، وهي مصممة خصيصاً لعمليات ومناولة وقود الطيران والمطارات. تجمع الشاحنة بين حزمة جارسيت 10MS-800A-FL-AEDAS لتزويد وقود الطائرات، ومحرك QSC240، وناقل حركة 3000HS، مع نظام فلترة وتنقية متطور من Parker Velcon ومكونات قياس وتحكم مخصصة لوقود الطيران.\n\nالشاحنة متواجدة حالياً في دولة قطر ومتاحة للمعاينة والفحص الفني والشراء التجاري.",
-          "en": "Bestolex offers this used 2011 Garsite aircraft refueller truck with a nominal tank capacity of 10,000 US gallons, equivalent to approximately 37,854 litres.\n\nThe unit was previously operated at Hamad International Airport in Qatar and is designed for airport and aviation fuel-handling applications. It combines a Garsite aviation refuelling package, a QSC240 engine, a 3000HS transmission, aviation-grade metering and Parker Velcon filtration components.\n\nThe truck is currently located in Qatar and is available for buyer inspection, technical evaluation and commercial purchase."
-        },
-        "stats": {
-          "ar": [
-            {
-              "label": "سعة الخزان",
-              "value": "10,000 جالون"
-            },
-            {
-              "label": "سنة الصنع",
-              "value": "2011"
-            },
-            {
-              "label": "ساعات التشغيل",
-              "value": "5,865 ساعة"
-            },
-            {
-              "label": "المحرك",
-              "value": "QSC240"
-            },
-            {
-              "label": "ناقل الحركة",
-              "value": "3000HS"
-            },
-            {
-              "label": "الموقع",
-              "value": "دولة قطر"
-            }
-          ],
-          "en": [
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gal"
-            },
-            {
-              "label": "Year Built",
-              "value": "2011"
-            },
-            {
-              "label": "Operating Hours",
-              "value": "5,865 Hrs"
-            },
-            {
-              "label": "Engine",
-              "value": "QSC240"
-            },
-            {
-              "label": "Transmission",
-              "value": "3000HS"
+              "label": "Previous operation",
+              "value": "Hamad International Airport, Qatar"
             },
             {
               "label": "Location",
-              "value": "Qatar"
+              "value": "Doha, Qatar (open to inspection)"
             }
-          ]
-        },
-        "features": {
-          "ar": [
-            "خزان وقود عالي السعة 10,000 جالون أمريكي مصنوع من الستانلس ستيل المقاوم للصدأ SA-240 304.",
-            "نظام فلترة ومراقبة متطور Parker Velcon (طراز CDF-230P مع 27 عنصر ترشيح وتدفق تشغيلي حتى 810 جالون/دقيقة).",
-            "حزمة تزويد وقود معتمدة من Garsite طراز 10MS-800A-FL-AEDAS (رقم تسلسلي: 6428).",
-            "نظام قياس Liquid Controls بمعدل تدفق مقنن 300 جالون/دقيقة وضغط 150 رطل/بوصة مربعة.",
-            "محرك قوي وموثوق QSC240 مع ناقل حركة أوتوماتيكي 3000HS.",
-            "سجل تشغيلي في مطار حمد الدولي بقطر مع ساعات تشغيل مسجلة تقارب 5,865 ساعة."
           ],
-          "en": [
-            "High-capacity 10,000 US Gallon fuel tank constructed with SA-240 304 stainless steel.",
-            "Advanced Parker Velcon filter monitor system (CDF-230P with 27 elements and up to 810 USGPM operating flow).",
-            "Garsite certified refuelling package model 10MS-800A-FL-AEDAS (Serial: 6428).",
-            "Liquid Controls aviation meter with 300 GPM rated flow and 150 PSI max pressure.",
-            "Reliable QSC240 engine paired with 3000HS transmission.",
-            "Operational history at Hamad International Airport, Qatar with approx. 5,865 recorded hours."
-          ]
-        },
-        "specs": {
           "ar": [
             {
               "label": "نوع المعدة",
-              "value": "شاحنة تزويد وقود الطائرات (Aircraft Refueller)"
-            },
-            {
-              "label": "رقم الوحدة",
-              "value": "Truck No. 3"
+              "value": "شاحنة تزويد الطائرات بالوقود (مستعملة)"
             },
             {
               "label": "الشركة المصنعة",
               "value": "Garsite LLC"
             },
             {
-              "label": "طراز حزمة جارسيت",
-              "value": "10MS-800A-FL-AEDAS (رقم تسلسلي: 6428)"
-            },
-            {
-              "label": "تاريخ التصنيع",
-              "value": "فبراير 2011"
-            },
-            {
-              "label": "سعة الخزان",
-              "value": "10,000 جالون أمريكي (~37,854 لتر)"
-            },
-            {
-              "label": "مادة الخزان",
-              "value": "ستانلس ستيل SA-240 304"
-            },
-            {
-              "label": "طراز المحرك",
-              "value": "QSC240 (رقم تسلسلي: 73170987)"
-            },
-            {
-              "label": "طراز ناقل الحركة",
-              "value": "3000HS (رقم تسلسلي: 6510984511)"
-            },
-            {
-              "label": "طراز الشاسيه",
-              "value": "RF10RD-1-1C (رقم تسلسلي: 1294)"
-            },
-            {
-              "label": "الوزن الإجمالي المقنن (GVWR)",
-              "value": "105,000 رطل"
-            },
-            {
-              "label": "ساعات التشغيل المسجلة",
-              "value": "نحو 5,865 ساعة"
-            },
-            {
-              "label": "العداد والقياس",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
-            },
-            {
-              "label": "نظام الفلترة والترشيح",
-              "value": "Parker Velcon CDF-230P (27 عنصر - 810 USGPM)"
-            },
-            {
-              "label": "مصنع الخزان",
-              "value": "Walker Transport (يناير 2011)"
-            },
-            {
-              "label": "وعاء الضغط",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "الحالة والموقع",
-              "value": "مستعملة - متواجدة في قطر (متاحة للمعاينة)"
-            }
-          ],
-          "en": [
-            {
-              "label": "Equipment Type",
-              "value": "Aircraft Refueller Truck"
-            },
-            {
-              "label": "Unit Reference",
-              "value": "Truck No. 3"
-            },
-            {
-              "label": "Manufacturer",
-              "value": "Garsite LLC"
-            },
-            {
-              "label": "Garsite Package Model",
-              "value": "10MS-800A-FL-AEDAS (Serial: 6428)"
-            },
-            {
-              "label": "Manufacturing Date",
-              "value": "February 2011"
-            },
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gallons (~37,854 Litres)"
-            },
-            {
-              "label": "Tank Material",
-              "value": "SA-240 304 Stainless Steel"
-            },
-            {
-              "label": "Engine Model",
-              "value": "QSC240 (Serial: 73170987)"
-            },
-            {
-              "label": "Transmission Model",
-              "value": "3000HS (Serial: 6510984511)"
-            },
-            {
-              "label": "Chassis Model",
-              "value": "RF10RD-1-1C (Serial: 1294)"
-            },
-            {
-              "label": "GVWR",
-              "value": "105,000 lb"
-            },
-            {
-              "label": "Recorded Operating Hours",
-              "value": "Approx. 5,865 Hours"
-            },
-            {
-              "label": "Fuel Meter",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
-            },
-            {
-              "label": "Filtration System",
-              "value": "Parker Velcon CDF-230P (27 Elements - 810 USGPM)"
-            },
-            {
-              "label": "Tank Manufacturer",
-              "value": "Walker Transport (Jan 2011)"
-            },
-            {
-              "label": "Pressure Vessel",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "Condition & Location",
-              "value": "Used - Located in Qatar (Inspection Available)"
-            }
-          ]
-        },
-        "featureImages": [
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/3.jpeg",
-            "label": {
-              "ar": "عداد ساعات التشغيل (5,865 ساعة)",
-              "en": "Hour Meter Gauge (5,865 Hours)"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/4.jpeg",
-            "label": {
-              "ar": "لوحة بيانات نظام الفلترة Parker Velcon",
-              "en": "Parker Velcon Filter Monitor Data Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/5.jpeg",
-            "label": {
-              "ar": "نظام فلترة وتنقية الوقود Parker Velcon",
-              "en": "Parker Velcon Aviation Fuel Filtration Vessel"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/6.jpeg",
-            "label": {
-              "ar": "شهادة وعاء الضغط Superior Co.",
-              "en": "Superior Co. Pressure Vessel Nameplate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/7.jpeg",
-            "label": {
-              "ar": "لوحة مواصفات خزان Walker Transport",
-              "en": "Walker Transport Tank Specification Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/8.jpeg",
-            "label": {
-              "ar": "لوحة بيانات المصنع Garsite الرسمية",
-              "en": "Official Garsite Manufacturer ID Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/11.jpeg",
-            "label": {
-              "ar": "لوحة بيانات عداد الوقود Liquid Controls",
-              "en": "Liquid Controls Meter Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/12.jpeg",
-            "label": {
-              "ar": "لوحة التحكم والمحابس ومقاييس الضغط",
-              "en": "Main Control Panel & Pressure Gauges"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/13.jpeg",
-            "label": {
-              "ar": "وحدة بكرات خراطيم التزويد",
-              "en": "Hose Reel & Refuelling Connections"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/14.jpeg",
-            "label": {
-              "ar": "مضخات الوقود ودوائر التحكم الهيدروليكية",
-              "en": "Fuel Pumps & Hydraulic Piping Circuits"
-            }
-          }
-        ],
-        "images": [
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/card-v3.png",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/1.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/2.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/3.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/4.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/5.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/6.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/7.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/8.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/9.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/10.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/11.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/12.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/13.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/14.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/15.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/16.jpeg"
-        ],
-        "cardImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-3/card-v3.png",
-        "seo": {
-          "title": {
-            "ar": "شاحنة تزويد طائرات جارسيت رقم 3: خزان مقاوم للصدأ",
-            "en": "Garsite Aircraft Refueling Truck No. 3: Stainless Tank"
-          },
-          "description": {
-            "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 سعة 10,000 جالون، بخزان فولاذ مقاوم للصدأ SA-240 304 وفلترة 27 عنصراً، ونحو 5,865 ساعة تشغيل في مطار حمد.",
-            "en": "This used 2011 Garsite 10,000-gallon refueller has an SA-240 304 stainless tank, 27-element filtration and about 5,865 hours at Hamad Airport."
-          }
-        },
-        "brand": "Garsite",
-        "summary": {
-          "ar": "شاحنة جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، سعة 10,000 جالون أمريكي، بخزان من الفولاذ المقاوم للصدأ SA-240 304 ونظام فلترة ومراقبة من 27 عنصراً، وساعات تشغيلها المسجلة نحو 5,865 ساعة. حزمة التزويد 10MS-800A-FL-AEDAS (الرقم التسلسلي 6428)، وعملت في مطار حمد الدولي، ومتاحة للمعاينة في قطر.",
-          "en": "A used 2011 Garsite aircraft refueller, 10,000 US gallons, with an SA-240 304 stainless steel tank and a 27-element filtration and monitoring system, at about 5,865 recorded operating hours. Its refuelling package is a 10MS-800A-FL-AEDAS (serial 6428); it worked at Hamad International Airport and is available to inspect in Qatar."
-        },
-        "faq": {
-          "ar": [
-            {
-              "q": "ما الذي يميز هذه الشاحنة عن الشاحنات الثلاث الأخرى؟",
-              "a": "خزانها من الفولاذ المقاوم للصدأ SA-240 304 ونظام فلترتها من 27 عنصراً، مثل الشاحنة 4، لكن ساعات تشغيلها أقل (نحو 5,865 ساعة مقابل 6,093)."
-            },
-            {
-              "q": "ما سعة الخزان ومعدل التزويد؟",
-              "a": "سعة الخزان 10,000 جالون أمريكي (نحو 37,854 لتراً)، ونظام القياس 10MSD-2 بمعدل تدفق مقنن 300 جالون/دقيقة وضغط أقصى 150 PSI. وهذه الوحدة هي الشاحنة رقم 3 بشاسيه RF10RD-1-1C (رقم تسلسلي: 1294) وساعات تشغيلها المسجَّلة نحو 5,865 ساعة."
-            },
-            {
-              "q": "هل يمكن معاينة الشاحنة وفحصها قبل الشراء؟",
-              "a": "نعم. الشاحنة موجودة في قطر ومتاحة للمعاينة والفحص الفني. ونوصي بفحص نظام التزويد والترشيح والقياس ومراجعة سجلات الصيانة قبل الشراء. ويُظهر سجلّ هذه الوحدة نحو 5,865 ساعة ومحركاً QSC240 (رقم تسلسلي: 73170987)."
-            },
-            {
-              "q": "كيف أحصل على عرض للشاحنة؟",
-              "a": "تواصل مع بيستوليكس عبر نموذج طلب عرض السعر أو واتساب على +974 51505014، ونرتب لك المعاينة ونرسل بيانات الشاحنة. واذكر رقم الوحدة (3) في طلبك لنرسل بياناتها ووثائقها."
-            }
-          ],
-          "en": [
-            {
-              "q": "What sets this truck apart from the other three?",
-              "a": "It has an SA-240 304 stainless steel tank and 27-element filtration, like truck 4, but fewer hours (about 5,865 against 6,093)."
-            },
-            {
-              "q": "What are the tank capacity and delivery rate?",
-              "a": "The tank holds 10,000 US gallons (about 37,854 litres), and the 10MSD-2 meter is rated at 300 GPM with a 150 PSI maximum pressure. This unit is Truck No. 3, chassis RF10RD-1-1C (Serial: 1294), with Approx. 5,865 Hours recorded."
-            },
-            {
-              "q": "Can the truck be inspected before purchase?",
-              "a": "Yes. The truck is in Qatar and available for viewing and technical inspection. We recommend checking the fuelling, filtration and metering systems and the maintenance records before purchase. The record for this unit shows Approx. 5,865 Hours and a QSC240 (Serial: 73170987) engine."
-            },
-            {
-              "q": "How do I get an offer for this truck?",
-              "a": "Contact Bestolex through the quote form or WhatsApp on +974 51505014; we arrange the viewing and send the truck data. Quote the unit reference (Truck No. 3) in your request so we send its data and documents."
-            }
-          ]
-        },
-        "comparisonGroup": "garsite-refuellers"
-      },
-      {
-        "id": "garsite-10000-gallon-truck-4",
-        "name": {
-          "ar": "شاحنة تزويد الطائرات بالوقود جارسيت 2011 سعة 10,000 جالون – رقم 4، خزان مقاوم للصدأ و6,093 ساعة",
-          "en": "2011 Garsite 10,000 US Gallon Aircraft Refueller – Truck No. 4, stainless tank, 6,093 hours"
-        },
-        "coverImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/1.jpeg",
-        "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/1.jpeg",
-        "description": {
-          "ar": "تقدم بيستوليكس شاحنة تزويد الطائرات بالوقود المستعملة طراز جارسيت 2011 بسعة خزان اسمية تبلغ 10,000 جالون أمريكي (ما يعادل 37,854 لتر تقريباً).\n\nتم تشغيل الشاحنة سابقاً في مطار حمد الدولي في دولة قطر، وهي مصممة خصيصاً لعمليات ومناولة وقود الطيران والمطارات. تجمع الشاحنة بين حزمة جارسيت 10MS-800A-FL-AEDAS لتزويد وقود الطائرات، ومحرك QSC240، وتعيين ناقل الحركة HS3000، مع نظام فلترة وتنقية متطور من Parker Velcon ومكونات قياس وتحكم مخصصة لوقود الطيران.\n\nالشاحنة متواجدة حالياً في دولة قطر ومتاحة للمعاينة والفحص الفني والشراء التجاري.",
-          "en": "Bestolex offers this used 2011 Garsite aircraft refueller truck with a nominal tank capacity of 10,000 US gallons, equivalent to approximately 37,854 litres.\n\nThe unit was previously operated at Hamad International Airport in Qatar and is designed for airport and aviation fuel-handling applications. It combines a Garsite aviation refuelling package, a QSC240 engine, an HS3000 transmission designation, aviation-grade metering and Parker Velcon filtration components.\n\nThe truck is currently located in Qatar and is available for buyer inspection, technical evaluation and commercial purchase."
-        },
-        "stats": {
-          "ar": [
-            {
-              "label": "سعة الخزان",
-              "value": "10,000 جالون"
+              "label": "عدد الشاحنات المتاحة",
+              "value": "4 (الشاحنات من 1 إلى 4)"
             },
             {
               "label": "سنة الصنع",
               "value": "2011"
             },
             {
-              "label": "ساعات التشغيل",
-              "value": "6,093 ساعة"
+              "label": "سعة الخزان",
+              "value": "10,000 جالون أمريكي (نحو 37,854 لتراً) لكل شاحنة"
+            },
+            {
+              "label": "عداد وقود الطيران",
+              "value": "10MSD-2، 300 جالون/دقيقة / 150 PSI"
             },
             {
               "label": "المحرك",
@@ -10356,346 +9401,2059 @@
             },
             {
               "label": "ناقل الحركة",
-              "value": "HS3000"
-            },
-            {
-              "label": "الموقع",
-              "value": "دولة قطر"
-            }
-          ],
-          "en": [
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gal"
-            },
-            {
-              "label": "Year Built",
-              "value": "2011"
-            },
-            {
-              "label": "Operating Hours",
-              "value": "6,093 Hrs"
-            },
-            {
-              "label": "Engine",
-              "value": "QSC240"
-            },
-            {
-              "label": "Transmission",
-              "value": "HS3000"
-            },
-            {
-              "label": "Location",
-              "value": "Qatar"
-            }
-          ]
-        },
-        "features": {
-          "ar": [
-            "خزان وقود عالي السعة 10,000 جالون أمريكي مصنوع من الستانلس ستيل المقاوم للصدأ SA-240 304.",
-            "نظام فلترة ومراقبة متطور Parker Velcon (طراز CDF-230P مع 27 عنصر ترشيح وتدفق تشغيلي حتى 810 جالون/دقيقة).",
-            "حزمة تزويد وقود معتمدة من Garsite طراز 10MS-800A-FL-AEDAS (رقم تسلسلي: 6429).",
-            "نظام قياس Liquid Controls بمعدل تدفق مقنن 300 جالون/دقيقة وضغط 150 رطل/بوصة مربعة.",
-            "محرك قوي وموثوق QSC240 مع ناقل حركة HS3000.",
-            "سجل تشغيلي في مطار حمد الدولي بقطر مع ساعات تشغيل مسجلة تقارب 6,093 ساعة."
-          ],
-          "en": [
-            "High-capacity 10,000 US Gallon fuel tank constructed with SA-240 304 stainless steel.",
-            "Advanced Parker Velcon filter monitor system (CDF-230P with 27 elements and up to 810 USGPM operating flow).",
-            "Garsite certified refuelling package model 10MS-800A-FL-AEDAS (Serial: 6429).",
-            "Liquid Controls aviation meter with 300 GPM rated flow and 150 PSI max pressure.",
-            "Reliable QSC240 engine paired with HS3000 transmission.",
-            "Operational history at Hamad International Airport, Qatar with approx. 6,093 recorded hours."
-          ]
-        },
-        "specs": {
-          "ar": [
-            {
-              "label": "نوع المعدة",
-              "value": "شاحنة تزويد وقود الطائرات (Aircraft Refueller)"
-            },
-            {
-              "label": "رقم الوحدة",
-              "value": "Truck No. 4"
-            },
-            {
-              "label": "الشركة المصنعة",
-              "value": "Garsite LLC"
-            },
-            {
-              "label": "طراز حزمة جارسيت",
-              "value": "10MS-800A-FL-AEDAS (رقم تسلسلي: 6429)"
-            },
-            {
-              "label": "تاريخ التصنيع",
-              "value": "فبراير 2011"
-            },
-            {
-              "label": "سعة الخزان",
-              "value": "10,000 جالون أمريكي (~37,854 لتر)"
-            },
-            {
-              "label": "مادة الخزان",
-              "value": "ستانلس ستيل SA-240 304"
-            },
-            {
-              "label": "طراز المحرك",
-              "value": "QSC240"
-            },
-            {
-              "label": "طراز ناقل الحركة",
-              "value": "HS3000 (رقم تسلسلي: 6510984512)"
+              "value": "3000HS"
             },
             {
               "label": "طراز الشاسيه",
-              "value": "RF10RD-1-1C (رقم تسلسلي: 1295)"
+              "value": "RF10RD-1-1C"
             },
             {
               "label": "الوزن الإجمالي المقنن (GVWR)",
-              "value": "105,000 رطل"
+              "value": "105,000 رطل (نحو 47,600 كجم)"
             },
             {
               "label": "ساعات التشغيل المسجلة",
-              "value": "نحو 6,093 ساعة"
+              "value": "من نحو 4,645 إلى 6,093"
             },
             {
-              "label": "العداد والقياس",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
+              "label": "التشغيل السابق",
+              "value": "مطار حمد الدولي، قطر"
             },
             {
-              "label": "نظام الفلترة والترشيح",
-              "value": "Parker Velcon CDF-230P (27 عنصر - 810 USGPM)"
-            },
-            {
-              "label": "مصنع الخزان",
-              "value": "Walker Transport (فبراير 2011)"
-            },
-            {
-              "label": "وعاء الضغط",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "الحالة والموقع",
-              "value": "مستعملة - متواجدة في قطر (متاحة للمعاينة)"
-            }
-          ],
-          "en": [
-            {
-              "label": "Equipment Type",
-              "value": "Aircraft Refueller Truck"
-            },
-            {
-              "label": "Unit Reference",
-              "value": "Truck No. 4"
-            },
-            {
-              "label": "Manufacturer",
-              "value": "Garsite LLC"
-            },
-            {
-              "label": "Garsite Package Model",
-              "value": "10MS-800A-FL-AEDAS (Serial: 6429)"
-            },
-            {
-              "label": "Manufacturing Date",
-              "value": "February 2011"
-            },
-            {
-              "label": "Tank Capacity",
-              "value": "10,000 US Gallons (~37,854 Litres)"
-            },
-            {
-              "label": "Tank Material",
-              "value": "SA-240 304 Stainless Steel"
-            },
-            {
-              "label": "Engine Model",
-              "value": "QSC240"
-            },
-            {
-              "label": "Transmission Model",
-              "value": "HS3000 (Serial: 6510984512)"
-            },
-            {
-              "label": "Chassis Model",
-              "value": "RF10RD-1-1C (Serial: 1295)"
-            },
-            {
-              "label": "GVWR",
-              "value": "105,000 lb"
-            },
-            {
-              "label": "Recorded Operating Hours",
-              "value": "Approx. 6,093 Hours"
-            },
-            {
-              "label": "Fuel Meter",
-              "value": "Liquid Controls 10MSD-2 (300 GPM / 150 PSI)"
-            },
-            {
-              "label": "Filtration System",
-              "value": "Parker Velcon CDF-230P (27 Elements - 810 USGPM)"
-            },
-            {
-              "label": "Tank Manufacturer",
-              "value": "Walker Transport (Feb 2011)"
-            },
-            {
-              "label": "Pressure Vessel",
-              "value": "Superior Co., Inc. (150 PSI @ 250°F)"
-            },
-            {
-              "label": "Condition & Location",
-              "value": "Used - Located in Qatar (Inspection Available)"
+              "label": "الموقع",
+              "value": "الدوحة، قطر (متاحة للمعاينة)"
             }
           ]
         },
-        "featureImages": [
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/2.jpeg",
-            "label": {
-              "ar": "لوحة مواصفات خزان Walker Transport",
-              "en": "Walker Transport Tank Specification Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/3.jpeg",
-            "label": {
-              "ar": "مضخات الوقود ودوائر التحكم الهيدروليكية",
-              "en": "Fuel Pumps & Hydraulic Piping Circuits"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/4.jpeg",
-            "label": {
-              "ar": "نظام فلترة وتنقية الوقود Parker Velcon",
-              "en": "Parker Velcon Aviation Fuel Filtration Vessel"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/5.jpeg",
-            "label": {
-              "ar": "لوحة بيانات نظام الفلترة Parker Velcon",
-              "en": "Parker Velcon Filter Monitor Data Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/6.jpeg",
-            "label": {
-              "ar": "لوحة بيانات المصنع Garsite الرسمية",
-              "en": "Official Garsite Manufacturer ID Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/7.jpeg",
-            "label": {
-              "ar": "شهادة وعاء الضغط Superior Co.",
-              "en": "Superior Co. Pressure Vessel Nameplate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/11.jpeg",
-            "label": {
-              "ar": "لوحة بيانات عداد الوقود Liquid Controls",
-              "en": "Liquid Controls Meter Plate"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/12.jpeg",
-            "label": {
-              "ar": "وحدة بكرات خراطيم التزويد",
-              "en": "Hose Reel & Refuelling Connections"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/13.jpeg",
-            "label": {
-              "ar": "لوحة التحكم والمحابس ومقاييس الضغط",
-              "en": "Main Control Panel & Pressure Gauges"
-            }
-          },
-          {
-            "image": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/14.jpeg",
-            "label": {
-              "ar": "عداد ساعات التشغيل (6,093 ساعة)",
-              "en": "Hour Meter Gauge (6,093 Hours)"
-            }
-          }
-        ],
-        "images": [
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/card-v3.png",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/1.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/2.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/3.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/4.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/5.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/6.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/7.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/8.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/9.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/10.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/11.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/12.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/13.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/14.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/15.jpeg",
-          "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/16.jpeg"
-        ],
-        "cardImage": "https://cdn.bestolex.com/bestolex/products/garsite-10000-gallon-truck-4/card-v3.png",
         "seo": {
           "title": {
-            "ar": "شاحنة جارسيت رقم 4: خزان مقاوم للصدأ و6,093 ساعة",
-            "en": "Garsite Aircraft Refueling Truck No. 4: 6,093 Hours"
+            "en": "Used Aircraft Refuellers for Sale: 4 Garsite 10,000 Gal",
+            "ar": "شاحنات تزويد طائرات جارسيت مستعملة للبيع: 4 بسعة 10,000 جالون"
           },
           "description": {
-            "ar": "نعرض شاحنة جارسيت مستعملة موديل 2011 سعة 10,000 جالون، بخزان فولاذ مقاوم للصدأ SA-240 304 وفلترة 27 عنصراً، ونحو 6,093 ساعة تشغيل في مطار حمد.",
-            "en": "This used 2011 Garsite 10,000-gallon refueller has an SA-240 304 stainless tank, 27-element filtration and about 6,093 hours at Hamad Airport."
+            "en": "Four used 2011 Garsite 10,000 US gallon aircraft refuellers, ex-Hamad International Airport, 4,645–6,093 hours. Compare every spec and book an inspection.",
+            "ar": "أربع شاحنات جارسيت مستعملة لتزويد الطائرات بالوقود موديل 2011 سعة 10,000 جالون، عملت في مطار حمد الدولي، بساعات من 4,645 إلى 6,093. قارن المواصفات واطلب المعاينة."
           }
         },
-        "brand": "Garsite",
-        "summary": {
-          "ar": "شاحنة جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، سعة 10,000 جالون أمريكي، بخزان من الفولاذ المقاوم للصدأ SA-240 304 ونظام فلترة ومراقبة من 27 عنصراً، وساعات تشغيلها المسجلة نحو 6,093 ساعة. حزمة التزويد 10MS-800A-FL-AEDAS (الرقم التسلسلي 6429)، وعملت في مطار حمد الدولي، ومتاحة للمعاينة في قطر.",
-          "en": "A used 2011 Garsite aircraft refueller, 10,000 US gallons, with an SA-240 304 stainless steel tank and a 27-element filtration and monitoring system, at about 6,093 recorded operating hours. Its refuelling package is a 10MS-800A-FL-AEDAS (serial 6429); it worked at Hamad International Airport and is available to inspect in Qatar."
-        },
         "faq": {
-          "ar": [
-            {
-              "q": "ما الذي يميز هذه الشاحنة عن الشاحنات الثلاث الأخرى؟",
-              "a": "لها خزان الشاحنة 3 ونظام فلترتها نفسهما (فولاذ مقاوم للصدأ SA-240 304 وفلترة من 27 عنصراً)، وساعات تشغيلها هي الأعلى بين الأربع (نحو 6,093 ساعة)، والرقم التسلسلي لحزمة التزويد 6429."
-            },
-            {
-              "q": "ما سعة الخزان ومعدل التزويد؟",
-              "a": "سعة الخزان 10,000 جالون أمريكي (نحو 37,854 لتراً)، ونظام القياس 10MSD-2 بمعدل تدفق مقنن 300 جالون/دقيقة وضغط أقصى 150 PSI. وهذه الوحدة هي الشاحنة رقم 4 بشاسيه RF10RD-1-1C (رقم تسلسلي: 1295) وساعات تشغيلها المسجَّلة نحو 6,093 ساعة."
-            },
-            {
-              "q": "هل يمكن معاينة الشاحنة وفحصها قبل الشراء؟",
-              "a": "نعم. الشاحنة موجودة في قطر ومتاحة للمعاينة والفحص الفني. ونوصي بفحص نظام التزويد والترشيح والقياس ومراجعة سجلات الصيانة قبل الشراء. ويُظهر سجلّ هذه الوحدة نحو 6,093 ساعة ومحركاً QSC240."
-            },
-            {
-              "q": "كيف أحصل على عرض للشاحنة؟",
-              "a": "تواصل مع بيستوليكس عبر نموذج طلب عرض السعر أو واتساب على +974 51505014، ونرتب لك المعاينة ونرسل بيانات الشاحنة. واذكر رقم الوحدة (4) في طلبك لنرسل بياناتها ووثائقها."
-            }
-          ],
           "en": [
             {
-              "q": "What sets this truck apart from the other three?",
-              "a": "Like truck 3, it has an SA-240 304 stainless steel tank and 27-element filtration; it has the most hours of the four (about 6,093). Its refuelling package carries serial 6429."
+              "q": "How do the four trucks differ?",
+              "a": "All four are 2011 Garsite refuellers with a 10,000 US gallon tank, a 10MSD-2 meter rated at 300 GPM and 150 PSI, a QSC240 engine and an RF10RD-1-1C chassis. They differ in recorded hours (about 4,644.5, 5,055.9, 5,865 and 6,093), in serial numbers and in what each unit's record lists: Trucks 2, 3 and 4 list a CDF-230P filter monitor with 27 elements rated up to 810 US GPM, and Trucks 3 and 4 list an SA-240 304 stainless steel tank. The comparison table shows every recorded value side by side."
             },
             {
-              "q": "What are the tank capacity and delivery rate?",
-              "a": "The tank holds 10,000 US gallons (about 37,854 litres), and the 10MSD-2 meter is rated at 300 GPM with a 150 PSI maximum pressure. This unit is Truck No. 4, chassis RF10RD-1-1C (Serial: 1295), with Approx. 6,093 Hours recorded."
+              "q": "Which truck has the fewest operating hours?",
+              "a": "Truck No. 1, with about 4,644.5 recorded hours. Truck No. 2 follows with about 5,055.9 hours and is the lowest-hour truck that lists the 27-element filter monitor."
             },
             {
-              "q": "Can the truck be inspected before purchase?",
-              "a": "Yes. The truck is in Qatar and available for viewing and technical inspection. We recommend checking the fuelling, filtration and metering systems and the maintenance records before purchase. The record for this unit shows Approx. 6,093 Hours and a QSC240 engine."
+              "q": "Can I buy one truck, or all four together?",
+              "a": "You can ask for an offer on one truck or on two, three or all four. Tick the trucks in the request form, or give their numbers on WhatsApp, and the offer covers those units."
             },
             {
-              "q": "How do I get an offer for this truck?",
-              "a": "Contact Bestolex through the quote form or WhatsApp on +974 51505014; we arrange the viewing and send the truck data. Quote the unit reference (Truck No. 4) in your request so we send its data and documents."
+              "q": "Where are the trucks, and can they be inspected?",
+              "a": "All four are in Doha, Qatar. You can view and inspect them in person or send your own inspector. We recommend checking the fuelling, filtration and metering systems and reviewing the maintenance records before purchase."
+            },
+            {
+              "q": "Can the trucks be shipped to my country?",
+              "a": "Yes. We ship to any country. Give your destination country and port in the request, and the offer states the shipping and payment terms for that destination."
+            },
+            {
+              "q": "What information do I receive before deciding?",
+              "a": "For each truck we send its recorded data, its nameplate photos and the documents available for that unit. Quote the truck number so we send the right file."
+            }
+          ],
+          "ar": [
+            {
+              "q": "ما الفرق بين الشاحنات الأربع؟",
+              "a": "الأربع شاحنات جارسيت موديل 2011، في كل منها خزان سعته 10,000 جالون أمريكي، وعداد 10MSD-2 بتدفق مقنن 300 جالون/دقيقة وضغط 150 PSI، ومحرك QSC240، وشاسيه RF10RD-1-1C. وتختلف في ساعات التشغيل المسجلة (نحو 4,644.5 و5,055.9 و5,865 و6,093)، وفي الأرقام التسلسلية وفيما يذكره سجل كل شاحنة: الشاحنات 2 و3 و4 يذكر سجلها وعاء فلترة CDF-230P بـ27 عنصراً حتى 810 جالون/دقيقة، والشاحنتان 3 و4 خزانهما من الفولاذ المقاوم للصدأ SA-240 304. ويعرض جدول المقارنة كل القيم المسجلة جنباً إلى جنب."
+            },
+            {
+              "q": "أي شاحنة هي الأقل ساعات تشغيل؟",
+              "a": "الشاحنة رقم 1، بنحو 4,644.5 ساعة مسجلة. وتليها الشاحنة رقم 2 بنحو 5,055.9 ساعة، وهي الأقل ساعات بين الشاحنات التي يذكر سجلها وعاء الفلترة بـ27 عنصراً."
+            },
+            {
+              "q": "هل يمكن شراء شاحنة واحدة أو الأربع معاً؟",
+              "a": "يمكنك طلب عرض لشاحنة واحدة أو لاثنتين أو ثلاث أو الأربع. حدّد الشاحنات في نموذج الطلب، أو اذكر أرقامها في واتساب، ويشمل العرض هذه الشاحنات."
+            },
+            {
+              "q": "أين توجد الشاحنات، وهل يمكن معاينتها؟",
+              "a": "الشاحنات الأربع موجودة في الدوحة، قطر، ويمكنك معاينتها وفحصها بنفسك أو إرسال فاحص من طرفك. ونوصي بفحص أنظمة التزويد والفلترة والقياس ومراجعة سجلات الصيانة قبل الشراء."
+            },
+            {
+              "q": "هل يمكن شحن الشاحنات إلى بلدي؟",
+              "a": "نعم، نشحن إلى أي دولة. اذكر في طلبك دولة الوصول وميناء الوصول، ويتضمن العرض شروط الشحن والدفع لتلك الوجهة."
+            },
+            {
+              "q": "ما المعلومات التي أستلمها قبل القرار؟",
+              "a": "نرسل لك عن كل شاحنة بياناتها المسجلة وصور لوحات بياناتها والمستندات المتوفرة لها. اذكر رقم الشاحنة لنرسل لك ملفها."
             }
           ]
         },
-        "comparisonGroup": "garsite-refuellers"
+        "fleet": {
+          "headline": {
+            "en": "Used Garsite 10,000 Gallon Aircraft Refuellers for Sale – 4 Units (2011)",
+            "ar": "شاحنات تزويد الطائرات بالوقود Garsite سعة 10,000 جالون للبيع – 4 شاحنات موديل 2011"
+          },
+          "kicker": {
+            "en": "Export offer · Aviation refuelling equipment",
+            "ar": "عرض للتصدير · معدات تزويد الطائرات بالوقود"
+          },
+          "units": [
+            {
+              "key": "truck-1",
+              "number": 1,
+              "legacyId": "garsite-10000-gallon-truck-1",
+              "label": {
+                "en": "Truck No. 1",
+                "ar": "الشاحنة رقم 1"
+              },
+              "tag": {
+                "en": "Fewest hours",
+                "ar": "الأقل ساعات تشغيل"
+              },
+              "hours": {
+                "en": "4,645 h",
+                "ar": "4,645 ساعة"
+              },
+              "highlight": {
+                "en": "The fewest recorded hours of the four, about 4,644.5. Garsite package 10MS-800A-FL-AEDAS, serial 6427, built February 2011. Its record lists filtration without an element count and does not list the tank material, so check both at the inspection.",
+                "ar": "الأقل ساعات تشغيل بين الأربع، نحو 4,644.5 ساعة مسجلة. حزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6427، من تصنيع فبراير 2011. يذكر سجلها الفلترة دون عدد العناصر ولا يذكر مادة الخزان، فيُتحقق منهما في المعاينة."
+              },
+              "card": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
+              "gallery": [
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/card-thumb.webp",
+                  "w": 1024,
+                  "h": 1024,
+                  "kind": "card",
+                  "label": {
+                    "en": "Truck No. 1",
+                    "ar": "الشاحنة رقم 1"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/02.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/02-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/03.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/03-thumb.webp",
+                  "w": 960,
+                  "h": 1280,
+                  "kind": "side",
+                  "label": {
+                    "en": "Side view",
+                    "ar": "منظر جانبي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/01.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/01-thumb.webp",
+                  "w": 916,
+                  "h": 1007,
+                  "kind": "rear",
+                  "label": {
+                    "en": "Rear and tank",
+                    "ar": "المنظر الخلفي والخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/07.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/07-thumb.webp",
+                  "w": 1280,
+                  "h": 965,
+                  "kind": "panel",
+                  "label": {
+                    "en": "Control panel and gauges",
+                    "ar": "لوحة التحكم والمقاييس"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/08.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/08-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "meterarea",
+                  "label": {
+                    "en": "Metering and valve area",
+                    "ar": "منطقة العداد والصمامات"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/05.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/05-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "pumps",
+                  "label": {
+                    "en": "Pumps and fuel piping",
+                    "ar": "المضخات وأنابيب الوقود"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/06.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/06-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "vessel",
+                  "label": {
+                    "en": "Filter vessel",
+                    "ar": "وعاء الفلترة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/04.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/04-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "hose",
+                  "label": {
+                    "en": "Hose reel compartment",
+                    "ar": "حجرة بكرة الخرطوم"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/09.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/09-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "engine",
+                  "label": {
+                    "en": "Engine compartment",
+                    "ar": "حجرة المحرك"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/11.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/11-thumb.webp",
+                  "w": 960,
+                  "h": 1280,
+                  "kind": "hours",
+                  "label": {
+                    "en": "Hour meter: about 4,644.5 h",
+                    "ar": "عداد الساعات: نحو 4,644.5 ساعة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/10.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/10-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "garsite",
+                  "label": {
+                    "en": "Garsite ID plate",
+                    "ar": "لوحة بيانات جارسيت"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/14.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/14-thumb.webp",
+                  "w": 965,
+                  "h": 1280,
+                  "kind": "chassis",
+                  "label": {
+                    "en": "Chassis nameplate",
+                    "ar": "لوحة بيانات الشاسيه"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-1/12.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-1/12-thumb.webp",
+                  "w": 963,
+                  "h": 1280,
+                  "kind": "pv",
+                  "label": {
+                    "en": "Pressure vessel nameplate",
+                    "ar": "لوحة بيانات وعاء الضغط"
+                  }
+                }
+              ],
+              "specs": {
+                "en": [
+                  {
+                    "label": "Unit reference",
+                    "value": "Truck No. 1"
+                  },
+                  {
+                    "label": "Manufacturer",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "Garsite package model",
+                    "value": "10MS-800A-FL-AEDAS"
+                  },
+                  {
+                    "label": "Garsite serial number",
+                    "value": "6427"
+                  },
+                  {
+                    "label": "Build date",
+                    "value": "February 2011 (Garsite package)"
+                  },
+                  {
+                    "label": "Recorded operating hours",
+                    "value": "About 4,644.5"
+                  },
+                  {
+                    "label": "Tank capacity",
+                    "value": "10,000 US gallons (~37,854 litres)"
+                  },
+                  {
+                    "label": "Tank material",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Tank serial (VIN)",
+                    "value": "1F9PC2023T1011111"
+                  },
+                  {
+                    "label": "Filter monitor vessel",
+                    "value": "Listed; element count and flow rate not recorded"
+                  },
+                  {
+                    "label": "Aviation fuel meter",
+                    "value": "10MSD-2, 300 GPM rated flow, 150 PSI max"
+                  },
+                  {
+                    "label": "Pressure vessel rating",
+                    "value": "150 PSI @ 250°F"
+                  },
+                  {
+                    "label": "Engine model",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "Engine serial",
+                    "value": "73170984"
+                  },
+                  {
+                    "label": "Transmission model",
+                    "value": "3000HS"
+                  },
+                  {
+                    "label": "Transmission serial",
+                    "value": "6510984510"
+                  },
+                  {
+                    "label": "Chassis model",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "Chassis serial",
+                    "value": "1223"
+                  },
+                  {
+                    "label": "GVWR",
+                    "value": "105,000 lb (~47,600 kg)"
+                  },
+                  {
+                    "label": "Previous operation",
+                    "value": "Hamad International Airport, Qatar"
+                  },
+                  {
+                    "label": "Condition and location",
+                    "value": "Used; in Doha, Qatar, open to inspection"
+                  }
+                ],
+                "ar": [
+                  {
+                    "label": "رقم الوحدة",
+                    "value": "الشاحنة رقم 1"
+                  },
+                  {
+                    "label": "الشركة المصنعة",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "طراز حزمة جارسيت",
+                    "value": "10MS-800A-FL-AEDAS"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لجارسيت",
+                    "value": "6427"
+                  },
+                  {
+                    "label": "تاريخ التصنيع",
+                    "value": "فبراير 2011 (حزمة جارسيت)"
+                  },
+                  {
+                    "label": "ساعات التشغيل المسجلة",
+                    "value": "نحو 4,644.5"
+                  },
+                  {
+                    "label": "سعة الخزان",
+                    "value": "10,000 جالون أمريكي (نحو 37,854 لتراً)"
+                  },
+                  {
+                    "label": "مادة الخزان",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للخزان (VIN)",
+                    "value": "1F9PC2023T1011111"
+                  },
+                  {
+                    "label": "وعاء الفلترة والمراقبة",
+                    "value": "مذكور دون عدد العناصر أو معدل التدفق"
+                  },
+                  {
+                    "label": "عداد وقود الطيران",
+                    "value": "10MSD-2، تدفق مقنن 300 جالون/دقيقة، ضغط أقصى 150 PSI"
+                  },
+                  {
+                    "label": "تصنيف وعاء الضغط",
+                    "value": "150 PSI عند 250°ف"
+                  },
+                  {
+                    "label": "طراز المحرك",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للمحرك",
+                    "value": "73170984"
+                  },
+                  {
+                    "label": "طراز ناقل الحركة",
+                    "value": "3000HS"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لناقل الحركة",
+                    "value": "6510984510"
+                  },
+                  {
+                    "label": "طراز الشاسيه",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للشاسيه",
+                    "value": "1223"
+                  },
+                  {
+                    "label": "الوزن الإجمالي المقنن (GVWR)",
+                    "value": "105,000 رطل (نحو 47,600 كجم)"
+                  },
+                  {
+                    "label": "التشغيل السابق",
+                    "value": "مطار حمد الدولي، قطر"
+                  },
+                  {
+                    "label": "الحالة والموقع",
+                    "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "truck-2",
+              "number": 2,
+              "legacyId": "garsite-10000-gallon-truck-2",
+              "label": {
+                "en": "Truck No. 2",
+                "ar": "الشاحنة رقم 2"
+              },
+              "tag": {
+                "en": "27-element filtration",
+                "ar": "فلترة 27 عنصراً"
+              },
+              "hours": {
+                "en": "5,056 h",
+                "ar": "5,056 ساعة"
+              },
+              "highlight": {
+                "en": "About 5,055.9 recorded hours, the fewest among the trucks with the 27-element CDF-230P filter monitor (up to 810 US GPM). Chassis and tank built January 2011. Its record does not list the Garsite package serial or the tank material.",
+                "ar": "نحو 5,055.9 ساعة مسجلة، وهي الأقل بين الشاحنات المزودة بوعاء الفلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة). الشاسيه والخزان من تصنيع يناير 2011. لا يذكر سجلها الرقم التسلسلي لحزمة جارسيت ولا مادة الخزان."
+              },
+              "card": "/products/garsite-aircraft-refuellers/truck-2/card.webp",
+              "gallery": [
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/card.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/card-thumb.webp",
+                  "w": 1024,
+                  "h": 1024,
+                  "kind": "card",
+                  "label": {
+                    "en": "Truck No. 2",
+                    "ar": "الشاحنة رقم 2"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/01.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/01-thumb.webp",
+                  "w": 962,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/02.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/02-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/03.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/03-thumb.webp",
+                  "w": 963,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/04.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/04-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "rear",
+                  "label": {
+                    "en": "Rear and tank",
+                    "ar": "المنظر الخلفي والخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/07.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/07-thumb.webp",
+                  "w": 962,
+                  "h": 1280,
+                  "kind": "panel",
+                  "label": {
+                    "en": "Control panel and gauges",
+                    "ar": "لوحة التحكم والمقاييس"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/06.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/06-thumb.webp",
+                  "w": 960,
+                  "h": 1280,
+                  "kind": "vessel",
+                  "label": {
+                    "en": "Filter vessel",
+                    "ar": "وعاء الفلترة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/05.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/05-thumb.webp",
+                  "w": 963,
+                  "h": 1280,
+                  "kind": "hose",
+                  "label": {
+                    "en": "Hose reel compartment",
+                    "ar": "حجرة بكرة الخرطوم"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/08.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/08-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "engine",
+                  "label": {
+                    "en": "Engine compartment",
+                    "ar": "حجرة المحرك"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/09.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/09-thumb.webp",
+                  "w": 963,
+                  "h": 1280,
+                  "kind": "hours",
+                  "label": {
+                    "en": "Hour meter: about 5,055.9 h",
+                    "ar": "عداد الساعات: نحو 5,055.9 ساعة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/13.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/13-thumb.webp",
+                  "w": 963,
+                  "h": 1280,
+                  "kind": "chassis",
+                  "label": {
+                    "en": "Chassis nameplate",
+                    "ar": "لوحة بيانات الشاسيه"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/12.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/12-thumb.webp",
+                  "w": 1280,
+                  "h": 962,
+                  "kind": "tank",
+                  "label": {
+                    "en": "Tank specification plate",
+                    "ar": "لوحة مواصفات الخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/14.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/14-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "filterplate",
+                  "label": {
+                    "en": "Filter monitor data plate",
+                    "ar": "لوحة بيانات وعاء الفلترة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/10.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/10-thumb.webp",
+                  "w": 1280,
+                  "h": 1024,
+                  "kind": "meter",
+                  "label": {
+                    "en": "Fuel meter nameplate",
+                    "ar": "لوحة بيانات عداد الوقود"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-2/11.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-2/11-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "pv",
+                  "label": {
+                    "en": "Pressure vessel nameplate",
+                    "ar": "لوحة بيانات وعاء الضغط"
+                  }
+                }
+              ],
+              "specs": {
+                "en": [
+                  {
+                    "label": "Unit reference",
+                    "value": "Truck No. 2"
+                  },
+                  {
+                    "label": "Manufacturer",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "Garsite package model",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Garsite serial number",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Build date",
+                    "value": "January 2011 (chassis and tank)"
+                  },
+                  {
+                    "label": "Recorded operating hours",
+                    "value": "About 5,055.9"
+                  },
+                  {
+                    "label": "Tank capacity",
+                    "value": "10,000 US gallons (~37,854 litres)"
+                  },
+                  {
+                    "label": "Tank material",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Tank serial (VIN)",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Filter monitor vessel",
+                    "value": "CDF-230P, 27 elements, up to 810 US GPM"
+                  },
+                  {
+                    "label": "Aviation fuel meter",
+                    "value": "10MSD-2, 300 GPM rated flow, 150 PSI max"
+                  },
+                  {
+                    "label": "Pressure vessel rating",
+                    "value": "150 PSI @ 250°F"
+                  },
+                  {
+                    "label": "Engine model",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "Engine serial",
+                    "value": "73165606"
+                  },
+                  {
+                    "label": "Transmission model",
+                    "value": "3000HS"
+                  },
+                  {
+                    "label": "Transmission serial",
+                    "value": "6510984509"
+                  },
+                  {
+                    "label": "Chassis model",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "Chassis serial",
+                    "value": "1293"
+                  },
+                  {
+                    "label": "GVWR",
+                    "value": "105,000 lb (~47,600 kg)"
+                  },
+                  {
+                    "label": "Previous operation",
+                    "value": "Hamad International Airport, Qatar"
+                  },
+                  {
+                    "label": "Condition and location",
+                    "value": "Used; in Doha, Qatar, open to inspection"
+                  }
+                ],
+                "ar": [
+                  {
+                    "label": "رقم الوحدة",
+                    "value": "الشاحنة رقم 2"
+                  },
+                  {
+                    "label": "الشركة المصنعة",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "طراز حزمة جارسيت",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لجارسيت",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "تاريخ التصنيع",
+                    "value": "يناير 2011 (الشاسيه والخزان)"
+                  },
+                  {
+                    "label": "ساعات التشغيل المسجلة",
+                    "value": "نحو 5,055.9"
+                  },
+                  {
+                    "label": "سعة الخزان",
+                    "value": "10,000 جالون أمريكي (نحو 37,854 لتراً)"
+                  },
+                  {
+                    "label": "مادة الخزان",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للخزان (VIN)",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "وعاء الفلترة والمراقبة",
+                    "value": "CDF-230P، 27 عنصراً، حتى 810 جالون/دقيقة"
+                  },
+                  {
+                    "label": "عداد وقود الطيران",
+                    "value": "10MSD-2، تدفق مقنن 300 جالون/دقيقة، ضغط أقصى 150 PSI"
+                  },
+                  {
+                    "label": "تصنيف وعاء الضغط",
+                    "value": "150 PSI عند 250°ف"
+                  },
+                  {
+                    "label": "طراز المحرك",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للمحرك",
+                    "value": "73165606"
+                  },
+                  {
+                    "label": "طراز ناقل الحركة",
+                    "value": "3000HS"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لناقل الحركة",
+                    "value": "6510984509"
+                  },
+                  {
+                    "label": "طراز الشاسيه",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للشاسيه",
+                    "value": "1293"
+                  },
+                  {
+                    "label": "الوزن الإجمالي المقنن (GVWR)",
+                    "value": "105,000 رطل (نحو 47,600 كجم)"
+                  },
+                  {
+                    "label": "التشغيل السابق",
+                    "value": "مطار حمد الدولي، قطر"
+                  },
+                  {
+                    "label": "الحالة والموقع",
+                    "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "truck-3",
+              "number": 3,
+              "legacyId": "garsite-10000-gallon-truck-3",
+              "label": {
+                "en": "Truck No. 3",
+                "ar": "الشاحنة رقم 3"
+              },
+              "tag": {
+                "en": "Stainless steel tank",
+                "ar": "خزان مقاوم للصدأ"
+              },
+              "hours": {
+                "en": "5,865 h",
+                "ar": "5,865 ساعة"
+              },
+              "highlight": {
+                "en": "About 5,865 recorded hours. SA-240 304 stainless steel tank, 27-element CDF-230P filter monitor (up to 810 US GPM), and Garsite package 10MS-800A-FL-AEDAS, serial 6428.",
+                "ar": "نحو 5,865 ساعة مسجلة. خزان من الفولاذ المقاوم للصدأ SA-240 304، ووعاء فلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة)، وحزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6428."
+              },
+              "card": "/products/garsite-aircraft-refuellers/truck-3/card.webp",
+              "gallery": [
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/card.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/card-thumb.webp",
+                  "w": 1024,
+                  "h": 1024,
+                  "kind": "card",
+                  "label": {
+                    "en": "Truck No. 3",
+                    "ar": "الشاحنة رقم 3"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/13.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/13-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/15.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/15-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/16.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/16-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "fleet",
+                  "label": {
+                    "en": "Front view, with the other trucks",
+                    "ar": "منظر أمامي مع الشاحنات الأخرى"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/09.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/09-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "rear",
+                  "label": {
+                    "en": "Rear and tank",
+                    "ar": "المنظر الخلفي والخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/01.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/01-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "rear",
+                  "label": {
+                    "en": "Rear and tank",
+                    "ar": "المنظر الخلفي والخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/11.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/11-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "panel",
+                  "label": {
+                    "en": "Control panel and gauges",
+                    "ar": "لوحة التحكم والمقاييس"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/05.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/05-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "vessel",
+                  "label": {
+                    "en": "Filter vessel",
+                    "ar": "وعاء الفلترة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/12.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/12-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "hose",
+                  "label": {
+                    "en": "Hose reel compartment",
+                    "ar": "حجرة بكرة الخرطوم"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/14.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/14-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "engine",
+                  "label": {
+                    "en": "Engine compartment",
+                    "ar": "حجرة المحرك"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/03.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/03-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "hours",
+                  "label": {
+                    "en": "Hour meter: about 5,865 h",
+                    "ar": "عداد الساعات: نحو 5,865 ساعة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/02.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/02-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "garsite",
+                  "label": {
+                    "en": "Garsite ID plate",
+                    "ar": "لوحة بيانات جارسيت"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/06.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/06-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "chassis",
+                  "label": {
+                    "en": "Chassis nameplate",
+                    "ar": "لوحة بيانات الشاسيه"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/07.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/07-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "tank",
+                  "label": {
+                    "en": "Tank specification plate",
+                    "ar": "لوحة مواصفات الخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/04.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/04-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "filterplate",
+                  "label": {
+                    "en": "Filter monitor data plate",
+                    "ar": "لوحة بيانات وعاء الفلترة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/08.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/08-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "meter",
+                  "label": {
+                    "en": "Fuel meter nameplate",
+                    "ar": "لوحة بيانات عداد الوقود"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-3/10.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-3/10-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "pv",
+                  "label": {
+                    "en": "Pressure vessel nameplate",
+                    "ar": "لوحة بيانات وعاء الضغط"
+                  }
+                }
+              ],
+              "specs": {
+                "en": [
+                  {
+                    "label": "Unit reference",
+                    "value": "Truck No. 3"
+                  },
+                  {
+                    "label": "Manufacturer",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "Garsite package model",
+                    "value": "10MS-800A-FL-AEDAS"
+                  },
+                  {
+                    "label": "Garsite serial number",
+                    "value": "6428"
+                  },
+                  {
+                    "label": "Build date",
+                    "value": "February 2011 (Garsite package); tank January 2011"
+                  },
+                  {
+                    "label": "Recorded operating hours",
+                    "value": "About 5,865"
+                  },
+                  {
+                    "label": "Tank capacity",
+                    "value": "10,000 US gallons (~37,854 litres)"
+                  },
+                  {
+                    "label": "Tank material",
+                    "value": "SA-240 304 stainless steel"
+                  },
+                  {
+                    "label": "Tank serial (VIN)",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Filter monitor vessel",
+                    "value": "CDF-230P, 27 elements, up to 810 US GPM"
+                  },
+                  {
+                    "label": "Aviation fuel meter",
+                    "value": "10MSD-2, 300 GPM rated flow, 150 PSI max"
+                  },
+                  {
+                    "label": "Pressure vessel rating",
+                    "value": "150 PSI @ 250°F"
+                  },
+                  {
+                    "label": "Engine model",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "Engine serial",
+                    "value": "73170987"
+                  },
+                  {
+                    "label": "Transmission model",
+                    "value": "3000HS"
+                  },
+                  {
+                    "label": "Transmission serial",
+                    "value": "6510984511"
+                  },
+                  {
+                    "label": "Chassis model",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "Chassis serial",
+                    "value": "1294"
+                  },
+                  {
+                    "label": "GVWR",
+                    "value": "105,000 lb (~47,600 kg)"
+                  },
+                  {
+                    "label": "Previous operation",
+                    "value": "Hamad International Airport, Qatar"
+                  },
+                  {
+                    "label": "Condition and location",
+                    "value": "Used; in Doha, Qatar, open to inspection"
+                  }
+                ],
+                "ar": [
+                  {
+                    "label": "رقم الوحدة",
+                    "value": "الشاحنة رقم 3"
+                  },
+                  {
+                    "label": "الشركة المصنعة",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "طراز حزمة جارسيت",
+                    "value": "10MS-800A-FL-AEDAS"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لجارسيت",
+                    "value": "6428"
+                  },
+                  {
+                    "label": "تاريخ التصنيع",
+                    "value": "فبراير 2011 (حزمة جارسيت)؛ الخزان يناير 2011"
+                  },
+                  {
+                    "label": "ساعات التشغيل المسجلة",
+                    "value": "نحو 5,865"
+                  },
+                  {
+                    "label": "سعة الخزان",
+                    "value": "10,000 جالون أمريكي (نحو 37,854 لتراً)"
+                  },
+                  {
+                    "label": "مادة الخزان",
+                    "value": "فولاذ مقاوم للصدأ SA-240 304"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للخزان (VIN)",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "وعاء الفلترة والمراقبة",
+                    "value": "CDF-230P، 27 عنصراً، حتى 810 جالون/دقيقة"
+                  },
+                  {
+                    "label": "عداد وقود الطيران",
+                    "value": "10MSD-2، تدفق مقنن 300 جالون/دقيقة، ضغط أقصى 150 PSI"
+                  },
+                  {
+                    "label": "تصنيف وعاء الضغط",
+                    "value": "150 PSI عند 250°ف"
+                  },
+                  {
+                    "label": "طراز المحرك",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للمحرك",
+                    "value": "73170987"
+                  },
+                  {
+                    "label": "طراز ناقل الحركة",
+                    "value": "3000HS"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لناقل الحركة",
+                    "value": "6510984511"
+                  },
+                  {
+                    "label": "طراز الشاسيه",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للشاسيه",
+                    "value": "1294"
+                  },
+                  {
+                    "label": "الوزن الإجمالي المقنن (GVWR)",
+                    "value": "105,000 رطل (نحو 47,600 كجم)"
+                  },
+                  {
+                    "label": "التشغيل السابق",
+                    "value": "مطار حمد الدولي، قطر"
+                  },
+                  {
+                    "label": "الحالة والموقع",
+                    "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "truck-4",
+              "number": 4,
+              "legacyId": "garsite-10000-gallon-truck-4",
+              "label": {
+                "en": "Truck No. 4",
+                "ar": "الشاحنة رقم 4"
+              },
+              "tag": {
+                "en": "Stainless steel tank",
+                "ar": "خزان مقاوم للصدأ"
+              },
+              "hours": {
+                "en": "6,093 h",
+                "ar": "6,093 ساعة"
+              },
+              "highlight": {
+                "en": "About 6,093 recorded hours. SA-240 304 stainless steel tank, 27-element CDF-230P filter monitor (up to 810 US GPM), and Garsite package 10MS-800A-FL-AEDAS, serial 6429. The engine serial is not recorded, and the transmission is recorded as HS3000.",
+                "ar": "نحو 6,093 ساعة مسجلة. خزان من الفولاذ المقاوم للصدأ SA-240 304، ووعاء فلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة)، وحزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6429. الرقم التسلسلي للمحرك غير مسجّل، وناقل الحركة مسجّل باسم HS3000."
+              },
+              "card": "/products/garsite-aircraft-refuellers/truck-4/card.webp",
+              "gallery": [
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/card.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/card-thumb.webp",
+                  "w": 1024,
+                  "h": 1024,
+                  "kind": "card",
+                  "label": {
+                    "en": "Truck No. 4",
+                    "ar": "الشاحنة رقم 4"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/09.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/09-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/10.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/10-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "front",
+                  "label": {
+                    "en": "Front view",
+                    "ar": "منظر أمامي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/15.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/15-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "fleet",
+                  "label": {
+                    "en": "Front view, with the other trucks",
+                    "ar": "منظر أمامي مع الشاحنات الأخرى"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/08.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/08-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "side",
+                  "label": {
+                    "en": "Side view",
+                    "ar": "منظر جانبي"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/01.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/01-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "rear",
+                  "label": {
+                    "en": "Rear and tank",
+                    "ar": "المنظر الخلفي والخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/13.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/13-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "panel",
+                  "label": {
+                    "en": "Control panel and gauges",
+                    "ar": "لوحة التحكم والمقاييس"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/12.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/12-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "vessel",
+                  "label": {
+                    "en": "Filter vessel",
+                    "ar": "وعاء الفلترة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/04.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/04-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "hose",
+                  "label": {
+                    "en": "Hose reel compartment",
+                    "ar": "حجرة بكرة الخرطوم"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/03.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/03-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "engine",
+                  "label": {
+                    "en": "Engine compartment",
+                    "ar": "حجرة المحرك"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/14.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/14-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "hours",
+                  "label": {
+                    "en": "Hour meter: about 6,093 h",
+                    "ar": "عداد الساعات: نحو 6,093 ساعة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/06.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/06-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "garsite",
+                  "label": {
+                    "en": "Garsite ID plate",
+                    "ar": "لوحة بيانات جارسيت"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/16.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/16-thumb.webp",
+                  "w": 964,
+                  "h": 1280,
+                  "kind": "chassis",
+                  "label": {
+                    "en": "Chassis nameplate",
+                    "ar": "لوحة بيانات الشاسيه"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/07.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/07-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "tank",
+                  "label": {
+                    "en": "Tank specification plate",
+                    "ar": "لوحة مواصفات الخزان"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/05.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/05-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "filterplate",
+                  "label": {
+                    "en": "Filter monitor data plate",
+                    "ar": "لوحة بيانات وعاء الفلترة"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/11.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/11-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "meter",
+                  "label": {
+                    "en": "Fuel meter nameplate",
+                    "ar": "لوحة بيانات عداد الوقود"
+                  }
+                },
+                {
+                  "src": "/products/garsite-aircraft-refuellers/truck-4/02.webp",
+                  "thumb": "/products/garsite-aircraft-refuellers/truck-4/02-thumb.webp",
+                  "w": 1280,
+                  "h": 964,
+                  "kind": "pv",
+                  "label": {
+                    "en": "Pressure vessel nameplate",
+                    "ar": "لوحة بيانات وعاء الضغط"
+                  }
+                }
+              ],
+              "specs": {
+                "en": [
+                  {
+                    "label": "Unit reference",
+                    "value": "Truck No. 4"
+                  },
+                  {
+                    "label": "Manufacturer",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "Garsite package model",
+                    "value": "10MS-800A-FL-AEDAS"
+                  },
+                  {
+                    "label": "Garsite serial number",
+                    "value": "6429"
+                  },
+                  {
+                    "label": "Build date",
+                    "value": "February 2011 (Garsite package); tank February 2011"
+                  },
+                  {
+                    "label": "Recorded operating hours",
+                    "value": "About 6,093"
+                  },
+                  {
+                    "label": "Tank capacity",
+                    "value": "10,000 US gallons (~37,854 litres)"
+                  },
+                  {
+                    "label": "Tank material",
+                    "value": "SA-240 304 stainless steel"
+                  },
+                  {
+                    "label": "Tank serial (VIN)",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Filter monitor vessel",
+                    "value": "CDF-230P, 27 elements, up to 810 US GPM"
+                  },
+                  {
+                    "label": "Aviation fuel meter",
+                    "value": "10MSD-2, 300 GPM rated flow, 150 PSI max"
+                  },
+                  {
+                    "label": "Pressure vessel rating",
+                    "value": "150 PSI @ 250°F"
+                  },
+                  {
+                    "label": "Engine model",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "Engine serial",
+                    "value": "Not recorded"
+                  },
+                  {
+                    "label": "Transmission model",
+                    "value": "HS3000 (as recorded)"
+                  },
+                  {
+                    "label": "Transmission serial",
+                    "value": "6510984512"
+                  },
+                  {
+                    "label": "Chassis model",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "Chassis serial",
+                    "value": "1295"
+                  },
+                  {
+                    "label": "GVWR",
+                    "value": "105,000 lb (~47,600 kg)"
+                  },
+                  {
+                    "label": "Previous operation",
+                    "value": "Hamad International Airport, Qatar"
+                  },
+                  {
+                    "label": "Condition and location",
+                    "value": "Used; in Doha, Qatar, open to inspection"
+                  }
+                ],
+                "ar": [
+                  {
+                    "label": "رقم الوحدة",
+                    "value": "الشاحنة رقم 4"
+                  },
+                  {
+                    "label": "الشركة المصنعة",
+                    "value": "Garsite LLC"
+                  },
+                  {
+                    "label": "طراز حزمة جارسيت",
+                    "value": "10MS-800A-FL-AEDAS"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لجارسيت",
+                    "value": "6429"
+                  },
+                  {
+                    "label": "تاريخ التصنيع",
+                    "value": "فبراير 2011 (حزمة جارسيت)؛ الخزان فبراير 2011"
+                  },
+                  {
+                    "label": "ساعات التشغيل المسجلة",
+                    "value": "نحو 6,093"
+                  },
+                  {
+                    "label": "سعة الخزان",
+                    "value": "10,000 جالون أمريكي (نحو 37,854 لتراً)"
+                  },
+                  {
+                    "label": "مادة الخزان",
+                    "value": "فولاذ مقاوم للصدأ SA-240 304"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للخزان (VIN)",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "وعاء الفلترة والمراقبة",
+                    "value": "CDF-230P، 27 عنصراً، حتى 810 جالون/دقيقة"
+                  },
+                  {
+                    "label": "عداد وقود الطيران",
+                    "value": "10MSD-2، تدفق مقنن 300 جالون/دقيقة، ضغط أقصى 150 PSI"
+                  },
+                  {
+                    "label": "تصنيف وعاء الضغط",
+                    "value": "150 PSI عند 250°ف"
+                  },
+                  {
+                    "label": "طراز المحرك",
+                    "value": "QSC240"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للمحرك",
+                    "value": "غير مسجّل"
+                  },
+                  {
+                    "label": "طراز ناقل الحركة",
+                    "value": "HS3000 (كما هو مسجّل)"
+                  },
+                  {
+                    "label": "الرقم التسلسلي لناقل الحركة",
+                    "value": "6510984512"
+                  },
+                  {
+                    "label": "طراز الشاسيه",
+                    "value": "RF10RD-1-1C"
+                  },
+                  {
+                    "label": "الرقم التسلسلي للشاسيه",
+                    "value": "1295"
+                  },
+                  {
+                    "label": "الوزن الإجمالي المقنن (GVWR)",
+                    "value": "105,000 رطل (نحو 47,600 كجم)"
+                  },
+                  {
+                    "label": "التشغيل السابق",
+                    "value": "مطار حمد الدولي، قطر"
+                  },
+                  {
+                    "label": "الحالة والموقع",
+                    "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
+                  }
+                ]
+              }
+            }
+          ],
+          "compare": [
+            {
+              "title": {
+                "en": "Identification",
+                "ar": "التعريف"
+              },
+              "rows": [
+                {
+                  "label": {
+                    "en": "Garsite package model",
+                    "ar": "طراز حزمة جارسيت"
+                  },
+                  "values": [
+                    {
+                      "en": "10MS-800A-FL-AEDAS",
+                      "ar": "10MS-800A-FL-AEDAS"
+                    },
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    },
+                    {
+                      "en": "10MS-800A-FL-AEDAS",
+                      "ar": "10MS-800A-FL-AEDAS"
+                    },
+                    {
+                      "en": "10MS-800A-FL-AEDAS",
+                      "ar": "10MS-800A-FL-AEDAS"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Garsite serial number",
+                    "ar": "الرقم التسلسلي لجارسيت"
+                  },
+                  "values": [
+                    {
+                      "en": "6427",
+                      "ar": "6427"
+                    },
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    },
+                    {
+                      "en": "6428",
+                      "ar": "6428"
+                    },
+                    {
+                      "en": "6429",
+                      "ar": "6429"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Build date",
+                    "ar": "تاريخ التصنيع"
+                  },
+                  "values": [
+                    {
+                      "en": "February 2011 (Garsite package)",
+                      "ar": "فبراير 2011 (حزمة جارسيت)"
+                    },
+                    {
+                      "en": "January 2011 (chassis and tank)",
+                      "ar": "يناير 2011 (الشاسيه والخزان)"
+                    },
+                    {
+                      "en": "February 2011 (Garsite package); tank January 2011",
+                      "ar": "فبراير 2011 (حزمة جارسيت)؛ الخزان يناير 2011"
+                    },
+                    {
+                      "en": "February 2011 (Garsite package); tank February 2011",
+                      "ar": "فبراير 2011 (حزمة جارسيت)؛ الخزان فبراير 2011"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Chassis model",
+                    "ar": "طراز الشاسيه"
+                  },
+                  "all": {
+                    "en": "RF10RD-1-1C",
+                    "ar": "RF10RD-1-1C"
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Chassis serial",
+                    "ar": "الرقم التسلسلي للشاسيه"
+                  },
+                  "values": [
+                    {
+                      "en": "1223",
+                      "ar": "1223"
+                    },
+                    {
+                      "en": "1293",
+                      "ar": "1293"
+                    },
+                    {
+                      "en": "1294",
+                      "ar": "1294"
+                    },
+                    {
+                      "en": "1295",
+                      "ar": "1295"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Service history",
+                "ar": "سجل التشغيل"
+              },
+              "rows": [
+                {
+                  "label": {
+                    "en": "Recorded operating hours",
+                    "ar": "ساعات التشغيل المسجلة"
+                  },
+                  "values": [
+                    {
+                      "en": "About 4,644.5",
+                      "ar": "نحو 4,644.5"
+                    },
+                    {
+                      "en": "About 5,055.9",
+                      "ar": "نحو 5,055.9"
+                    },
+                    {
+                      "en": "About 5,865",
+                      "ar": "نحو 5,865"
+                    },
+                    {
+                      "en": "About 6,093",
+                      "ar": "نحو 6,093"
+                    }
+                  ],
+                  "best": 0
+                },
+                {
+                  "label": {
+                    "en": "Previous operation",
+                    "ar": "التشغيل السابق"
+                  },
+                  "all": {
+                    "en": "Hamad International Airport, Qatar",
+                    "ar": "مطار حمد الدولي، قطر"
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Condition and location",
+                    "ar": "الحالة والموقع"
+                  },
+                  "all": {
+                    "en": "Used; in Doha, Qatar, open to inspection",
+                    "ar": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Tank and fuel system",
+                "ar": "الخزان ونظام الوقود"
+              },
+              "rows": [
+                {
+                  "label": {
+                    "en": "Tank capacity",
+                    "ar": "سعة الخزان"
+                  },
+                  "all": {
+                    "en": "10,000 US gallons (~37,854 litres)",
+                    "ar": "10,000 جالون أمريكي (نحو 37,854 لتراً)"
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Tank material",
+                    "ar": "مادة الخزان"
+                  },
+                  "values": [
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    },
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    },
+                    {
+                      "en": "SA-240 304 stainless steel",
+                      "ar": "فولاذ مقاوم للصدأ SA-240 304"
+                    },
+                    {
+                      "en": "SA-240 304 stainless steel",
+                      "ar": "فولاذ مقاوم للصدأ SA-240 304"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Tank serial (VIN)",
+                    "ar": "الرقم التسلسلي للخزان (VIN)"
+                  },
+                  "values": [
+                    {
+                      "en": "1F9PC2023T1011111",
+                      "ar": "1F9PC2023T1011111"
+                    },
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    },
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    },
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Filter monitor vessel",
+                    "ar": "وعاء الفلترة والمراقبة"
+                  },
+                  "values": [
+                    {
+                      "en": "Listed; element count and flow rate not recorded",
+                      "ar": "مذكور دون عدد العناصر أو معدل التدفق"
+                    },
+                    {
+                      "en": "CDF-230P, 27 elements, up to 810 US GPM",
+                      "ar": "CDF-230P، 27 عنصراً، حتى 810 جالون/دقيقة"
+                    },
+                    {
+                      "en": "CDF-230P, 27 elements, up to 810 US GPM",
+                      "ar": "CDF-230P، 27 عنصراً، حتى 810 جالون/دقيقة"
+                    },
+                    {
+                      "en": "CDF-230P, 27 elements, up to 810 US GPM",
+                      "ar": "CDF-230P، 27 عنصراً، حتى 810 جالون/دقيقة"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Aviation fuel meter",
+                    "ar": "عداد وقود الطيران"
+                  },
+                  "all": {
+                    "en": "10MSD-2, 300 GPM rated flow, 150 PSI max",
+                    "ar": "10MSD-2، تدفق مقنن 300 جالون/دقيقة، ضغط أقصى 150 PSI"
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Pressure vessel rating",
+                    "ar": "تصنيف وعاء الضغط"
+                  },
+                  "all": {
+                    "en": "150 PSI @ 250°F",
+                    "ar": "150 PSI عند 250°ف"
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Engine, transmission and chassis",
+                "ar": "المحرك وناقل الحركة والشاسيه"
+              },
+              "rows": [
+                {
+                  "label": {
+                    "en": "Engine model",
+                    "ar": "طراز المحرك"
+                  },
+                  "all": {
+                    "en": "QSC240",
+                    "ar": "QSC240"
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Engine serial",
+                    "ar": "الرقم التسلسلي للمحرك"
+                  },
+                  "values": [
+                    {
+                      "en": "73170984",
+                      "ar": "73170984"
+                    },
+                    {
+                      "en": "73165606",
+                      "ar": "73165606"
+                    },
+                    {
+                      "en": "73170987",
+                      "ar": "73170987"
+                    },
+                    {
+                      "en": "Not recorded",
+                      "ar": "غير مسجّل"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Transmission model",
+                    "ar": "طراز ناقل الحركة"
+                  },
+                  "values": [
+                    {
+                      "en": "3000HS",
+                      "ar": "3000HS"
+                    },
+                    {
+                      "en": "3000HS",
+                      "ar": "3000HS"
+                    },
+                    {
+                      "en": "3000HS",
+                      "ar": "3000HS"
+                    },
+                    {
+                      "en": "HS3000 (as recorded)",
+                      "ar": "HS3000 (كما هو مسجّل)"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "Transmission serial",
+                    "ar": "الرقم التسلسلي لناقل الحركة"
+                  },
+                  "values": [
+                    {
+                      "en": "6510984510",
+                      "ar": "6510984510"
+                    },
+                    {
+                      "en": "6510984509",
+                      "ar": "6510984509"
+                    },
+                    {
+                      "en": "6510984511",
+                      "ar": "6510984511"
+                    },
+                    {
+                      "en": "6510984512",
+                      "ar": "6510984512"
+                    }
+                  ]
+                },
+                {
+                  "label": {
+                    "en": "GVWR",
+                    "ar": "الوزن الإجمالي المقنن (GVWR)"
+                  },
+                  "all": {
+                    "en": "105,000 lb (~47,600 kg)",
+                    "ar": "105,000 رطل (نحو 47,600 كجم)"
+                  }
+                }
+              ]
+            }
+          ],
+          "compareNote": {
+            "en": "\"Not recorded\" means the value is not in that truck's record; it is checked at inspection. Hours are the hour-meter readings recorded for each truck. Source: Bestolex unit records and nameplates.",
+            "ar": "«غير مسجّل» يعني أن القيمة غير موجودة في سجل الشاحنة، ويُتحقق منها في المعاينة. الساعات هي قراءات عدادات الساعات المسجلة لكل شاحنة. المصدر: سجلات بيستوليكس للشاحنات ولوحات بياناتها."
+          },
+          "steps": [
+            {
+              "title": {
+                "en": "Compare and choose",
+                "ar": "قارن واختر"
+              },
+              "text": {
+                "en": "Use the table to pick the truck or trucks that fit your operation, and note their numbers.",
+                "ar": "اختر من الجدول الشاحنة أو الشاحنات المناسبة لتشغيلك، ودوّن أرقامها."
+              }
+            },
+            {
+              "title": {
+                "en": "Get the unit file",
+                "ar": "استلم ملف الشاحنة"
+              },
+              "text": {
+                "en": "We send each truck's recorded data, its nameplate photos and the documents available for it.",
+                "ar": "نرسل لك بيانات كل شاحنة المسجلة وصور لوحات بياناتها والمستندات المتوفرة لها."
+              }
+            },
+            {
+              "title": {
+                "en": "Inspect in Doha",
+                "ar": "عاين في الدوحة"
+              },
+              "text": {
+                "en": "View the trucks in Doha, Qatar, in person or through your own inspector, before you commit.",
+                "ar": "عاين الشاحنات في الدوحة بنفسك أو عبر فاحص تعيّنه أنت، قبل أن تلتزم بالشراء."
+              }
+            },
+            {
+              "title": {
+                "en": "Offer and shipping",
+                "ar": "العرض والشحن"
+              },
+              "text": {
+                "en": "Tell us your destination country and port. The offer states the price and the shipping and payment terms.",
+                "ar": "أخبرنا بدولة الوصول وميناء الوصول، ويتضمن العرض السعر وشروط الشحن والدفع."
+              }
+            }
+          ],
+          "terms": [
+            {
+              "title": {
+                "en": "Shipping to any country",
+                "ar": "الشحن إلى أي دولة"
+              },
+              "text": {
+                "en": "The offer states the shipping and payment terms for your destination port.",
+                "ar": "يحدد العرض شروط الشحن والدفع حتى ميناء الوصول."
+              }
+            },
+            {
+              "title": {
+                "en": "One truck, several, or all four",
+                "ar": "شاحنة واحدة أو أكثر أو الأربع"
+              },
+              "text": {
+                "en": "Each truck is sold on its own, or together with the others.",
+                "ar": "تُباع كل شاحنة منفردة، أو مع غيرها."
+              }
+            },
+            {
+              "title": {
+                "en": "Inspection in Doha",
+                "ar": "المعاينة في الدوحة"
+              },
+              "text": {
+                "en": "See the trucks in Doha, Qatar, yourself or through your own inspector.",
+                "ar": "عاين الشاحنات في الدوحة، قطر، بنفسك أو عبر فاحص من طرفك."
+              }
+            },
+            {
+              "title": {
+                "en": "Ex-Hamad International Airport",
+                "ar": "من مطار حمد الدولي"
+              },
+              "text": {
+                "en": "All four previously operated at Hamad International Airport, Qatar.",
+                "ar": "عملت الأربع سابقاً في مطار حمد الدولي، قطر."
+              }
+            }
+          ],
+          "video": null
+        }
       }
     ],
     "seo": {

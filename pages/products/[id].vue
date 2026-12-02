@@ -12,6 +12,9 @@
     <!-- Gold-mining families: the approved family layout (design board "3 · صفحة عائلة") -->
     <MiningFamilyPage v-else-if="miningCtx && family" :product="product" :family="family" :ctx="miningCtx" :locale="locale" />
 
+    <!-- Units sold singly or together on one page (the four Garsite refuellers): product.fleet -->
+    <FleetSalePage v-else-if="product.fleet" :product="product" :category="categoryInfo" :locale="locale" />
+
     <div v-else>
 
       <!-- مسار الصفحة -->
@@ -875,6 +878,24 @@ useHead(() => ({
           'position': i + 1,
           // A plain list: Product items would need offers, and the site shows no prices.
           'name': `${m.name?.[locale.value] || m.name?.ar} (${m.code})`
+        }))
+      })
+    }] : []),
+    ...(product.value?.fleet ? [{
+      type: 'application/ld+json',
+      key: 'ld-fleet',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        '@id': `${pageUrl.value}#units`,
+        'name': productName.value,
+        'numberOfItems': product.value.fleet.units.length,
+        // A plain list: Product items would need offers, and the site shows no prices.
+        'itemListElement': product.value.fleet.units.map((u, i) => ({
+          '@type': 'ListItem',
+          'position': i + 1,
+          'name': `${u.label?.[locale.value] || u.label?.ar} — ${u.hours?.[locale.value] || u.hours?.ar}`,
+          'url': `${pageUrl.value}?truck=${u.number}`
         }))
       })
     }] : []),
