@@ -9515,6 +9515,7 @@
                 "en": "4,645 h",
                 "ar": "4,645 ساعة"
               },
+              "meter": "4,644.5",
               "highlight": {
                 "en": "The fewest recorded hours of the four, about 4,644.5. Garsite package 10MS-800A-FL-AEDAS, serial 6427, built February 2011. Its record lists filtration without an element count and does not list the tank material, so check both at the inspection.",
                 "ar": "الأقل ساعات تشغيل بين الأربع، نحو 4,644.5 ساعة مسجلة. حزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6427، من تصنيع فبراير 2011. يذكر سجلها الفلترة دون عدد العناصر ولا يذكر مادة الخزان، فيُتحقق منهما في المعاينة."
@@ -9872,6 +9873,7 @@
                 "en": "5,056 h",
                 "ar": "5,056 ساعة"
               },
+              "meter": "5,055.9",
               "highlight": {
                 "en": "About 5,055.9 recorded hours, the fewest among the trucks with the 27-element CDF-230P filter monitor (up to 810 US GPM). Chassis and tank built January 2011. Its record does not list the Garsite package serial or the tank material.",
                 "ar": "نحو 5,055.9 ساعة مسجلة، وهي الأقل بين الشاحنات المزودة بوعاء الفلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة). الشاسيه والخزان من تصنيع يناير 2011. لا يذكر سجلها الرقم التسلسلي لحزمة جارسيت ولا مادة الخزان."
@@ -10236,6 +10238,7 @@
                 "en": "5,865 h",
                 "ar": "5,865 ساعة"
               },
+              "meter": "5,865",
               "highlight": {
                 "en": "About 5,865 recorded hours. SA-240 304 stainless steel tank, 27-element CDF-230P filter monitor (up to 810 US GPM), and Garsite package 10MS-800A-FL-AEDAS, serial 6428.",
                 "ar": "نحو 5,865 ساعة مسجلة. خزان من الفولاذ المقاوم للصدأ SA-240 304، ووعاء فلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة)، وحزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6428."
@@ -10622,6 +10625,7 @@
                 "en": "6,093 h",
                 "ar": "6,093 ساعة"
               },
+              "meter": "6,093",
               "highlight": {
                 "en": "About 6,093 recorded hours. SA-240 304 stainless steel tank, 27-element CDF-230P filter monitor (up to 810 US GPM), and Garsite package 10MS-800A-FL-AEDAS, serial 6429. The engine serial is not recorded, and the transmission is recorded as HS3000.",
                 "ar": "نحو 6,093 ساعة مسجلة. خزان من الفولاذ المقاوم للصدأ SA-240 304، ووعاء فلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة)، وحزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6429. الرقم التسلسلي للمحرك غير مسجّل، وناقل الحركة مسجّل باسم HS3000."
@@ -11460,7 +11464,20 @@
               }
             }
           ],
-          "video": null
+          "video": {
+            "src": "/videos/bestolex-garsite-aircraft-refuellers.mp4",
+            "poster": "/products/garsite-aircraft-refuellers/video-poster.webp",
+            "seconds": 52,
+            "youtubeId": null,
+            "title": {
+              "en": "Garsite 10,000-gallon aircraft refueller: promotional film",
+              "ar": "شاحنة تزويد الطائرات بالوقود Garsite سعة 10,000 جالون: فيديو تعريفي"
+            },
+            "note": {
+              "en": "Promotional film. The photos further down are of the actual trucks.",
+              "ar": "فيديو تعريفي. الصور في الأسفل للشاحنات الفعلية."
+            }
+          }
         }
       }
     ],
