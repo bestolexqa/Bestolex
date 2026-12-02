@@ -9849,6 +9849,11 @@
                     "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
                   }
                 ]
+              },
+              "brochure": {
+                "url": "/brochures/Bestolex_Garsite-Aircraft-Refueller_Truck-1_F-251_AR-EN.pdf",
+                "pages": 8,
+                "fleetNo": "F-251"
               }
             },
             {
@@ -10212,7 +10217,8 @@
                     "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
                   }
                 ]
-              }
+              },
+              "brochure": null
             },
             {
               "key": "truck-3",
@@ -10597,7 +10603,8 @@
                     "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
                   }
                 ]
-              }
+              },
+              "brochure": null
             },
             {
               "key": "truck-4",
@@ -10982,7 +10989,8 @@
                     "value": "مستعملة؛ في الدوحة، قطر، ومتاحة للمعاينة"
                   }
                 ]
-              }
+              },
+              "brochure": null
             }
           ],
           "compare": [

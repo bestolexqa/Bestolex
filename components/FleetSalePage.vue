@@ -113,6 +113,10 @@
               </div>
               <p class="bp-num font-display text-2xl font-extrabold text-[#191919] dark:text-white"><bdi>{{ t(u.hours) }}</bdi> <span class="text-sm font-medium text-[#5E5F5F] dark:text-gray-400">{{ isAr ? 'مسجلة' : 'recorded' }}</span></p>
               <p class="text-sm md:text-base text-[#444545] dark:text-gray-300 leading-relaxed flex-1">{{ t(u.highlight) }}</p>
+              <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="inline-flex items-center gap-2 text-sm md:text-base font-bold text-[#191919] dark:text-white underline decoration-[#E99E05] decoration-2 underline-offset-4">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" /></svg>
+                {{ isAr ? 'بروشور الشاحنة' : 'Truck brochure' }} <span class="font-medium text-[#5E5F5F] dark:text-gray-400" dir="ltr">PDF · {{ u.brochure.pages }} {{ isAr ? 'صفحات' : 'pages' }}</span>
+              </a>
               <div class="flex flex-wrap gap-2 pt-1">
                 <button type="button" @click="toggle(u.number)" :aria-pressed="isSelected(u.number) ? 'true' : 'false'" class="flex-1 min-h-[44px] px-4 rounded-[10px] font-bold text-sm md:text-base transition" :class="isSelected(u.number) ? 'bg-[#191919] text-white dark:bg-[#E99E05] dark:text-[#191919]' : 'bg-[#E99E05] text-[#191919] hover:bg-[#d08f04]'">
                   {{ isSelected(u.number) ? (isAr ? '✓ في طلبك' : '✓ In your request') : (isAr ? 'أضف إلى الطلب' : 'Add to request') }}
@@ -143,6 +147,7 @@
                     <img :src="thumbOf(u.card)" :alt="''" width="96" height="96" class="w-16 h-16 object-contain bg-white border border-[#E1E3E3] rounded" loading="eager" decoding="async">
                     <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="font-display text-base font-bold text-[#191919] dark:text-white underline decoration-[#E99E05] decoration-2 underline-offset-4">{{ t(u.label) }}</a>
                     <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="text-xs font-bold text-[#5E5F5F] dark:text-gray-400 hover:text-[#191919]">{{ isAr ? 'صفحة الشاحنة: الصور والمواصفات' : 'Truck page: photos & specs' }}</a>
+                    <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="text-xs font-bold text-[#191919] dark:text-white underline decoration-[#E99E05] decoration-2 underline-offset-4">{{ isAr ? 'البروشور (PDF)' : 'Brochure (PDF)' }}</a>
                     <button type="button" @click="toggle(u.number)" :aria-pressed="isSelected(u.number) ? 'true' : 'false'" class="self-start text-xs font-bold rounded px-2 py-1 border transition" :class="isSelected(u.number) ? 'bg-[#191919] text-white border-[#191919]' : 'border-[#191919] text-[#191919] dark:text-white dark:border-gray-400 hover:bg-[#E99E05]'">
                       {{ isSelected(u.number) ? (isAr ? '✓ مختارة' : '✓ Selected') : (isAr ? '+ اختر' : '+ Select') }}
                     </button>
@@ -246,11 +251,16 @@
             </div>
             <div class="flex flex-wrap gap-3">
               <button type="button" @click="requestUnit(u.number)" class="flex-1 min-h-[52px] px-5 rounded-[10px] bg-[#E99E05] text-[#191919] font-extrabold text-base hover:bg-[#d08f04] transition">
-                {{ isAr ? `اطلب عرضاً لـ${t(u.label)}` : `Request an offer for ${t(u.label)}` }}
+                {{ isAr ? `اطلب عرضاً للشاحنة رقم ${u.number}` : `Request an offer for ${t(u.label)}` }}
               </button>
               <a :href="waUnit(u)" target="_blank" rel="noopener noreferrer" @click="trackWa(u.key)" class="flex-1 inline-flex items-center justify-center gap-2 min-h-[52px] px-5 rounded-[10px] border border-[#191919] dark:border-gray-500 text-[#191919] dark:text-white font-bold text-base hover:bg-[#191919] hover:text-white transition">
                 <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path :d="WA_ICON" /></svg>
                 {{ isAr ? 'اسأل عنها في واتساب' : 'Ask on WhatsApp' }}
+              </a>
+              <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="w-full inline-flex items-center justify-center gap-2 min-h-[52px] px-5 rounded-[10px] border border-[#A9AAAA] text-[#191919] dark:text-white font-bold text-base hover:border-[#191919] dark:hover:border-white transition">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" /></svg>
+                {{ isAr ? `نزّل بروشور ${t(u.label)}` : `Download the ${t(u.label)} brochure` }}
+                <span class="text-sm font-medium text-[#5E5F5F] dark:text-gray-400" dir="ltr">PDF · {{ u.brochure.pages }} {{ isAr ? 'صفحات' : 'pages' }}</span>
               </a>
             </div>
           </div>
@@ -516,11 +526,18 @@ const waHref = computed(() => {
   return whatsappLink(text)
 })
 const waUnit = (u) => whatsappLink(isAr.value
-  ? `مرحباً بيستوليكس، أود عرضاً لـ${t(u.label)} من شاحنات Garsite لتزويد الطائرات بالوقود.\n${pageUrl()}?truck=${u.number}`
+  ? `مرحباً بيستوليكس، أود عرضاً للشاحنة رقم ${u.number} من شاحنات Garsite لتزويد الطائرات بالوقود.\n${pageUrl()}?truck=${u.number}`
   : `Hello Bestolex, I would like an offer for Garsite aircraft refueller ${t(u.label)}.\n${pageUrl()}?truck=${u.number}`)
 const trackWa = (where) => {
   try {
     $fetch('/api/analytics/track', { method: 'POST', body: { event_type: 'whatsapp_click', target_name: `${props.product.id} (${where})` } })
+  } catch (e) {}
+}
+
+// Each truck's brochure (Bestolex identity) is a PDF in /public/brochures.
+const trackBrochure = (u) => {
+  try {
+    $fetch('/api/analytics/track', { method: 'POST', body: { event_type: 'brochure_download', target_name: `${props.product.id} ${u.key}${u.brochure?.fleetNo ? ` (${u.brochure.fleetNo})` : ''}` } })
   } catch (e) {}
 }
 
