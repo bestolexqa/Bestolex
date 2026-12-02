@@ -10220,7 +10220,11 @@
                   }
                 ]
               },
-              "brochure": null
+              "brochure": {
+                "url": "/brochures/Bestolex_Garsite-Aircraft-Refueller_Truck-2_AR-EN.pdf",
+                "pages": 8,
+                "fleetNo": null
+              }
             },
             {
               "key": "truck-3",
@@ -10607,7 +10611,11 @@
                   }
                 ]
               },
-              "brochure": null
+              "brochure": {
+                "url": "/brochures/Bestolex_Garsite-Aircraft-Refueller_Truck-3_AR-EN.pdf",
+                "pages": 8,
+                "fleetNo": null
+              }
             },
             {
               "key": "truck-4",
@@ -10994,7 +11002,11 @@
                   }
                 ]
               },
-              "brochure": null
+              "brochure": {
+                "url": "/brochures/Bestolex_Garsite-Aircraft-Refueller_Truck-4_253_AR-EN.pdf",
+                "pages": 8,
+                "fleetNo": "253"
+              }
             }
           ],
           "compare": [
