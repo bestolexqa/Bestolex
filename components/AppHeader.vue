@@ -57,7 +57,7 @@
 
             <!-- Right Side: Subcategories / Products -->
             <div class="w-2/3 p-6 bg-gray-50 dark:bg-gray-900 overflow-y-auto max-h-[420px]">
-              <div v-if="activeProductCategory?.subcategories" class="grid grid-cols-2 gap-6">
+              <div v-if="activeProductCategory?.subcategories?.length" class="grid grid-cols-2 gap-6">
                 <div v-for="sub in activeProductCategory.subcategories" :key="sub.id">
                   <p class="font-black text-xs text-primary uppercase tracking-wider mb-2 border-b border-gray-200 dark:border-gray-700 pb-1">
                     <NuxtLink v-if="activeProductCategory.id === 'gold-mining'" :to="localePath(`/gold-mining/${sub.id}`)" class="hover:underline">{{ sub.title[locale] }}</NuxtLink>
@@ -314,7 +314,7 @@
               </div>
               
               <div v-show="expandedMobileCategoryId === category.id" class="pt-2 pb-3 space-y-3">
-                <div v-if="category.subcategories" class="ltr:pl-3 rtl:pr-3 space-y-3 border-l-2 rtl:border-l-0 rtl:border-r-2 border-gray-200 dark:border-gray-700">
+                <div v-if="category.subcategories?.length" class="ltr:pl-3 rtl:pr-3 space-y-3 border-l-2 rtl:border-l-0 rtl:border-r-2 border-gray-200 dark:border-gray-700">
                   <div v-for="sub in category.subcategories" :key="sub.id">
                     <div class="text-xs font-bold text-primary mb-1">{{ sub.title[locale] }}</div>
                     <div class="space-y-1.5 ltr:pl-2 rtl:pr-2">
