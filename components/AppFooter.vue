@@ -1,13 +1,12 @@
 <template>
-  <footer class="bg-[#191919] text-gray-300 py-12">
-    <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-      <div>
+  <footer class="bg-[#191919] text-gray-300 pt-12 pb-6">
+    <div class="container mx-auto px-4 grid grid-cols-2 lg:grid-cols-12 gap-x-6 gap-y-10">
+      <!-- Brand, registration and agency (structure of 2 Dec 2026) -->
+      <div class="col-span-2 lg:col-span-3">
         <div class="mb-4">
           <NuxtImg src="/logo-dark-transparent.png" alt="Bestolex Logo" class="h-12 object-contain" format="webp" loading="lazy" />
         </div>
-        <p class="mb-4 text-gray-400 leading-relaxed">
-          {{ locale === 'ar' ? 'شركة قطرية متخصصة في حلول المعدات الثقيلة واللوجستيات' : 'A Qatari company specialized in heavy equipment and logistics solutions' }}
-        </p>
+        <p class="text-sm text-gray-400 leading-relaxed">{{ t.about }}</p>
         <div class="space-y-3 mt-6 text-sm">
           <!-- 1. Commercial Registration & Trade License (Ministry of Commerce) -->
           <div class="flex items-center justify-between gap-3 bg-gray-800/80 px-3.5 py-2.5 rounded-xl border border-gray-700/70 shadow-sm hover:border-gray-600 transition">
@@ -56,11 +55,11 @@
           <div class="flex items-center justify-between gap-3 bg-gray-800/80 px-3.5 py-2.5 rounded-xl border border-gray-700/70 shadow-sm hover:border-gray-600 transition">
             <div class="flex flex-col min-w-0">
               <span class="text-[11px] text-gray-400 font-medium leading-tight">
-                {{ locale === 'ar' ? 'الوكيل الحصري المعتمد في قطر' : 'Official Exclusive Agent in Qatar' }}
+                {{ locale === 'ar' ? 'الوكيل الحصري في قطر لمنتجات' : 'Exclusive agent in Qatar for' }}
               </span>
               <span class="text-xs font-bold text-white flex items-center gap-1.5 mt-1">
                 <span class="w-2 h-2 rounded-full bg-primary animate-pulse flex-shrink-0"></span>
-                <span class="truncate">{{ locale === 'ar' ? 'شركة ساب تك' : 'SAB TECH' }}</span>
+                <span class="truncate">{{ locale === 'ar' ? 'ساب تك SAB TECH' : 'SAB TECH' }}</span>
               </span>
             </div>
             <div class="w-24 h-11 bg-white rounded-lg p-1 flex items-center justify-center flex-shrink-0 shadow-inner">
@@ -76,68 +75,81 @@
           </div>
         </div>
       </div>
-      <div>
-        <h3 class="text-xl font-bold text-white mb-4">{{ locale === 'ar' ? 'روابط سريعة' : 'Quick Links' }}</h3>
-        <ul class="space-y-2">
-          <li><NuxtLink :to="localePath('/')" class="hover:text-primary transition">{{ locale === 'ar' ? 'الرئيسية' : 'Home' }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/about')" class="hover:text-primary transition">{{ locale === 'ar' ? 'من نحن' : 'About Us' }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/services')" class="hover:text-primary transition">{{ locale === 'ar' ? 'الخدمات' : 'Services' }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/products')" class="hover:text-primary transition">{{ locale === 'ar' ? 'المنتجات' : 'Products' }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/training')" class="hover:text-primary transition">{{ locale === 'ar' ? 'التدريب' : 'Training' }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/privacy')" class="hover:text-primary transition">{{ locale === 'ar' ? 'سياسة الخصوصية' : 'Privacy Policy' }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/terms')" class="hover:text-primary transition">{{ locale === 'ar' ? 'شروط الاستخدام' : 'Terms of Use' }}</NuxtLink></li>
-          <li>
-            <button @click="openCookieSettings" type="button" class="hover:text-primary transition text-left rtl:text-right flex items-center gap-1.5 text-gray-400 hover:text-amber-400">
-              <span>🍪</span>
-              <span>{{ locale === 'ar' ? 'إعدادات ملفات الارتباط' : 'Cookie Settings' }}</span>
-            </button>
-          </li>
-          <li><NuxtLink :to="localePath('/contact')" class="hover:text-primary transition">{{ locale === 'ar' ? 'تواصل معنا' : 'Contact' }}</NuxtLink></li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="text-xl font-bold text-white mb-4">{{ locale === 'ar' ? 'المنتجات' : 'Products' }}</h3>
-        <ul class="space-y-2">
-          <li v-for="category in categories" :key="category.id">
+
+      <!-- Qatar products: same categories and order as the header menu -->
+      <nav class="lg:col-span-2" :aria-label="t.qatar">
+        <h3 class="text-base font-bold text-white mb-4">{{ t.qatar }}</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li v-for="category in qatarCategories" :key="category.id">
             <NuxtLink :to="localePath(categoryPath(category.id))" class="hover:text-primary transition">{{ category.title[locale] }}</NuxtLink>
           </li>
+          <li>
+            <NuxtLink :to="localePath('/sourcing')" class="hover:text-primary transition">{{ t.sourcing }}</NuxtLink>
+          </li>
         </ul>
-      </div>
-      <div>
-        <h3 class="text-xl font-bold text-white mb-4">{{ locale === 'ar' ? 'تواصل معنا' : 'Contact Us' }}</h3>
-        <div class="space-y-2.5 text-sm text-gray-400">
-          <p class="flex items-center gap-2">
-            <span class="text-primary font-bold">✉️</span>
-            <a href="mailto:info@bestolex.com" class="hover:text-primary transition">info@bestolex.com</a>
-          </p>
-          <p class="flex items-center gap-2">
-            <span class="text-primary font-bold">📞</span>
-            <span class="flex flex-col gap-1 font-mono text-xs text-gray-300">
-              <a href="tel:+97451505014" class="hover:text-primary transition" dir="ltr">+974 5150 5014</a>
+      </nav>
+
+      <!-- Export and international projects: gold mining and the export-only fleet (decision of 27 Nov 2026) -->
+      <nav class="lg:col-span-2" :aria-label="t.export">
+        <h3 class="text-base font-bold text-white mb-4">{{ t.export }}</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li v-for="category in exportCategories" :key="category.id">
+            <NuxtLink :to="localePath(categoryPath(category.id))" class="hover:text-primary transition">{{ category.title[locale] }}</NuxtLink>
+            <span v-if="category.subcategories?.length" class="block text-xs text-gray-500 mt-0.5">{{ category.subcategories.length }} {{ t.stages }}</span>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Company -->
+      <nav class="lg:col-span-2" :aria-label="t.company">
+        <h3 class="text-base font-bold text-white mb-4">{{ t.company }}</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li v-for="link in companyLinks" :key="link.to">
+            <NuxtLink :to="localePath(link.to)" class="hover:text-primary transition">{{ link.label }}</NuxtLink>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Contact: address, phones (primary first), WhatsApp, email, hours -->
+      <div class="col-span-2 lg:col-span-3">
+        <h3 class="text-base font-bold text-white mb-4">{{ t.contact }}</h3>
+        <ul class="space-y-3 text-sm text-gray-400">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 mt-0.5 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg>
+            <a href="https://maps.google.com/?cid=12312827937338030265" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition leading-relaxed">{{ t.address }}</a>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 mt-0.5 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.28a1 1 0 0 1 .948.684l1.498 4.493a1 1 0 0 1-.502 1.21l-2.257 1.13a11.042 11.042 0 0 0 5.516 5.516l1.13-2.257a1 1 0 0 1 1.21-.502l4.493 1.498a1 1 0 0 1 .684.949V19a2 2 0 0 1-2 2h-1C9.716 21 3 14.284 3 6V5Z" /></svg>
+            <span class="flex flex-col gap-1">
+              <a href="tel:+97451505014" class="text-gray-200 hover:text-primary transition" dir="ltr">+974 5150 5014</a>
               <a href="tel:+97450708833" class="hover:text-primary transition" dir="ltr">+974 5070 8833</a>
             </span>
-          </p>
-          <p class="flex items-center gap-2">
-            <span class="text-green-500 font-bold">💬</span>
-            <a href="https://wa.me/97451505014" target="_blank" rel="noopener noreferrer" class="hover:text-green-400 transition font-mono text-xs text-gray-300 flex items-center gap-1.5">
-              <span dir="ltr">+974 5150 5014</span>
-              <span class="text-[10px] bg-green-500/20 text-green-400 px-1.5 py-0.5 rounded">{{ locale === 'ar' ? 'واتساب' : 'WhatsApp' }}</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 mt-0.5 text-[#25D366] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 12.05 0Zm0 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 5.45 0 9.884 4.434 9.881 9.892-.003 5.45-4.437 9.884-9.885 9.884Z" /></svg>
+            <a href="https://wa.me/97451505014" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition">
+              {{ t.whatsapp }} <span dir="ltr">+974 5150 5014</span>
             </a>
-          </p>
-        </div>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 mt-0.5 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m3 8 7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" /></svg>
+            <a href="mailto:info@bestolex.com" class="hover:text-primary transition">info@bestolex.com</a>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 mt-0.5 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
+            <span>{{ t.hours }}</span>
+          </li>
+        </ul>
 
-        <!-- Social Media Links -->
         <div class="mt-6">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3">
-            {{ locale === 'ar' ? 'تابعنا على وسائل التواصل' : 'Follow Us' }}
-          </h4>
+          <h4 class="text-xs font-bold text-gray-400 mb-3">{{ t.follow }}</h4>
           <div class="flex items-center gap-3">
             <!-- WhatsApp -->
             <a 
               href="https://wa.me/97451505014" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="w-10 h-10 rounded-xl bg-gray-800 hover:bg-[#25D366] text-gray-300 hover:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110 hover:shadow-green-500/30 group"
+              class="w-10 h-10 rounded-xl bg-gray-800 border border-gray-700/70 hover:bg-[#25D366] text-gray-300 hover:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110 hover:shadow-green-500/30 group"
               title="WhatsApp"
               aria-label="WhatsApp"
             >
@@ -151,7 +163,7 @@
               href="https://www.instagram.com/bestolex" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="w-10 h-10 rounded-xl bg-gray-800 hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] text-gray-300 hover:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110 hover:shadow-pink-500/30 group"
+              class="w-10 h-10 rounded-xl bg-gray-800 border border-gray-700/70 hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] text-gray-300 hover:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110 hover:shadow-pink-500/30 group"
               title="Instagram"
               aria-label="Instagram"
             >
@@ -165,7 +177,7 @@
               href="https://www.facebook.com/Bestolex" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="w-10 h-10 rounded-xl bg-gray-800 hover:bg-[#1877F2] text-gray-300 hover:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110 hover:shadow-blue-500/30 group"
+              class="w-10 h-10 rounded-xl bg-gray-800 border border-gray-700/70 hover:bg-[#1877F2] text-gray-300 hover:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110 hover:shadow-blue-500/30 group"
               title="Facebook"
               aria-label="Facebook"
             >
@@ -177,9 +189,16 @@
         </div>
       </div>
     </div>
-    <div class="text-center mt-12 pt-8 border-t border-gray-800 text-gray-500">
-      <span v-if="locale === 'ar'">© {{ new Date().getFullYear() }} بيستوليكس. جميع الحقوق محفوظة.</span>
-      <span v-else dir="ltr">© {{ new Date().getFullYear() }} Bestolex. All rights reserved.</span>
+
+    <!-- Legal bar -->
+    <div class="container mx-auto px-4 mt-12 pt-6 border-t border-gray-800 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+      <span v-if="locale === 'ar'">© {{ new Date().getFullYear() }} بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م). جميع الحقوق محفوظة.</span>
+      <span v-else dir="ltr">© {{ new Date().getFullYear() }} Bestolex Trading of Heavy Equipment and Machinery W.L.L. All rights reserved.</span>
+      <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+        <NuxtLink :to="localePath('/privacy')" class="hover:text-primary transition">{{ t.privacy }}</NuxtLink>
+        <NuxtLink :to="localePath('/terms')" class="hover:text-primary transition">{{ t.terms }}</NuxtLink>
+        <button @click="openCookieSettings" type="button" class="hover:text-primary transition">{{ t.cookies }}</button>
+      </div>
     </div>
   </footer>
 </template>
@@ -190,8 +209,68 @@ import { categoryPath } from '~/utils/miningUi'
 const { locale } = useI18n()
 const localePath = useLocalePath()
 
+// Same request as the header menu (shared key), so the footer adds no fetch.
 const { data: navData } = useCatalogNav()
-const categories = computed(() => (navData.value || []).slice(0, 5))
+
+// Owner decision 27 Nov 2026: gold mining and the aircraft refuellers (category other-products,
+// not marketed in Qatar) sit under "Export & international projects"; everything else is a Qatar product.
+const EXPORT_IDS = ['gold-mining', 'other-products']
+const qatarCategories = computed(() => (navData.value || []).filter(c => !EXPORT_IDS.includes(c.id)))
+const exportCategories = computed(() => EXPORT_IDS.map(id => (navData.value || []).find(c => c.id === id)).filter(Boolean))
+
+const TEXT = {
+  ar: {
+    about: 'الوكيل الحصري لمنتجات ساب تك في قطر: أنظمة التحميل والمستودعات، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية، إلى جانب حلول الطاقة والتوريد حسب الطلب.',
+    qatar: 'منتجات قطر',
+    sourcing: 'التوريد حسب الطلب',
+    export: 'التصدير والمشاريع الدولية',
+    stages: 'مراحل وأقسام',
+    company: 'الشركة',
+    contact: 'تواصل معنا',
+    address: 'المنتزه، المنطقة 24، شارع 830، مبنى 16، الطابق 7، مكتب 714، الدوحة، قطر',
+    whatsapp: 'واتساب',
+    hours: 'الأحد إلى الخميس والسبت، من 7:00 إلى 18:00',
+    follow: 'تابعنا',
+    privacy: 'سياسة الخصوصية',
+    terms: 'شروط الاستخدام',
+    cookies: 'إعدادات ملفات الارتباط'
+  },
+  en: {
+    about: 'Exclusive agent of SAB TECH products in Qatar: loading & warehouse systems, waste & recycling, perimeter protection and industrial doors, plus energy solutions and on-demand sourcing.',
+    qatar: 'Qatar Products',
+    sourcing: 'Sourcing on Request',
+    export: 'Export & International Projects',
+    stages: 'stages and sections',
+    company: 'Company',
+    contact: 'Contact Us',
+    address: 'Al Muntazah, Zone 24, Street 830, Building 16, Floor 7, Office 714, Doha, Qatar',
+    whatsapp: 'WhatsApp',
+    hours: 'Sun–Thu & Sat, 7:00 – 18:00',
+    follow: 'Follow Us',
+    privacy: 'Privacy Policy',
+    terms: 'Terms of Use',
+    cookies: 'Cookie Settings'
+  }
+}
+const t = computed(() => TEXT[locale.value] || TEXT.ar)
+
+const companyLinks = computed(() => locale.value === 'ar'
+  ? [
+      { to: '/about', label: 'من نحن' },
+      { to: '/services', label: 'الخدمات' },
+      { to: '/blog', label: 'المدونة' },
+      { to: '/training', label: 'التدريب' },
+      { to: '/quote', label: 'اطلب عرض سعر' },
+      { to: '/contact', label: 'تواصل معنا' }
+    ]
+  : [
+      { to: '/about', label: 'About Us' },
+      { to: '/services', label: 'Services' },
+      { to: '/blog', label: 'Blog' },
+      { to: '/training', label: 'Training' },
+      { to: '/quote', label: 'Request a Quote' },
+      { to: '/contact', label: 'Contact' }
+    ])
 
 const openCookieSettings = () => {
   if (typeof window !== 'undefined') {
