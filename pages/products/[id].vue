@@ -437,6 +437,7 @@
           </div>
           
           <form @submit.prevent="submitQuote" class="space-y-4 md:space-y-6">
+          <div class="hidden" aria-hidden="true"><label>Website <input v-model="hp" type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
             <p class="text-sm font-bold text-gray-700 dark:text-gray-300 bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3">
               {{ locale === 'ar' ? 'المنتج:' : 'Product:' }} <span class="text-primary">{{ productName }}</span>
             </p>
@@ -660,6 +661,8 @@ const trackBrochureDownload = () => {
   } catch (e) {}
 }
 
+const hp = ref('') // honeypot: real visitors never see or fill it
+
 const submitQuote = async () => {
   loading.value = true
   statusMessage.value = ''
@@ -679,13 +682,15 @@ const submitQuote = async () => {
         productNameEn,
         categoryTitle: catTitle,
         productUrl: typeof window !== 'undefined' ? window.location.href : '',
+        website: hp.value,
         isQuoteRequest: true
       }
     })
     
     trackLead({ formName: 'product_quote', requestType: form.value.requestType, productId: product.value?.id })
     statusType.value = 'success'
-    statusMessage.value = locale.value === 'ar' ? 'تم إرسال طلب عرض السعر بنجاح! سنتواصل معك قريباً.' : 'Your quote request has been sent successfully! We will contact you soon.'
+    const refNo = response?.requestId ? (locale.value === 'ar' ? ` رقم الطلب: ${response.requestId}.` : ` Request number: ${response.requestId}.`) : ''
+    statusMessage.value = (locale.value === 'ar' ? 'تم إرسال طلب عرض السعر بنجاح.' : 'Your quote request has been sent successfully.') + refNo + (locale.value === 'ar' ? ' سنتواصل معك قريباً.' : ' We will contact you soon.')
     form.value = emptyForm()
   } catch (error) {
     statusType.value = 'error'

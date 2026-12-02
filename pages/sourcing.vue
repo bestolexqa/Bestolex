@@ -230,6 +230,7 @@
           </dl>
         </div>
         <form class="lg:col-span-8 bg-white dark:bg-gray-800/50 border border-line dark:border-gray-700 rounded-2xl p-6 md:p-8 grid sm:grid-cols-2 gap-5" @submit.prevent="submit">
+          <div class="hidden" aria-hidden="true"><label>Website <input v-model="hp" type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
           <label class="block">
             <span class="text-sm font-bold">{{ t('الاسم', 'Name') }} <span class="text-slate font-normal">{{ t('(مطلوب)', '(required)') }}</span></span>
             <input v-model="form.name" required autocomplete="name" class="mt-1 w-full rounded-lg border border-line dark:border-gray-600 bg-white dark:bg-gray-900 px-4 py-3" />
@@ -287,6 +288,7 @@ import { ref, computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { whatsappLink } from '~/utils/leads'
 import { trackLead } from '~/utils/track'
+const hp = ref('') // honeypot: real visitors never see or fill it
 import { SOURCING_SECTORS } from '~/utils/sourcing'
 
 const { locale } = useI18n()
@@ -402,7 +404,7 @@ const submit = async () => {
     form.value.neededBy ? `الموعد المطلوب للتشغيل: ${form.value.neededBy}` : ''
   ].filter(Boolean)
   try {
-    await $fetch('/api/contact', {
+    const res = await $fetch('/api/contact', {
       method: 'POST',
       body: {
         name: form.value.name,
@@ -414,12 +416,14 @@ const submit = async () => {
         categoryTitle: kind.ar,
         productUrl: typeof window !== 'undefined' ? window.location.href : '',
         message: lines.join('\n'),
+        website: hp.value,
         isQuoteRequest: true
       }
     })
     trackLead({ formName: 'sourcing_request', requestType: 'sourcing' })
     statusOk.value = true
-    status.value = t('وصل طلبك. سنتواصل معك قريباً، وإن كانت لديك مرفقات فأرسلها على واتساب +974 5150 5014.', 'Your request has arrived. We will contact you soon; if you have attachments, send them on WhatsApp +974 5150 5014.')
+    const ref_ = res?.requestId ? t(` رقم الطلب: ${res.requestId}.`, ` Request number: ${res.requestId}.`) : ''
+    status.value = t('وصل طلبك.', 'Your request has arrived.') + ref_ + t(' سنتواصل معك قريباً، وإن كانت لديك مرفقات فأرسلها على واتساب +974 5150 5014.', ' We will contact you soon; if you have attachments, send them on WhatsApp +974 5150 5014.')
     form.value = emptyForm()
   } catch (e) {
     statusOk.value = false

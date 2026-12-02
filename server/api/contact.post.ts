@@ -10,8 +10,26 @@ const clip = (v: unknown, max = 500) => (typeof v === 'string' ? v.trim().slice(
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
+// Request number shown to the visitor, put in the mail subject and stored with the lead,
+// so sales, the database and the visitor refer to the same request (strategy 2027, 07).
+// Doha date + 6 random characters, e.g. BX-261202-K7Q2XM.
+const requestNumber = () => {
+  const d = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(2, 10).replace(/-/g, '')
+  const rnd = (globalThis.crypto?.randomUUID?.() || Math.random().toString(36).slice(2) + Date.now().toString(36))
+    .replace(/[^a-z0-9]/gi, '').slice(-6).toUpperCase()
+  return `BX-${d}-${rnd}`
+}
+
 export default defineEventHandler(async (event) => {
   const body = (await readBody(event)) || {}
+
+  // Honeypot: the forms carry a hidden "website" field that people never see. Bots that fill
+  // every field get the normal answer, but nothing is mailed or stored.
+  if (clip(body.website, 200)) {
+    console.warn('[lead] honeypot field filled; request dropped')
+    return { success: true, requestId: requestNumber() }
+  }
+  const requestId = requestNumber()
   // config is read inside the mailer now
   const supabase = useServerSupabase()
 
@@ -23,6 +41,7 @@ export default defineEventHandler(async (event) => {
     phone: clip(body.phone, 40),
     requestType: REQUEST_TYPES.some(r => r.id === body.requestType) ? String(body.requestType) : '',
     location: clip(body.location, 160),
+    country: clip(body.country, 80),
     productId: clip(body.productId, 120),
     productName: clip(body.productName, 300),
     categoryTitle: clip(body.categoryTitle, 160),
@@ -45,6 +64,8 @@ export default defineEventHandler(async (event) => {
 
   // Details that have no column of their own in quote_requests are kept in the message.
   const extraLines = [
+    `رقم الطلب: ${requestId}`,
+    lead.country && `الدولة: ${lead.country}`,
     typeAr && `نوع الطلب: ${typeAr}`,
     lead.location && `موقع المشروع: ${lead.location}`,
     lead.company && `مقدم الطلب: ${lead.name}`
@@ -74,11 +95,12 @@ export default defineEventHandler(async (event) => {
     }
   }
 
-  const subject = isQuote
+  const subject = (isQuote
     ? `طلب ${typeAr || 'عرض سعر'}: ${productName} - من ${lead.name}`
-    : `رسالة جديدة من الموقع${typeAr ? ` (${typeAr})` : ''}: ${lead.name}`
+    : `رسالة جديدة من الموقع${typeAr ? ` (${typeAr})` : ''}: ${lead.name}`) + ` [${requestId}]`
 
   const rows: [string, string][] = [
+    ['رقم الطلب', requestId],
     ['الاسم', lead.name],
     ['الشركة', lead.company || na],
     ['المسمى الوظيفي', lead.jobTitle || na],
@@ -86,6 +108,7 @@ export default defineEventHandler(async (event) => {
     ['البريد الإلكتروني', lead.email || na],
     ['نوع الطلب', typeAr || na],
     ['موقع المشروع', lead.location || na],
+    ['الدولة', lead.country || na],
     ['المنتج', productName],
     ['القسم', lead.categoryTitle || na]
   ]
@@ -147,7 +170,7 @@ export default defineEventHandler(async (event) => {
         replyTo: lead.email || undefined
       })
       console.log(`[lead] delivered to ${leadRecipients()} (${messageId})`)
-      return { success: true, messageId, stored }
+      return { success: true, requestId, messageId, stored }
     } catch (error) {
       mailError = error
       console.error('[lead] SMTP delivery failed:', error)
@@ -158,7 +181,7 @@ export default defineEventHandler(async (event) => {
 
   if (stored) {
     // The mailbox is down but the request is safe in the database.
-    return { success: true, stored: true, mailDelivered: false }
+    return { success: true, requestId, stored: true, mailDelivered: false }
   }
 
   throw createError({
