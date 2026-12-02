@@ -9256,8 +9256,8 @@
       {
         "id": "garsite-aircraft-refuellers",
         "name": {
-          "ar": "شاحنات جارسيت لتزويد الطائرات بالوقود سعة 10,000 جالون (2011) – 4 شاحنات",
-          "en": "Garsite 10,000-Gallon Aircraft Refuellers (2011) – 4 Trucks"
+          "en": "Garsite 10,000-Gallon Aircraft Refuelers (2011) – 4 Trucks",
+          "ar": "شاحنات Garsite لتزويد الطائرات بالوقود سعة 10,000 جالون (2011) – 4 شاحنات"
         },
         "brand": "Garsite",
         "image": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
@@ -9270,12 +9270,12 @@
           "/products/garsite-aircraft-refuellers/truck-4/card.webp"
         ],
         "description": {
-          "en": "Four used 2011 Garsite aircraft refuellers that previously operated at Hamad International Airport in Qatar. Each carries a 10,000 US gallon (about 37,854 litre) tank, a 10MSD-2 aviation meter rated at 300 GPM and 150 PSI, a QSC240 engine and a 3000HS transmission on an RF10RD-1-1C chassis rated at 105,000 lb GVWR. Recorded hours run from about 4,645 to 6,093. The trucks are in Doha, Qatar, open to inspection before purchase, and shipped to any country.",
-          "ar": "أربع شاحنات جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، عملت سابقاً في مطار حمد الدولي في قطر. في كل شاحنة خزان سعته 10,000 جالون أمريكي (نحو 37,854 لتراً)، وعداد وقود طيران 10MSD-2 بتدفق مقنن 300 جالون/دقيقة وضغط 150 PSI، ومحرك QSC240 وناقل حركة 3000HS، على شاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093 ساعة. الشاحنات موجودة في الدوحة، قطر، ومتاحة للمعاينة قبل الشراء، ونشحنها إلى أي دولة."
+          "en": "Four used 2011 Garsite aircraft refuelers that previously operated at Hamad International Airport in Qatar. Each is an aviation fuel truck with a 10,000 US gallon (about 37,854 litre) tank for Jet A / Jet A-1, a six-cylinder QSC240 diesel engine and a 3000HS transmission on an RF10RD-1-1C chassis rated at 105,000 lb GVWR. Recorded hours run from about 4,645 to 6,093. The trucks are in Doha, Qatar, open to inspection before purchase, sold singly or as a set of four, and shipped to any country.",
+          "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، موديل 2011، عملت سابقاً في مطار حمد الدولي في قطر. كل منها شاحنة وقود طيران بخزان سعته 10,000 جالون أمريكي (نحو 37,854 لتراً) لوقود Jet A / Jet A-1، ومحرك ديزل QSC240 بست أسطوانات، وناقل حركة 3000HS، على شاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093 ساعة. الشاحنات في الدوحة، قطر، ومتاحة للمعاينة قبل الشراء، وتُباع منفردة أو مجموعة من أربع، ونشحنها إلى أي دولة."
         },
         "summary": {
-          "en": "Four used 2011 Garsite aircraft refuellers, 10,000 US gallons each, ex-Hamad International Airport, with about 4,645 to 6,093 recorded hours. All four are in Doha, Qatar, open to inspection, sold singly or together, and shipped to any country.",
-          "ar": "أربع شاحنات جارسيت مستعملة لتزويد الطائرات بالوقود، موديل 2011، سعة كل منها 10,000 جالون أمريكي، عملت في مطار حمد الدولي، وساعات تشغيلها المسجلة من نحو 4,645 إلى 6,093. الأربع في الدوحة، قطر، ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة."
+          "en": "Four used 2011 Garsite aircraft refuelers (aviation fuel trucks), each with a 10,000 US gallon (37,854 L) tank for Jet A / Jet A-1, previously operated at Hamad International Airport, Qatar. Recorded hours run from about 4,645 to 6,093. All four are in Doha, open to inspection, sold singly or together, and shipped to any country.",
+          "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، موديل 2011، في كل منها خزان سعته 10,000 جالون أمريكي (37,854 لتراً) لوقود الطائرات Jet A / Jet A-1، وعملت سابقاً في مطار حمد الدولي في قطر. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093. الأربع في الدوحة ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة."
         },
         "stats": {
           "en": [
@@ -9288,12 +9288,12 @@
               "value": "10,000 US gal"
             },
             {
-              "label": "Recorded hours",
-              "value": "4,645 – 6,093"
+              "label": "Model year",
+              "value": "2011"
             },
             {
-              "label": "Meter",
-              "value": "300 GPM / 150 PSI"
+              "label": "Recorded hours",
+              "value": "4,645 – 6,093"
             }
           ],
           "ar": [
@@ -9306,12 +9306,12 @@
               "value": "10,000 جالون"
             },
             {
-              "label": "ساعات التشغيل المسجلة",
-              "value": "4,645 – 6,093"
+              "label": "سنة الصنع",
+              "value": "2011"
             },
             {
-              "label": "العداد",
-              "value": "300 جالون/دقيقة / 150 PSI"
+              "label": "ساعات التشغيل المسجلة",
+              "value": "4,645 – 6,093"
             }
           ]
         },
@@ -9427,23 +9427,35 @@
         },
         "seo": {
           "title": {
-            "en": "Used Aircraft Refuellers for Sale: 4 Garsite 10,000 Gal",
-            "ar": "شاحنات تزويد طائرات جارسيت مستعملة للبيع: 4 بسعة 10,000 جالون"
+            "en": "Aircraft Fuel Trucks for Sale: Garsite 10,000-Gal Refuelers",
+            "ar": "شاحنات تزويد الطائرات بالوقود للبيع: Garsite سعة 10,000 جالون"
           },
           "description": {
-            "en": "Four used 2011 Garsite 10,000 US gallon aircraft refuellers, ex-Hamad International Airport, 4,645–6,093 hours. Compare every spec and book an inspection.",
-            "ar": "أربع شاحنات جارسيت مستعملة لتزويد الطائرات بالوقود موديل 2011 سعة 10,000 جالون، عملت في مطار حمد الدولي، بساعات من 4,645 إلى 6,093. قارن المواصفات واطلب المعاينة."
+            "en": "Four used 2011 Garsite aircraft refuelers, 10,000 US gal each, for Jet A/Jet A-1. Ex-Hamad International Airport, inspection in Doha, shipped worldwide.",
+            "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، موديل 2011، سعة كل منها 10,000 جالون لوقود Jet A-1، عملت في مطار حمد الدولي. المعاينة في الدوحة والشحن لأي دولة."
           }
         },
         "faq": {
           "en": [
             {
+              "q": "What is an aircraft refueler?",
+              "a": "An aircraft refueler is a truck that carries jet fuel in its own tank and delivers it to the aircraft through a pump, filtration, a meter and hoses. Airports use refuelers where there is no hydrant network and as back-up to hydrant dispensers. It is also called an aviation fuel truck, an aircraft refueller or a fuel bowser."
+            },
+            {
               "q": "How do the four trucks differ?",
-              "a": "All four are 2011 Garsite refuellers with a 10,000 US gallon tank, a 10MSD-2 meter rated at 300 GPM and 150 PSI, a QSC240 engine and an RF10RD-1-1C chassis. They differ in recorded hours (about 4,644.5, 5,055.9, 5,865 and 6,093), in serial numbers and in what each unit's record lists: Trucks 2, 3 and 4 list a CDF-230P filter monitor with 27 elements rated up to 810 US GPM, and Trucks 3 and 4 list an SA-240 304 stainless steel tank. The comparison table shows every recorded value side by side."
+              "a": "All four are 2011 Garsite refuelers with a 10,000 US gallon tank, a QSC240 engine, a 3000HS transmission and an RF10RD-1-1C chassis rated at 105,000 lb GVWR. They differ in recorded hours (about 4,644.5, 5,055.9, 5,865 and 6,093), in serial numbers and in what each unit's record lists: Trucks 2, 3 and 4 list a CDF-230P filter monitor with 27 elements rated up to 810 US GPM, and Trucks 3 and 4 list an SA-240 304 stainless steel tank. The comparison table shows every recorded value side by side."
             },
             {
               "q": "Which truck has the fewest operating hours?",
               "a": "Truck No. 1, with about 4,644.5 recorded hours. Truck No. 2 follows with about 5,055.9 hours and is the lowest-hour truck that lists the 27-element filter monitor."
+            },
+            {
+              "q": "What fuel do these refuelers carry?",
+              "a": "They are aviation fuel trucks for Jet A / Jet A-1 kerosene. Each tank holds 10,000 US gallons, about 37,854 litres."
+            },
+            {
+              "q": "Who are these refuelers suited to?",
+              "a": "Into-plane fuelling companies, oil companies and aviation fuel suppliers, airports and ground handling companies, airlines that fuel their own aircraft, airbases, and FBOs or cargo operators that need 10,000-gallon trucks without waiting for new-build equipment."
             },
             {
               "q": "Can I buy one truck, or all four together?",
@@ -9458,18 +9470,30 @@
               "a": "Yes. We ship to any country. Give your destination country and port in the request, and the offer states the shipping and payment terms for that destination."
             },
             {
-              "q": "What information do I receive before deciding?",
-              "a": "For each truck we send its recorded data, its nameplate photos and the documents available for that unit. Quote the truck number so we send the right file."
+              "q": "What documents come with each truck?",
+              "a": "Each truck is registered in Qatar. With the offer we send its recorded data, its nameplate photos and its brochure, and Qatar's General Traffic Department issues the vehicle export certificate for your destination."
             }
           ],
           "ar": [
             {
+              "q": "ما شاحنة تزويد الطائرات بالوقود؟",
+              "a": "شاحنة تزويد الطائرات بالوقود شاحنة تحمل وقود الطائرات في خزانها، وتوصله إلى الطائرة عبر مضخة وفلترة وعدّاد وخراطيم. تستخدمها المطارات حيث لا توجد شبكة هيدرانت، وكاحتياط لموزعات الهيدرانت. وتُسمّى أيضاً شاحنة وقود الطيران أو صهريج وقود الطائرات."
+            },
+            {
               "q": "ما الفرق بين الشاحنات الأربع؟",
-              "a": "الأربع شاحنات جارسيت موديل 2011، في كل منها خزان سعته 10,000 جالون أمريكي، وعداد 10MSD-2 بتدفق مقنن 300 جالون/دقيقة وضغط 150 PSI، ومحرك QSC240، وشاسيه RF10RD-1-1C. وتختلف في ساعات التشغيل المسجلة (نحو 4,644.5 و5,055.9 و5,865 و6,093)، وفي الأرقام التسلسلية وفيما يذكره سجل كل شاحنة: الشاحنات 2 و3 و4 يذكر سجلها وعاء فلترة CDF-230P بـ27 عنصراً حتى 810 جالون/دقيقة، والشاحنتان 3 و4 خزانهما من الفولاذ المقاوم للصدأ SA-240 304. ويعرض جدول المقارنة كل القيم المسجلة جنباً إلى جنب."
+              "a": "الأربع شاحنات Garsite موديل 2011، في كل منها خزان سعته 10,000 جالون أمريكي، ومحرك QSC240، وناقل حركة 3000HS، وشاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. وتختلف في ساعات التشغيل المسجلة (نحو 4,644.5 و5,055.9 و5,865 و6,093)، وفي الأرقام التسلسلية وفيما يذكره سجل كل شاحنة: الشاحنات 2 و3 و4 يذكر سجلها وعاء فلترة CDF-230P بـ27 عنصراً حتى 810 جالون/دقيقة، والشاحنتان 3 و4 خزانهما من الفولاذ المقاوم للصدأ SA-240 304. ويعرض جدول المقارنة كل القيم المسجلة جنباً إلى جنب."
             },
             {
               "q": "أي شاحنة هي الأقل ساعات تشغيل؟",
               "a": "الشاحنة رقم 1، بنحو 4,644.5 ساعة مسجلة. وتليها الشاحنة رقم 2 بنحو 5,055.9 ساعة، وهي الأقل ساعات بين الشاحنات التي يذكر سجلها وعاء الفلترة بـ27 عنصراً."
+            },
+            {
+              "q": "ما الوقود الذي تنقله هذه الشاحنات؟",
+              "a": "هي شاحنات وقود طيران لكيروسين الطائرات Jet A / Jet A-1. يتسع خزان كل منها لـ10,000 جالون أمريكي، أي نحو 37,854 لتراً."
+            },
+            {
+              "q": "لمن تناسب هذه الشاحنات؟",
+              "a": "لشركات تزويد الطائرات بالوقود، وشركات النفط وموردي وقود الطيران، والمطارات وشركات الخدمات الأرضية، وشركات الطيران التي تزوّد طائراتها بنفسها، والقواعد الجوية، ومحطات الطيران الخاص والشحن التي تحتاج شاحنات سعة 10,000 جالون دون انتظار تصنيع شاحنات جديدة."
             },
             {
               "q": "هل يمكن شراء شاحنة واحدة أو الأربع معاً؟",
@@ -9484,8 +9508,8 @@
               "a": "نعم، نشحن إلى أي دولة. اذكر في طلبك دولة الوصول وميناء الوصول، ويتضمن العرض شروط الشحن والدفع لتلك الوجهة."
             },
             {
-              "q": "ما المعلومات التي أستلمها قبل القرار؟",
-              "a": "نرسل لك عن كل شاحنة بياناتها المسجلة وصور لوحات بياناتها والمستندات المتوفرة لها. اذكر رقم الشاحنة لنرسل لك ملفها."
+              "q": "ما المستندات التي تأتي مع كل شاحنة؟",
+              "a": "كل شاحنة مسجلة في قطر. نرسل مع العرض بياناتها المسجلة وصور لوحات بياناتها والبروشور الخاص بها، وتصدر الإدارة العامة للمرور في قطر شهادة تصدير المركبة إلى وجهتك."
             }
           ]
         },
@@ -11488,6 +11512,249 @@
             "note": {
               "en": "Promotional film. The photos further down are of the actual trucks.",
               "ar": "فيديو تعريفي. الصور في الأسفل للشاحنات الفعلية."
+            }
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "What is for sale",
+                "ar": "المعروض للبيع"
+              },
+              "value": {
+                "en": "Four used Garsite aircraft refuelers (aviation fuel trucks), Truck No. 1 to No. 4",
+                "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، من الشاحنة رقم 1 إلى رقم 4"
+              }
+            },
+            {
+              "label": {
+                "en": "Model year",
+                "ar": "سنة الصنع"
+              },
+              "value": {
+                "en": "2011; registered in Qatar May–July 2011",
+                "ar": "2011؛ سُجّلت في قطر بين مايو ويوليو 2011"
+              }
+            },
+            {
+              "label": {
+                "en": "Tank capacity",
+                "ar": "سعة الخزان"
+              },
+              "value": {
+                "en": "10,000 US gallons (37,854 litres) each",
+                "ar": "10,000 جالون أمريكي (37,854 لتراً) لكل شاحنة"
+              }
+            },
+            {
+              "label": {
+                "en": "Fuel",
+                "ar": "الوقود"
+              },
+              "value": {
+                "en": "Jet A / Jet A-1 aviation kerosene",
+                "ar": "وقود الطائرات Jet A / Jet A-1"
+              }
+            },
+            {
+              "label": {
+                "en": "Chassis and drivetrain",
+                "ar": "الشاسيه ومجموعة الحركة"
+              },
+              "value": {
+                "en": "RF10RD-1-1C chassis, QSC240 six-cylinder diesel, 3000HS transmission, 105,000 lb GVWR",
+                "ar": "شاسيه RF10RD-1-1C، ومحرك ديزل QSC240 بست أسطوانات، وناقل حركة 3000HS، ووزن إجمالي مقنن 105,000 رطل"
+              }
+            },
+            {
+              "label": {
+                "en": "Recorded hours",
+                "ar": "ساعات التشغيل المسجلة"
+              },
+              "value": {
+                "en": "About 4,644.5 / 5,055.9 / 5,865 / 6,093",
+                "ar": "نحو 4,644.5 / 5,055.9 / 5,865 / 6,093"
+              }
+            },
+            {
+              "label": {
+                "en": "Previous operation",
+                "ar": "التشغيل السابق"
+              },
+              "value": {
+                "en": "Hamad International Airport, Qatar",
+                "ar": "مطار حمد الدولي، قطر"
+              }
+            },
+            {
+              "label": {
+                "en": "Location and inspection",
+                "ar": "الموقع والمعاينة"
+              },
+              "value": {
+                "en": "Doha, Qatar; in person or through your own inspector",
+                "ar": "الدوحة، قطر؛ بنفسك أو عبر فاحص من طرفك"
+              }
+            },
+            {
+              "label": {
+                "en": "Sale terms",
+                "ar": "شروط البيع"
+              },
+              "value": {
+                "en": "One truck, several or all four; shipped to any country",
+                "ar": "شاحنة واحدة أو أكثر أو الأربع؛ والشحن إلى أي دولة"
+              }
+            },
+            {
+              "label": {
+                "en": "Seller",
+                "ar": "البائع"
+              },
+              "value": {
+                "en": "Bestolex Trading of Heavy Equipment and Machinery W.L.L., Doha, Qatar",
+                "ar": "بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م)، الدوحة، قطر"
+              }
+            }
+          ],
+          "audiences": [
+            {
+              "title": {
+                "en": "Into-plane fuelling companies",
+                "ar": "شركات تزويد الطائرات بالوقود"
+              },
+              "text": {
+                "en": "Serve stands without hydrant pits, add capacity for peak hours, or back up a hydrant system with 10,000-gallon units.",
+                "ar": "لخدمة المواقف التي لا تصلها شبكة الهيدرانت، أو لزيادة الطاقة في ساعات الذروة، أو كاحتياط لشبكة الهيدرانت بشاحنات سعة 10,000 جالون."
+              }
+            },
+            {
+              "title": {
+                "en": "Oil companies and aviation fuel suppliers",
+                "ar": "شركات النفط وموردو وقود الطيران"
+              },
+              "text": {
+                "en": "Equip a new airport supply contract or a regional fuelling station with matched trucks from one fleet.",
+                "ar": "لتجهيز عقد توريد جديد في مطار أو محطة تزويد إقليمية بشاحنات متماثلة من أسطول واحد."
+              }
+            },
+            {
+              "title": {
+                "en": "Airports and ground handling companies",
+                "ar": "المطارات وشركات الخدمات الأرضية"
+              },
+              "text": {
+                "en": "Cover remote stands, cargo aprons or a new terminal while new-build equipment is on order.",
+                "ar": "لتغطية المواقف البعيدة وساحات الشحن أو مبنى ركاب جديد ريثما تصل المعدات الجديدة المطلوبة."
+              }
+            },
+            {
+              "title": {
+                "en": "Airlines and self-fuelling operators",
+                "ar": "شركات الطيران والمشغّلون الذاتيون"
+              },
+              "text": {
+                "en": "Fuel your own aircraft at outstations, maintenance bases or charter operations.",
+                "ar": "لتزويد طائراتك بنفسك في المحطات الخارجية أو قواعد الصيانة أو رحلات الطيران العارض."
+              }
+            },
+            {
+              "title": {
+                "en": "Airbases and government aviation",
+                "ar": "القواعد الجوية والطيران الحكومي"
+              },
+              "text": {
+                "en": "Truck refuelers fuel aircraft where there is no fixed hydrant network.",
+                "ar": "شاحنات التزويد تخدم الطائرات حيث لا توجد شبكة هيدرانت ثابتة."
+              }
+            },
+            {
+              "title": {
+                "en": "FBOs and business aviation",
+                "ar": "محطات خدمة الطيران الخاص ورجال الأعمال"
+              },
+              "text": {
+                "en": "A 10,000-gallon refueler suits busy business-aviation and cargo ramps.",
+                "ar": "تناسب شاحنة سعة 10,000 جالون ساحات الطيران الخاص والشحن ذات الحركة الكثيفة."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "title": {
+                "en": "Hours and service records",
+                "ar": "الساعات وسجلات الصيانة"
+              },
+              "text": {
+                "en": "Compare the hour-meter reading with the maintenance log, and ask for the last service of the engine, PTO and pump.",
+                "ar": "طابق قراءة عداد الساعات مع سجل الصيانة، واطلب آخر صيانة للمحرك وعمود مأخذ القدرة والمضخة."
+              }
+            },
+            {
+              "title": {
+                "en": "Tank and test dates",
+                "ar": "الخزان وتواريخ الاختبار"
+              },
+              "text": {
+                "en": "Read the tank nameplate and the last pressure-test date, and inspect the inside of the tank.",
+                "ar": "اقرأ لوحة بيانات الخزان وتاريخ آخر اختبار ضغط، وافحص الخزان من الداخل."
+              }
+            },
+            {
+              "title": {
+                "en": "Filtration",
+                "ar": "الفلترة"
+              },
+              "text": {
+                "en": "Check the filter vessel type and element count against the standard your operation follows, such as EI 1581 or EI 1583, with the element-change records and the differential-pressure gauge.",
+                "ar": "طابق نوع وعاء الفلترة وعدد عناصره مع المعيار الذي يتبعه تشغيلك، مثل EI 1581 أو EI 1583، وراجع سجلات تغيير العناصر ومقياس فرق الضغط."
+              }
+            },
+            {
+              "title": {
+                "en": "Meter",
+                "ar": "العدّاد"
+              },
+              "text": {
+                "en": "Ask for the meter calibration (proving) record and test the register or printer.",
+                "ar": "اطلب سجل معايرة العدّاد وجرّب شاشة التسجيل أو الطابعة."
+              }
+            },
+            {
+              "title": {
+                "en": "Hoses, reels and nozzles",
+                "ar": "الخراطيم والبكرات والفوهات"
+              },
+              "text": {
+                "en": "Read the hose manufacture dates (aviation hose to EI 1529), and test reel rewind, couplings and underwing nozzles.",
+                "ar": "اقرأ تواريخ صنع الخراطيم (خراطيم الطيران وفق EI 1529)، وجرّب لف البكرات والوصلات وفوهات التزويد تحت الجناح."
+              }
+            },
+            {
+              "title": {
+                "en": "Safety systems",
+                "ar": "أنظمة السلامة"
+              },
+              "text": {
+                "en": "Test the deadman control, brake interlock, emergency shut-offs and static bonding reel.",
+                "ar": "جرّب مفتاح الرجل الميت وقفل الفرامل ومفاتيح الإيقاف الطارئ وبكرة التأريض الكهروستاتيكي."
+              }
+            },
+            {
+              "title": {
+                "en": "Chassis and documents",
+                "ar": "الشاسيه والمستندات"
+              },
+              "text": {
+                "en": "Inspect brakes, tyres and suspension, and confirm the registration and export documents for your destination.",
+                "ar": "افحص الفرامل والإطارات والتعليق، وتأكد من مستندات التسجيل والتصدير لوجهتك."
+              }
+            }
+          ],
+          "guide": {
+            "id": "تزويد-الطائرات-بالوقود-المعدات-والأنظمة-وإجراءات-الجودة-والسلامة-في-المطارات",
+            "title": {
+              "en": "Aircraft refueling: equipment, systems, fuel quality and safety",
+              "ar": "تزويد الطائرات بالوقود: المعدات والأنظمة والجودة والسلامة"
             }
           }
         }

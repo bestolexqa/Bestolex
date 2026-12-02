@@ -106,11 +106,36 @@
       </div>
     </section>
 
+    <!-- ===== At a glance + who buys these refuelers (plain facts that search engines and AI assistants can quote) ===== -->
+    <section v-if="fleet.facts?.length" class="bg-white" aria-labelledby="fleet-facts-title">
+      <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20 grid gap-12 lg:gap-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-start">
+        <div>
+          <h2 id="fleet-facts-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'الشاحنات في سطور' : 'The refuelers at a glance' }}</h2>
+          <dl class="fl-facts mt-6">
+            <div v-for="(f, i) in fleet.facts" :key="i">
+              <dt>{{ t(f.label) }}</dt>
+              <dd><span :dir="isAr ? 'rtl' : 'ltr'">{{ t(f.value) }}</span></dd>
+            </div>
+          </dl>
+        </div>
+        <div v-if="fleet.audiences?.length">
+          <h2 class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'لمن تناسب هذه الشاحنات' : 'Who these refuelers suit' }}</h2>
+          <p class="mt-3 text-lg text-[#444545] leading-relaxed max-w-[60ch]">{{ isAr ? 'شاحنات بسعة 10,000 جالون جاهزة للتسليم، لمن يحتاج إلى زيادة أسطول التزويد أو تجديده دون انتظار تصنيع شاحنات جديدة.' : 'Ready 10,000-gallon trucks for operators who need to add to or renew a fuelling fleet without waiting for new-build equipment.' }}</p>
+          <ul class="mt-7 grid gap-x-8 gap-y-6 sm:grid-cols-2">
+            <li v-for="(a, i) in fleet.audiences" :key="i" class="border-t-2 border-[#E99E05] pt-3">
+              <h3 class="font-display text-lg font-bold text-[#191919]">{{ t(a.title) }}</h3>
+              <p class="mt-1.5 text-[15px] text-[#444545] leading-relaxed">{{ t(a.text) }}</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== Choose a truck ===== -->
     <section id="trucks" class="scroll-mt-24 bg-[#F2F3F3]" aria-labelledby="fleet-trucks-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
         <div class="max-w-[62ch] mb-10">
-          <h2 id="fleet-trucks-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'اختر شاحنتك' : 'Choose your truck' }}</h2>
+          <h2 id="fleet-trucks-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'اختر شاحنة التزويد المناسبة' : 'Choose your aircraft refueler' }}</h2>
           <p class="mt-3 text-lg text-[#444545] leading-relaxed">{{ isAr ? 'المواصفات الأساسية واحدة في الأربع. تختلف في ساعات التشغيل وفيما يذكره سجل كل شاحنة. اطلب شاحنة أو أكثر.' : 'All four share the core specification. They differ in hours and in what each truck\'s record lists. Ask for one truck or several.' }}</p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
@@ -149,7 +174,7 @@
     <section id="compare" class="scroll-mt-24 bg-white" aria-labelledby="fleet-compare-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
         <div class="max-w-[62ch] mb-8">
-          <h2 id="fleet-compare-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'قارن الشاحنات الأربع' : 'Compare the four trucks' }}</h2>
+          <h2 id="fleet-compare-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'قارن شاحنات التزويد الأربع' : 'Compare the four aircraft refuelers' }}</h2>
           <p class="mt-3 text-lg text-[#444545] leading-relaxed">{{ isAr ? 'كل قيمة مسجلة لكل شاحنة. ما تشترك فيه الأربع يظهر في سطر واحد، والذهبي يعلّم أقل ساعات تشغيل.' : 'Every recorded value for each truck. What all four share sits on one line; gold marks the fewest hours.' }}</p>
         </div>
         <div class="fl-table-wrap overflow-x-auto">
@@ -199,7 +224,7 @@
     <!-- ===== Photos and full specs per truck ===== -->
     <section id="details" class="scroll-mt-24 bg-[#F2F3F3]" aria-labelledby="fleet-details-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
-        <h2 id="fleet-details-title" class="fl-h2 font-display font-bold text-[#191919] mb-7">{{ isAr ? 'كل شاحنة بصورها ومواصفاتها' : 'Each truck, photo by photo' }}</h2>
+        <h2 id="fleet-details-title" class="fl-h2 font-display font-bold text-[#191919] mb-7">{{ isAr ? 'كل شاحنة بصورها ومواصفاتها' : 'Each refueler, photo by photo' }}</h2>
 
         <div role="tablist" :aria-label="isAr ? 'الشاحنات' : 'Trucks'" class="fl-tabs mb-8">
           <button
@@ -300,11 +325,31 @@
       </div>
     </section>
 
+    <!-- ===== Buyer's inspection checklist (general practice, not claims about these trucks) ===== -->
+    <section v-if="fleet.checklist?.length" class="bg-[#F2F3F3]" aria-labelledby="fleet-check-title">
+      <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
+        <div class="max-w-[62ch] mb-9">
+          <h2 id="fleet-check-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'ماذا تفحص في شاحنة تزويد وقود مستعملة' : 'What to check on a used aircraft refueler' }}</h2>
+          <p class="mt-3 text-lg text-[#444545] leading-relaxed">{{ isAr ? 'هذه النقاط نجهّز لها في المعاينة بالدوحة، سواء حضرت بنفسك أو أرسلت فاحصاً من طرفك.' : 'We prepare for these points at the inspection in Doha, whether you attend yourself or send your own inspector.' }}</p>
+        </div>
+        <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li v-for="(c, i) in fleet.checklist" :key="i" class="bg-white border border-[#DADCDC] rounded-[14px] p-5 md:p-6">
+            <h3 class="font-display text-lg font-bold text-[#191919]">{{ t(c.title) }}</h3>
+            <p class="mt-2 text-[15px] text-[#444545] leading-relaxed">{{ t(c.text) }}</p>
+          </li>
+        </ul>
+        <p v-if="fleet.guide" class="mt-8 text-base text-[#444545]">
+          {{ isAr ? 'للمزيد عن معدات التزويد وجودة الوقود والسلامة:' : 'More on refuelling equipment, fuel quality and safety:' }}
+          <NuxtLink :to="localePath(`/blog/${fleet.guide.id}`)" class="fl-link">{{ t(fleet.guide.title) }}</NuxtLink>
+        </p>
+      </div>
+    </section>
+
     <!-- ===== FAQ ===== -->
     <section v-if="faq.length" class="bg-white" aria-labelledby="fleet-faq-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20 grid gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
         <div>
-          <h2 id="fleet-faq-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'أسئلة المشترين' : 'Buyers\' questions' }}</h2>
+          <h2 id="fleet-faq-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'أسئلة المشترين عن شاحنات تزويد الطائرات' : 'Buyers\' questions about these refuelers' }}</h2>
           <p class="mt-3 text-base text-[#5E5F5F] leading-relaxed">{{ isAr ? 'سؤالك غير موجود؟ راسلنا على واتساب.' : 'Question not here? Message us on WhatsApp.' }}</p>
           <a :href="waHref" target="_blank" rel="noopener noreferrer" @click="trackWa('faq')" class="fl-link mt-3 inline-flex" dir="ltr">+974 5150 5014</a>
         </div>
@@ -454,8 +499,8 @@ const NR = ['Not recorded', 'غير مسجّل']
 const isNR = (v) => NR.includes(String(v || '').trim())
 
 const heroLine = computed(() => isAr.value
-  ? 'عملت الأربع في مطار حمد الدولي. موجودة في الدوحة ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة.'
-  : 'All four served at Hamad International Airport. They are in Doha, open to inspection, sold singly or together, and shipped to any country.')
+  ? 'أربع شاحنات وقود طيران لـ Jet A / Jet A-1 عملت في مطار حمد الدولي. موجودة في الدوحة ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة.'
+  : 'Four aviation fuel trucks for Jet A / Jet A-1 that served at Hamad International Airport. They are in Doha, open to inspection, sold singly or together, and shipped to any country.')
 
 // Hour meter as on the truck: five drums, plus the tenths drum when the reading has one.
 const meterDigits = (u) => {
@@ -813,6 +858,12 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
   display: inline-flex; align-items: center; justify-content: center; transition: background 0.15s ease, color 0.15s ease;
 }
 .fl-arrow:hover { background: #191919; color: #fff; }
+
+/* Key facts: label and value on one ruled line. */
+.fl-facts > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid #ECEDED; }
+.fl-facts > div:first-child { border-top: 1px solid #191919; }
+.fl-facts dt { font-weight: 700; color: #191919; font-size: 15px; }
+.fl-facts dd { color: #333434; font-size: 15px; line-height: 1.6; }
 
 /* Steps */
 .fl-step-n { display: block; font-size: 3.4rem; line-height: 1; color: #E99E05; }
