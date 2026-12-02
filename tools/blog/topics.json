@@ -427,13 +427,14 @@
     },
     {
       "id": "horizontal-baler-manual-vs-automatic",
-      "status": "planned",
+      "status": "published",
       "category": "النفايات وإعادة التدوير",
       "keyword": {
-        "en": "horizontal baler",
-        "ar": "مكبس أفقي",
+        "en": "automatic horizontal baler",
+        "ar": "مكبس أفقي أوتوماتيكي",
         "volume": null,
-        "kd": null
+        "kd": null,
+        "checked": "2026-12-02: Semrush unavailable (connector needs reconnecting), volume not measured; target moved from \"horizontal baler\" (no volume in Semrush qa 2026-11-20, targeted by the live engineering guide) to the automatic-vs-manual intent"
       },
       "angle": "Horizontal baler with manual tying vs automatic tying: throughput, labour, feeding by conveyor, bale weight; the 70T press vs the automatic horizontal baler.",
       "products": [
@@ -447,7 +448,9 @@
         "مكبس نفايات أفقي: الحل الفعال لضغط النفايات وتحويلها إلى بالات كثيفة",
         "مكبس البلاستيك الأفقي: ضغط آلي عالي الكفاءة"
       ],
-      "note": "Overlap risk: legacy-horizontal-plastic-baler (FAQ on manual vs automatic tying), legacy-horizontal-baler-engineering-guide and legacy-plastic-waste-horizontal-baling. Write only as a decision piece (staffing, throughput, cycle time 24–34 s vs manual tying, bale weight) and link to those posts."
+      "note": "Overlap risk: legacy-horizontal-plastic-baler (FAQ on manual vs automatic tying), legacy-horizontal-baler-engineering-guide and legacy-plastic-waste-horizontal-baling. Write only as a decision piece (staffing, throughput, cycle time 24–34 s vs manual tying, bale weight) and link to those posts.",
+      "publishedAt": "2026-12-02T07:00:00+03:00",
+      "file": "server/assets/blog/horizontal-baler-manual-vs-automatic.json"
     },
     {
       "id": "baler-safety-operation-checklist",
@@ -474,13 +477,14 @@
     },
     {
       "id": "dock-leveler-maintenance-checklist",
-      "status": "planned",
+      "status": "published",
       "category": "أنظمة التحميل والمستودعات",
       "keyword": {
         "en": "dock leveler maintenance",
         "ar": "صيانة رصيف التحميل",
         "volume": null,
-        "kd": null
+        "kd": null,
+        "checked": "2026-12-02: Semrush unavailable (connector needs reconnecting), volume not measured; no Search Console query yet (Windsor.ai, last 28 days)"
       },
       "angle": "Monthly inspection checklist for hydraulic dock levelers (lip, hinges, hydraulics, controls, bumpers, safety legs) and signs that need a technician; part of Bestolex after-sales service stages.",
       "products": [
@@ -492,7 +496,9 @@
       "avoidOverlapWith": [
         "حماية مناطق التحميل: استثمار ذكي لتعزيز كفاءة المستودعات"
       ],
-      "note": "Overlap risk: heavy-machinery-preventive-maintenance (schedule by equipment type) and dock-levelers-efficiency (maintenance section). Go deeper than both: leveler-specific daily/monthly checks, lip and free-fall protection, brush seals."
+      "note": "Overlap risk: heavy-machinery-preventive-maintenance (schedule by equipment type) and dock-levelers-efficiency (maintenance section). Go deeper than both: leveler-specific daily/monthly checks, lip and free-fall protection, brush seals.",
+      "publishedAt": "2026-12-02T07:05:00+03:00",
+      "file": "server/assets/blog/dock-leveler-maintenance-checklist.json"
     },
     {
       "id": "mobile-loading-dock-when-to-use",
