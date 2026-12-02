@@ -1,6 +1,10 @@
 # Daily product articles for bestolex.com
 
-Two bilingual (Arabic + English) product articles are published every Sunday–Thursday.
+Bilingual (Arabic + English) articles are published every Sunday–Thursday. Content plan approved by
+the owner on 2 Dec 2026 (https://claude.ai/artifact/X3CcgUatGe896TR6GHtxu4): 3 articles a day from
+3 Dec (SAB TECH, energy, gold mining), 5 a day from 20 Dec if the quality gate holds (≥ 90 % pass the
+independent review first time, ≥ 70 % indexed within 14 days). Each scheduled task takes the first
+`planned` topic of its `section` in `topics.json`.
 Each article is a JSON file in `server/assets/blog/<slug>.json`, with its images in
 `public/blog/`. A file merged into `main` and deployed to production appears on the site,
 in the sitemap and in `/llms.txt` once its `publishAt` time has passed. Preview deployments
@@ -18,7 +22,24 @@ manual approval step. If the reviewer cannot clear an article, it is not publish
 | `images.py` | Branded cover (1200×630 WebP, Arabic + English title, product photo, logo) and inline product figures, saved under `public/blog/`. Fetches photos one at a time through the site's image optimiser. |
 | `qa.py` | Automatic gate: structure, SEO, glossary, claims policy, prices, brands, phone order, links, images, tables, FAQ, duplication with the live blog, and figures not found in the catalog. Exit 1 = errors. |
 | `legacy.py` | Copies a live dashboard article into the repo under its original id (`export <id> <file-stem>`), so it can be corrected without changing its URL. Cleans editor/AI-tool markup, normalises the category, applies the glossary and removes links to sabtech.com.sa. |
-| `topics.json` | Backlog of topics with target keyword (Semrush, Qatar), products, planned tables and live posts the new angle must not repeat. |
+| `topics.json` | Backlog of topics with `section` (sabtech, energy, gold), `market` (qa, africa-me), target keyword (Semrush), products, planned tables and live posts the new angle must not repeat. |
+
+## Sections and markets (added 2 Dec 2026)
+
+| Section | Category (ar / en) | Market | Facts from | Rules beyond the general ones |
+| --- | --- | --- | --- | --- |
+| sabtech | the five SAB TECH/equipment categories | Qatar | `data/products.json` | no supply voltage/frequency |
+| energy | حلول الطاقة / Energy Solutions | Qatar first, then the Middle East and Africa | `data/products.json` + family tables (BXE-01, BXSC-01..08) | only engine makers may be named (Weichai, Cummins, Perkins, Deutz…); no controller, alternator, panel or inverter brands; never the BXE-01 trailer/silent genset photo |
+| gold | تعدين الذهب / Gold Mining | Africa and the Middle East | `data/products.json` + family tables (BXC-01..11, BXS-01/02) | never name Sudan; no manufacturer names; no mercury; no reagent dosages or chemical procedures, process chemicals «للجهات المرخّصة فقط»; English written first for mining buyers |
+| sourcing | التوريد حسب الطلب / On-Demand Sourcing | Qatar | `/sourcing` page and the owner's decisions | no medical equipment until the CR covers it |
+
+Energy and gold products are families with a model table in `server/assets/catalog/<group>/<id>.json`.
+`python3 tools/blog/catalog.py types <id>` lists the model groups, and
+`python3 tools/blog/catalog.py family <id> <lang> [--types a,b] [--rows k1,k2] [--max N]` prints a model
+table with the catalogue source line under it. Their rated voltage and frequency are part of the spec
+and stay in the table. Gold product links go to `/products/<id>`; the stage page is `/gold-mining/<stage>`.
+`qa.py` applies the market check by category: gold articles must say Africa and the Middle East,
+every other section must mention Qatar.
 
 ## Article file
 
@@ -87,7 +108,8 @@ manual approval step. If the reviewer cannot clear an article, it is not publish
   الثقيلة (ذ.م.م) / Bestolex Trading of Heavy Equipment and Machinery W.L.L.
 - Phone: +974 51505014 first. Hydraulic services only "on request through a technical partner".
 - No supply voltage or frequency (pending confirmation for Qatar's 50 Hz grid).
-- Door products are blocked until their specifications are reconciled (handoff task 38).
+- Door products: specifications were corrected from the manufacturers' catalogues on 25 Nov (PR #18) and
+  door articles were approved with the content plan on 2 Dec 2026; figures only from `data/products.json`.
 
 ## Daily procedure (scheduled task)
 

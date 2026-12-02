@@ -1,6 +1,6 @@
 {
-  "about": "Backlog for the daily product articles (2 per day, Sunday–Thursday). The scheduled task takes the first two topics with status 'planned' whose 'blockedBy' is empty, re-checks the keyword in Semrush (database qa) and the live blog for overlap, writes both languages, and sets status to 'published' with the date and file. Keyword volumes are monthly searches in Qatar from Semrush (qa), 16 Nov 2026. Topics already covered by live articles were left out on purpose; 'avoidOverlapWith' names live posts the new angle must not repeat.",
-  "source": "Semrush keyword research, database qa, 16 Nov 2026 (handoff section 4-أ; skill bestolex-content-writer section 7)",
+  "about": "Backlog for the daily articles. Plan approved by the owner on 2 Dec 2026 (08:34, «اعتمد الخطة وابدأ من الان»; doc https://claude.ai/artifact/X3CcgUatGe896TR6GHtxu4): 3 articles per working day (Sunday–Thursday) from 3 Dec, 5 per day from 20 Dec if the quality gate holds. Daily slots: 1 = SAB TECH sections (section 'sabtech', market 'qa'); 2 = energy solutions ('energy', 'qa'); 3 = gold mining ('gold', 'africa-me', never naming Sudan); from 20 Dec slot 4 = gold on Sun/Tue/Thu and energy on Mon/Wed, slot 5 = sourcing (Sun/Tue), sector guide (Mon), heavy equipment or overview (Wed), refresh of an old article (Thu). A scheduled task takes the first 'planned' topic of its section without 'blockedBy', re-checks the keyword in Semrush (qa for Qatar; zw/gh/eg for gold), reads the live posts in 'avoidOverlapWith', writes both languages and sets status 'published' with the date and file. A topic whose intent is already covered by a live article is deferred with a note, never written.",
+  "source": "Semrush keyword research: qa 16 Nov and 2 Dec 2026; zw, gh, eg 2 Dec 2026 (plan doc section 4)",
   "topics": [
     {
       "id": "scissor-lift-table-guide-qatar",
@@ -25,7 +25,9 @@
         "كيف تساعد منصات العمل المرتفعة في تنفيذ مشاريع الصيانة والإنشاءات بكفاءة وأمان؟"
       ],
       "publishedAt": "2026-11-22T07:00:00+03:00",
-      "file": "server/assets/blog/scissor-lift-table-guide-qatar.json"
+      "file": "server/assets/blog/scissor-lift-table-guide-qatar.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "bollards-types-guide-qatar",
@@ -51,7 +53,9 @@
         "اختيار حواجز أمن المركبات وفق طبيعة التهديد والموقع"
       ],
       "publishedAt": "2026-11-22T07:05:00+03:00",
-      "file": "server/assets/blog/bollards-types-guide-qatar.json"
+      "file": "server/assets/blog/bollards-types-guide-qatar.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "cardboard-baler-vertical-vs-horizontal",
@@ -79,7 +83,9 @@
         "دليل هندسة الكبس الهيدروليكي: كيف تحقق المكابس الأفقية كفاءة التشغيل"
       ],
       "publishedAt": "2026-11-24T07:00:00+03:00",
-      "file": "server/assets/blog/cardboard-baler-vertical-vs-horizontal.json"
+      "file": "server/assets/blog/cardboard-baler-vertical-vs-horizontal.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "dock-shelter-inflatable-vs-retractable",
@@ -105,7 +111,9 @@
         "التحكم الحراري يبدأ من بوابة التحميل: حماية البضائع والحفاظ على كفاءة سلاسل التبريد"
       ],
       "publishedAt": "2026-11-24T07:05:00+03:00",
-      "file": "server/assets/blog/dock-shelter-inflatable-vs-retractable.json"
+      "file": "server/assets/blog/dock-shelter-inflatable-vs-retractable.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "garbage-compactor-buildings-qatar",
@@ -132,7 +140,9 @@
         "الدليل الذكي لإدارة المنشآت الحديثة"
       ],
       "publishedAt": "2026-11-25T07:00:00+03:00",
-      "file": "server/assets/blog/garbage-compactor-buildings-qatar.json"
+      "file": "server/assets/blog/garbage-compactor-buildings-qatar.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "tyre-killer-in-ground-vs-surface",
@@ -157,7 +167,9 @@
         "اختيار حواجز أمن المركبات وفق طبيعة التهديد والموقع"
       ],
       "publishedAt": "2026-11-25T07:05:00+03:00",
-      "file": "server/assets/blog/tyre-killer-in-ground-vs-surface.json"
+      "file": "server/assets/blog/tyre-killer-in-ground-vs-surface.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "dock-leveler-selection-guide",
@@ -184,7 +196,9 @@
         "أرصفة التحميل الحديثة: نقطة الانطلاق نحو عمليات لوجستية أكثر كفاءة"
       ],
       "publishedAt": "2026-11-25T21:00:00+03:00",
-      "file": "server/assets/blog/dock-leveler-selection-guide.json"
+      "file": "server/assets/blog/dock-leveler-selection-guide.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "turnstile-gate-selection-qatar",
@@ -208,7 +222,9 @@
         "كيف تساعد أنظمة التحكم في الدخول على تنظيم حركة الأفراد داخل المنشآت؟"
       ],
       "publishedAt": "2026-11-25T21:05:00+03:00",
-      "file": "server/assets/blog/turnstile-gate-selection-qatar.json"
+      "file": "server/assets/blog/turnstile-gate-selection-qatar.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "goods-lift-vs-scissor-lift",
@@ -233,7 +249,9 @@
         "الرفع العمودي للمواد: مفتاح الكفاءة"
       ],
       "publishedAt": "2026-11-26T07:00:00+03:00",
-      "file": "server/assets/blog/goods-lift-vs-scissor-lift.json"
+      "file": "server/assets/blog/goods-lift-vs-scissor-lift.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "road-blocker-types-deep-shallow-surface",
@@ -260,7 +278,9 @@
         "كيف تحمي المنشآت الحساسة مداخلها من دخول المركبات غير المصرح به؟"
       ],
       "publishedAt": "2026-11-26T07:05:00+03:00",
-      "file": "server/assets/blog/road-blocker-types-deep-shallow-surface.json"
+      "file": "server/assets/blog/road-blocker-types-deep-shallow-surface.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "waste-compactor-vs-baler",
@@ -286,7 +306,9 @@
         "كيف تساعد مكابس المخلفات في تقليل مساحة التخزين وتكاليف نقل الكرتون والبلاستيك؟"
       ],
       "publishedAt": "2026-11-30T23:00:00+03:00",
-      "file": "server/assets/blog/waste-compactor-vs-baler.json"
+      "file": "server/assets/blog/waste-compactor-vs-baler.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "lifting-equipment-qatar-overview",
@@ -310,7 +332,9 @@
       ],
       "avoidOverlapWith": [],
       "publishedAt": "2026-11-30T23:05:00+03:00",
-      "file": "server/assets/blog/lifting-equipment-qatar-overview.json"
+      "file": "server/assets/blog/lifting-equipment-qatar-overview.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "scissor-lift-cost-factors-qatar",
@@ -332,7 +356,9 @@
       ],
       "avoidOverlapWith": [],
       "publishedAt": "2026-11-30T23:10:00+03:00",
-      "file": "server/assets/blog/scissor-lift-cost-factors-qatar.json"
+      "file": "server/assets/blog/scissor-lift-cost-factors-qatar.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "automatic-hydraulic-bollard-how-it-works",
@@ -356,7 +382,9 @@
         "كيف تساعد المصدات العمودية الأوتوماتيكية في تنظيم مداخل المركبات وحماية المنشآت؟"
       ],
       "publishedAt": "2026-11-30T23:15:00+03:00",
-      "file": "server/assets/blog/automatic-hydraulic-bollard-how-it-works.json"
+      "file": "server/assets/blog/automatic-hydraulic-bollard-how-it-works.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "vertical-baler-size-selection",
@@ -382,7 +410,9 @@
         "مكبس الكرتون والبلاستيك العمودي 20 طن",
         "مكبس عبوات PET والعلب العمودي 80 طن"
       ],
-      "note": "Deferred 2026-12-01 by the daily task: same intent as the live post cardboard-baler-vertical-vs-horizontal (24 Nov), which already sizes the 10/20/50T balers by volume, box size, ceiling height, operator and collector, and as waste-balers-recycling. Semrush qa 2026-12-01: vertical baler, baling press, baling machine and مكبس بالات have no measured volume. Revive only with a new angle approved by the owner."
+      "note": "Deferred 2026-12-01 by the daily task: same intent as the live post cardboard-baler-vertical-vs-horizontal (24 Nov), which already sizes the 10/20/50T balers by volume, box size, ceiling height, operator and collector, and as waste-balers-recycling. Semrush qa 2026-12-01: vertical baler, baling press, baling machine and مكبس بالات have no measured volume. Revive only with a new angle approved by the owner.",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "loading-dock-design-checklist",
@@ -408,7 +438,9 @@
         "كفاءة مناطق التحميل والتفريغ: الحلقة الأساسية في نجاح العمليات اللوجستية"
       ],
       "publishedAt": "2026-12-01T07:00:00+03:00",
-      "file": "server/assets/blog/loading-dock-design-checklist.json"
+      "file": "server/assets/blog/loading-dock-design-checklist.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "manual-bridge-vs-hydraulic-leveler",
@@ -431,7 +463,9 @@
       "avoidOverlapWith": [
         "الحلول البسيطة تصنع فرقًا كبيرًا في كفاءة التحميل والتفريغ"
       ],
-      "note": "Deferred 2026-12-01 by the daily task: dock-leveler-selection-guide (25 Nov) already compares the SAB TECH leveler, Inkema RH1 and manual loading bridge side by side, with an FAQ on exactly this difference."
+      "note": "Deferred 2026-12-01 by the daily task: dock-leveler-selection-guide (25 Nov) already compares the SAB TECH leveler, Inkema RH1 and manual loading bridge side by side, with an FAQ on exactly this difference.",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "horizontal-baler-manual-vs-automatic",
@@ -458,7 +492,9 @@
       ],
       "note": "Overlap risk: legacy-horizontal-plastic-baler (FAQ on manual vs automatic tying), legacy-horizontal-baler-engineering-guide and legacy-plastic-waste-horizontal-baling. Write only as a decision piece (staffing, throughput, cycle time 24–34 s vs manual tying, bale weight) and link to those posts.",
       "publishedAt": "2026-12-02T07:00:00+03:00",
-      "file": "server/assets/blog/horizontal-baler-manual-vs-automatic.json"
+      "file": "server/assets/blog/horizontal-baler-manual-vs-automatic.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "baler-safety-operation-checklist",
@@ -481,7 +517,9 @@
       ],
       "avoidOverlapWith": [],
       "publishedAt": "2026-12-01T07:05:00+03:00",
-      "file": "server/assets/blog/baler-safety-operation-checklist.json"
+      "file": "server/assets/blog/baler-safety-operation-checklist.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "dock-leveler-maintenance-checklist",
@@ -506,7 +544,9 @@
       ],
       "note": "Overlap risk: heavy-machinery-preventive-maintenance (schedule by equipment type) and dock-levelers-efficiency (maintenance section). Go deeper than both: leveler-specific daily/monthly checks, lip and free-fall protection, brush seals.",
       "publishedAt": "2026-12-02T07:05:00+03:00",
-      "file": "server/assets/blog/dock-leveler-maintenance-checklist.json"
+      "file": "server/assets/blog/dock-leveler-maintenance-checklist.json",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "mobile-loading-dock-when-to-use",
@@ -530,7 +570,9 @@
         "حلول التحميل المتنقلة: مرونة تشغيلية تواكب متطلبات المستودعات الحديثة",
         "مرونة أكبر في عمليات التحميل: كيف تساعد الحلول المتنقلة على تطوير الخدمات اللوجستية"
       ],
-      "note": "Overlap risk: the legacy post on mobile loading solutions (FAQ: when a mobile ramp replaces a fixed dock) and loading-dock-design-checklist (1 Dec, no-dock options). Consider the keyword \"forklift ramp\" (Semrush qa 2026-12-01: 20/month, KD 16) and a narrower angle (container loading in yards)."
+      "note": "Overlap risk: the legacy post on mobile loading solutions (FAQ: when a mobile ramp replaces a fixed dock) and loading-dock-design-checklist (1 Dec, no-dock options). Consider the keyword \"forklift ramp\" (Semrush qa 2026-12-01: 20/month, KD 16) and a narrower angle (container loading in yards).",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "pet-can-baler-recycling",
@@ -552,12 +594,13 @@
       "avoidOverlapWith": [
         "مكبس عبوات PET والعلب العمودي 80 طن"
       ],
-      "note": "Deferred 2026-12-01 by the daily task: the live legacy post on the 80-ton PET and can baler (legacy-vertical-baler-80t) covers PET bottles and cans in depth."
+      "note": "Deferred 2026-12-01 by the daily task: the live legacy post on the 80-ton PET and can baler (legacy-vertical-baler-80t) covers PET bottles and cans in depth.",
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "industrial-door-types-warehouse",
       "status": "planned",
-      "blockedBy": "handoff task 38: door specifications on the site contradict the catalogue",
       "category": "الأبواب الصناعية",
       "keyword": {
         "en": "industrial door",
@@ -576,12 +619,14 @@
       "avoidOverlapWith": [
         "أبواب الرول فائقة السرعة ودورها في تسريع حركة المستودعات",
         "دور الأبواب الصناعية في تحسين العزل"
-      ]
+      ],
+      "section": "sabtech",
+      "market": "qa",
+      "note": " Unblocked 2 Dec 2026: door specs corrected from the manufacturers' catalogues (PR #18, 25 Nov) and the owner approved door articles with the content plan. Specs only from data/products.json as it stands now."
     },
     {
       "id": "shutter-door-vs-high-speed-door",
       "status": "planned",
-      "blockedBy": "handoff task 38",
       "category": "الأبواب الصناعية",
       "keyword": {
         "en": "shutter door",
@@ -596,7 +641,10 @@
       "tables": [
         "qualitative comparison"
       ],
-      "avoidOverlapWith": []
+      "avoidOverlapWith": [],
+      "section": "sabtech",
+      "market": "qa",
+      "note": " Unblocked 2 Dec 2026: door specs corrected from the manufacturers' catalogues (PR #18, 25 Nov) and the owner approved door articles with the content plan. Specs only from data/products.json as it stands now."
     },
     {
       "id": "recycling-machines-by-material-qatar",
@@ -625,7 +673,9 @@
       "avoidOverlapWith": [
         "مكابس الكرتون والبلاستيك: كيف تقلل تكاليف إدارة النفايات في المنشآت",
         "مكبس الخردة المعدنية: كيف يساعد ضغط الحديد والصلب والألومنيوم في تحسين عمليات إعادة التدوير؟"
-      ]
+      ],
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "cardboard-recycling-program-qatar",
@@ -650,7 +700,9 @@
       "avoidOverlapWith": [
         "مكبس كرتون عمودي أم أفقي؟ كيف تختار حسب الكمية والمساحة والعمالة في قطر",
         "سلامة تشغيل المكبس العمودي: إجراء عمل يومي لمكابس الكرتون والبلاستيك في قطر"
-      ]
+      ],
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "loading-dock-safety-checklist",
@@ -676,7 +728,9 @@
       "avoidOverlapWith": [
         "كيف تحدد مواصفات رصيف التحميل؟ الحمولة وفرق الارتفاع والتركيب قبل طلب عرض السعر",
         "تخطيط رصيف التحميل في قطر: القرارات التي تحسمها قبل المعاينة"
-      ]
+      ],
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "dock-lift-scissor-table-vs-mobile-dock",
@@ -701,7 +755,9 @@
       "avoidOverlapWith": [
         "الرافعة المقصية في قطر: طاولة رفع للمواد أم رافعة متحركة للعمل على الارتفاعات؟",
         "حلول التحميل المتنقلة: مرونة تشغيلية تواكب متطلبات المستودعات الحديثة"
-      ]
+      ],
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "uvss-specification-checklist",
@@ -724,7 +780,9 @@
       ],
       "avoidOverlapWith": [
         "فحص المركبات من الأسفل: تقنية مهمة لتعزيز أمن المداخل الحساسة"
-      ]
+      ],
+      "section": "sabtech",
+      "market": "qa"
     },
     {
       "id": "platform-lift-buildings-qatar",
@@ -747,17 +805,672 @@
       ],
       "avoidOverlapWith": [
         "إمكانية الوصول للجميع: كيف تساهم حلول التنقل الحديثة في بناء بيئات أكثر شمولاً واستقلالية؟"
+      ],
+      "section": "sabtech",
+      "market": "qa"
+    },
+    {
+      "id": "generator-sizing-kva-kw-qatar",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "kva to kw",
+        "ar": "حساب قدرة المولد",
+        "volume": 170,
+        "kd": 8,
+        "checked": "Semrush qa, 2026-12-02 (kva to kw 170 KD 8, kw to kva 110, generator 880 KD 29, مولد كهرباء 70)"
+      },
+      "angle": "How to size a diesel generator for a facility in Qatar: list the loads, kW vs kVA and power factor, starting current of motors, prime vs standby rating, margin, then pick a class from the BXE-01 table.",
+      "products": [
+        "diesel-generator-sets",
+        "generator-controls-load-banks",
+        "generator-sets-by-engine"
+      ],
+      "tables": [
+        "family_table diesel-generator-sets (power, engine, weight)",
+        "load worksheet table",
+        "prime vs standby decision table"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "solar-panels-buying-guide-qatar",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "solar panels",
+        "ar": "ألواح شمسية",
+        "volume": 590,
+        "kd": 30,
+        "checked": "Semrush qa, 2026-12-02"
+      },
+      "angle": "Solar panels for facilities in Qatar: panel technologies in the catalogue (mono PERC, N-type TOPCon, bifacial, flexible), power and efficiency, heat and dust, what to send for a quote.",
+      "products": [
+        "solar-panels",
+        "solar-mounting-cables-protection",
+        "solar-commercial-industrial"
+      ],
+      "tables": [
+        "family_table solar-panels",
+        "selection table by roof/ground/remote site"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "diesel-vs-gas-generator",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "diesel generator",
+        "ar": "مولد ديزل",
+        "volume": 50,
+        "kd": 22,
+        "checked": "Semrush qa, 2026-12-02 (gas generator 20)"
+      },
+      "angle": "Diesel or gas generator for a facility or remote site: fuel availability, running hours, maintenance, sizes in the catalogue; when each fits.",
+      "products": [
+        "diesel-generator-sets",
+        "gas-generators-alternators"
+      ],
+      "tables": [
+        "compare table of the two families",
+        "decision table by use case"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "solar-inverter-types-qatar",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "inverter",
+        "ar": "انفرتر",
+        "volume": 390,
+        "kd": 43,
+        "checked": "Semrush qa, 2026-12-02 (solar inverter 30, انفرتر 20)"
+      },
+      "angle": "Grid-tied, off-grid or hybrid inverter, and how to choose a charge controller (PWM vs MPPT) with the catalogue ranges.",
+      "products": [
+        "solar-inverters-controllers",
+        "solar-batteries-storage"
+      ],
+      "tables": [
+        "family_table solar-inverters-controllers",
+        "decision table by system type"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "lithium-vs-lead-acid-solar-battery",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "lithium battery",
+        "ar": "بطارية ليثيوم",
+        "volume": 170,
+        "kd": 28,
+        "checked": "Semrush qa, 2026-12-02 (solar battery 20)"
+      },
+      "angle": "Storage batteries: lithium (LiFePO4) vs lead-acid/gel for solar and backup, cycle life, depth of discharge and heat, sizing from daily kWh.",
+      "products": [
+        "solar-batteries-storage",
+        "solar-inverters-controllers"
+      ],
+      "tables": [
+        "family_table solar-batteries-storage",
+        "comparison table by chemistry"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "solar-street-lighting-guide-qatar",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "solar light",
+        "ar": "إنارة شمسية",
+        "volume": 170,
+        "kd": 5,
+        "checked": "Semrush qa, 2026-12-02 (solar street light 20)"
+      },
+      "angle": "Solar street and area lighting for compounds, farms and car parks in Qatar: all-in-one vs split, wattage, battery, autonomy, pole height.",
+      "products": [
+        "solar-lighting"
+      ],
+      "tables": [
+        "family_table solar-lighting",
+        "selection table by location"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "solar-system-cost-factors-qatar",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "solar panel price in qatar",
+        "ar": "سعر الطاقة الشمسية في قطر",
+        "volume": 90,
+        "kd": 7,
+        "checked": "Semrush qa, 2026-12-02 (no prices; cost factors only)"
+      },
+      "angle": "What decides the cost of a solar system in Qatar without quoting prices: load and kWh, grid-tied vs off-grid, storage, mounting, cabling and protection, installation and maintenance; what to send for a quotation.",
+      "products": [
+        "solar-commercial-industrial",
+        "solar-panels",
+        "solar-batteries-storage",
+        "solar-mounting-cables-protection"
+      ],
+      "tables": [
+        "cost-driver table",
+        "quote checklist table"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "buy-vs-rent-generator-qatar",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "generator rental qatar",
+        "ar": "تأجير مولدات قطر",
+        "volume": 140,
+        "kd": 6,
+        "checked": "Semrush qa, 2026-12-02"
+      },
+      "angle": "Buying versus renting a generator in Qatar: running hours, project length, standby vs prime duty, maintenance responsibility; when buying is the better choice. Bestolex sells, it does not rent: say so plainly.",
+      "products": [
+        "diesel-generator-sets",
+        "portable-generators",
+        "generator-controls-load-banks"
+      ],
+      "tables": [
+        "decision table by project length and duty"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "solar-water-heater-guide",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "solar water heater",
+        "ar": "سخان مياه شمسي",
+        "volume": 40,
+        "kd": 32,
+        "checked": "Semrush qa, 2026-12-02"
+      },
+      "angle": "Solar water heaters for villas, hotels and staff housing: types in the catalogue, capacity per person, installation, hard water and maintenance.",
+      "products": [
+        "solar-appliances"
+      ],
+      "tables": [
+        "family_table solar-appliances",
+        "sizing table by occupants"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "generator-load-bank-testing",
+      "status": "planned",
+      "section": "energy",
+      "market": "qa",
+      "category": "حلول الطاقة",
+      "keyword": {
+        "en": "load bank",
+        "ar": "اختبار المولد بحمل",
+        "volume": 20,
+        "kd": 12,
+        "checked": "Semrush qa, 2026-12-02"
+      },
+      "angle": "Why and how to load-bank test a standby generator before handover and every year: resistive vs resistive-inductive, test steps, what the report shows; AMF and ATS basics.",
+      "products": [
+        "generator-controls-load-banks",
+        "diesel-generator-sets"
+      ],
+      "tables": [
+        "family_table generator-controls-load-banks",
+        "test plan table"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "hammer-crusher-ball-mill-gold-plant",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "ball mill",
+        "ar": "الطاحونة الكروية",
+        "volume": 260,
+        "kd": 30,
+        "checked": "Semrush zw 2026-12-02 (ball mill 260 KD 30; hammer mill 480; wet pan mill 30); gh ball mill 110; eg ball mill 260"
+      },
+      "angle": "Hammer crusher, ball mill or wet pan mill in a small gold plant: crushing vs grinding, how the hammer crusher (< 15 mm) feeds the ball mill (feed ≤ 20–25 mm), when a wet pan mill is enough; matching capacities by t/h. Buyers search \"hammer mill\": explain honestly what the catalogue offers.",
+      "products": [
+        "hammer-crushers",
+        "ball-mills-small-medium",
+        "wet-pan-mills"
+      ],
+      "tables": [
+        "family_table hammer-crushers (PC)",
+        "family_table ball-mills-small-medium (GZM + small wet)",
+        "decision table by plant size"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "jaw-crusher-selection-gold-mining",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "jaw crusher",
+        "ar": "الكسارة الفكية",
+        "volume": 210,
+        "kd": 23,
+        "checked": "Semrush zw 2026-12-02 (gh 30; eg كسارة فكية 20, كسارة 880)"
+      },
+      "angle": "Choosing a jaw crusher for gold ore: feed opening vs largest rock, capacity, discharge setting, wear parts, mobile vs fixed.",
+      "products": [
+        "jaw-crushers",
+        "crusher-wear-spare-parts",
+        "mobile-crushing-plants"
+      ],
+      "tables": [
+        "family_table jaw-crushers",
+        "selection table by rock size and t/h"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "small-gold-processing-plant-sizing",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "gold processing plant",
+        "ar": "مصنع معالجة الذهب",
+        "volume": 20,
+        "kd": 0,
+        "checked": "Semrush gh/zw 2026-12-02 (20 each)"
+      },
+      "angle": "How to size a small gold processing plant by t/h: crushing, grinding, gravity circuit, water and power, what data to send (ore type, grade, t/day) before a quotation. No chemical process instructions.",
+      "products": [
+        "complete-gold-processing-plants",
+        "hammer-crushers",
+        "ball-mills-small-medium",
+        "shaking-tables"
+      ],
+      "tables": [
+        "family_table complete-gold-processing-plants",
+        "plant-stage table"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "shaking-table-vs-centrifugal-concentrator",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "gold concentrator",
+        "ar": "مركز الذهب",
+        "volume": 30,
+        "kd": 16,
+        "checked": "Semrush zw 2026-12-02 (shaking table 20)"
+      },
+      "angle": "Shaking table vs centrifugal concentrator for gravity gold recovery: particle size, capacity, water, operator skill; using both in one circuit.",
+      "products": [
+        "shaking-tables",
+        "centrifugal-concentrators",
+        "spiral-concentrators"
+      ],
+      "tables": [
+        "compare table",
+        "decision table by feed size"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "vlf-metal-detectors-gold-prospecting",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "gold detector",
+        "ar": "جهاز كشف الذهب",
+        "volume": 320,
+        "kd": 20,
+        "checked": "Semrush zw 2026-12-02 (gh 260 KD 19; eg جهاز كشف الذهب 1,000 KD 21)"
+      },
+      "angle": "VLF metal detectors for gold prospecting: frequency, ground balance, coil size, waterproofing, pinpointers and scoops, from catalogue BXC-02. No claims of detection depth not in the catalogue.",
+      "products": [
+        "metal-detectors-water-well-drill-rigs",
+        "geophysical-survey-instruments"
+      ],
+      "tables": [
+        "family_table metal-detectors-water-well-drill-rigs (detectors)",
+        "selection table by ground and target"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "mobile-gold-washing-plant-alluvial",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "gold wash plant",
+        "ar": "محطة غسيل الذهب",
+        "volume": 20,
+        "kd": 0,
+        "checked": "Semrush gh 2026-12-02 (trommel 20; zw sluice box 10)"
+      },
+      "angle": "Mobile gold washing plants for alluvial gold: trommel and jig, vibrating screen, integrated washer; capacity 5–100 t/h, clay content, water.",
+      "products": [
+        "mobile-gold-washing-plants",
+        "trommel-scrubbers-log-washers",
+        "sluice-boxes-gold-carpets-pans"
+      ],
+      "tables": [
+        "family_table mobile-gold-washing-plants",
+        "decision table by ore type"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "slurry-pump-selection-gold-plant",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "slurry pump",
+        "ar": "مضخة اللب",
+        "volume": 140,
+        "kd": 20,
+        "checked": "Semrush zw 2026-12-02 (gh 20)"
+      },
+      "angle": "Selecting slurry pumps for a gold plant: horizontal vs vertical sump vs submersible, solids content, head and flow, wear parts and hoses.",
+      "products": [
+        "horizontal-slurry-pumps",
+        "vertical-sump-pumps",
+        "submersible-hydraulic-slurry-pumps",
+        "pump-wear-parts-slurry-hoses"
+      ],
+      "tables": [
+        "compare table of the three types",
+        "duty checklist table"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "exploration-drilling-core-rc-dth",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "drilling rig",
+        "ar": "حفارة استكشاف",
+        "volume": 210,
+        "kd": 23,
+        "checked": "Semrush gh 2026-12-02 (zw 170 KD 27)"
+      },
+      "angle": "Core, RC or DTH: choosing the exploration drilling method and rig for a gold prospect; depth classes, sample quality, consumables.",
+      "products": [
+        "core-rc-exploration-drill-rigs",
+        "dth-water-well-drill-rigs",
+        "reverse-circulation-rc-tools",
+        "dth-hammers-bits"
+      ],
+      "tables": [
+        "compare table by method",
+        "consumables table"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "induction-gold-smelting-furnace-guide",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "gold smelting furnace",
+        "ar": "فرن صهر الذهب",
+        "volume": 20,
+        "kd": 0,
+        "checked": "Semrush zw/eg 2026-12-02 (20 each)"
+      },
+      "angle": "Induction gold smelting furnaces: capacity per melt, crucibles (quartz, silicon carbide), power, melt-room safety and PPE from the catalogue.",
+      "products": [
+        "induction-gold-smelting-furnaces",
+        "fused-quartz-silicon-carbide-crucibles",
+        "heat-fire-protection-smelting"
+      ],
+      "tables": [
+        "family_table induction-gold-smelting-furnaces",
+        "melt-room checklist"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "mine-site-assay-lab-setup",
+      "status": "planned",
+      "section": "gold",
+      "market": "africa-me",
+      "category": "تعدين الذهب",
+      "keyword": {
+        "en": "fire assay",
+        "ar": "مختبر تحليل الذهب",
+        "volume": null,
+        "kd": null,
+        "checked": "measure before writing (Semrush gh/zw/eg)"
+      },
+      "angle": "Setting up a mine-site assay lab: sample crushing and pulverising, fire assay furnaces and cupels, XRF and AAS, balances; what each step needs.",
+      "products": [
+        "sample-crushing-pulverizing",
+        "fire-assay-furnaces-cupels",
+        "xrf-analyzers-benchtop-handheld",
+        "atomic-absorption-fluorescence-spectrometers"
+      ],
+      "tables": [
+        "lab workflow table",
+        "instrument selection table"
+      ],
+      "avoidOverlapWith": []
+    },
+    {
+      "id": "steel-press-vs-metal-baler",
+      "status": "planned",
+      "section": "sabtech",
+      "market": "qa",
+      "category": "النفايات وإعادة التدوير",
+      "keyword": {
+        "en": "metal baler",
+        "ar": "مكبس معادن",
+        "volume": null,
+        "kd": null,
+        "checked": "measure before writing (Semrush qa)"
+      },
+      "angle": "Steel press 35 t or metal baler 60 t: which scrap press fits by metal type, volume and bale size; uses in scrap yards and factories in Qatar.",
+      "products": [
+        "steel-press-35t",
+        "metal-baler-60t"
+      ],
+      "tables": [
+        "compare_table of the two",
+        "decision table by scrap stream"
+      ],
+      "avoidOverlapWith": [
+        "مكبس الخردة المعدنية: كيف يساعد ضغط الحديد والصلب والألومنيوم في تحسين عمليات إعادة التدوير"
+      ]
+    },
+    {
+      "id": "bollard-vs-road-blocker-qatar",
+      "status": "planned",
+      "section": "sabtech",
+      "market": "qa",
+      "category": "الحماية المحيطية",
+      "keyword": {
+        "en": "bollards",
+        "ar": "بولارد",
+        "volume": 390,
+        "kd": 30,
+        "checked": "Semrush qa 2026-11-16 (road blocker 10)"
+      },
+      "angle": "Automatic bollard or road blocker for a site entrance in Qatar: lane width, vehicle types, threat level, foundation depth, traffic speed; when to combine both.",
+      "products": [
+        "road-bollard",
+        "road-blocker",
+        "high-security-road-blocker"
+      ],
+      "tables": [
+        "compare_table road-bollard vs road-blocker",
+        "decision table by entrance type"
+      ],
+      "avoidOverlapWith": [
+        "أنواع البولارد وكيف تختار المناسب لمدخل منشأتك في قطر",
+        "أنواع مصد الطريق حسب عمق التركيب: حفرة كاملة أم ضحلة أم تثبيت فوق الطريق؟",
+        "automatic-hydraulic-bollard-how-it-works"
+      ]
+    },
+    {
+      "id": "waste-management-qatar-onsite-equipment",
+      "status": "planned",
+      "section": "sabtech",
+      "market": "qa",
+      "category": "النفايات وإعادة التدوير",
+      "keyword": {
+        "en": "waste management companies in qatar",
+        "ar": "شركات إدارة النفايات في قطر",
+        "volume": 390,
+        "kd": 34,
+        "checked": "Semrush qa 2026-11-16 (waste management in qatar 260 KD 19)"
+      },
+      "angle": "Waste management in a facility in Qatar: what the collection contractor handles and what on-site equipment the facility needs (compactors, balers by stream); how on-site compaction reduces collection trips, without unsourced percentages.",
+      "products": [
+        "vertical-garbage-compactor-2cy",
+        "cardboard-plastic-baler-200",
+        "horizontal-plastic-baler-70",
+        "solar-bin-waste-compactor"
+      ],
+      "tables": [
+        "stream-to-machine table"
+      ],
+      "avoidOverlapWith": [
+        "ضاغط نفايات للمباني في قطر: كيف تخطط غرفة النفايات وتختار الضاغط المناسب؟",
+        "waste-compactor-vs-baler"
+      ]
+    },
+    {
+      "id": "tyre-killer-vs-road-blocker",
+      "status": "planned",
+      "section": "sabtech",
+      "market": "qa",
+      "category": "الحماية المحيطية",
+      "keyword": {
+        "en": "tyre killer",
+        "ar": "مفجر إطارات",
+        "volume": 30,
+        "kd": 0,
+        "checked": "Semrush qa 2026-11-16"
+      },
+      "angle": "Tyre killer or road blocker: what each stops, one-way vs two-way lanes, threat level and certified models; when a tyre killer alone is enough.",
+      "products": [
+        "tyre-killer",
+        "above-ground-tyre-killer",
+        "road-blocker"
+      ],
+      "tables": [
+        "compare_table",
+        "decision table by lane and threat"
+      ],
+      "avoidOverlapWith": [
+        "مفجر إطارات في حفرة أم فوق الأرض؟ مقارنة التركيب والاختيار لمداخل المنشآت في قطر",
+        "كيف تساعد مفجرات الإطارات في حماية مداخل المنشآت الحساسة؟"
+      ]
+    },
+    {
+      "id": "industrial-door-maintenance-checklist",
+      "status": "planned",
+      "section": "sabtech",
+      "market": "qa",
+      "category": "الأبواب الصناعية",
+      "keyword": {
+        "en": "industrial door",
+        "ar": "باب صناعي",
+        "volume": 20,
+        "kd": 0,
+        "checked": "Semrush qa 2026-11-16"
+      },
+      "angle": "Monthly maintenance checklist for rolling shutters, sectional and high-speed doors in Qatar: safety edges, springs and motors, seals, dust; when to call a technician. Specs only from data/products.json.",
+      "products": [
+        "industrial-shutters",
+        "industrial-sectional-doors",
+        "high-speed-doors"
+      ],
+      "tables": [
+        "checklist table by door type"
+      ],
+      "avoidOverlapWith": [
+        "أبواب الرول فائقة السرعة ودورها في تسريع حركة المستودعات",
+        "دور الأبواب الصناعية في تحسين العزل واستغلال المساحات داخل المنشآت"
+      ]
+    },
+    {
+      "id": "warehouse-logistics-solutions-qatar",
+      "status": "planned",
+      "section": "sabtech",
+      "market": "qa",
+      "category": "أنظمة التحميل والمستودعات",
+      "keyword": {
+        "en": "warehouse equipment qatar",
+        "ar": "معدات المستودعات في قطر",
+        "volume": null,
+        "kd": null,
+        "checked": "measure before writing (Semrush qa)"
+      },
+      "angle": "Sector guide: equipping a warehouse or logistics centre in Qatar end to end, from the dock (leveler, shelter, door) to lifting and waste (baler); a map of decisions with links to the detailed guides.",
+      "products": [
+        "hydraulic-dock-leveler",
+        "inflatable-dock-shelter",
+        "high-speed-doors",
+        "scissors-lift",
+        "cardboard-plastic-baler-200"
+      ],
+      "tables": [
+        "area-to-equipment table"
+      ],
+      "avoidOverlapWith": [
+        "تخطيط رصيف التحميل في قطر: القرارات التي تحسمها قبل المعاينة"
       ]
     }
-  ],
-  "skipWhileOpen": {
-    "pr": 61,
-    "topics": [
-      "waste-compactor-vs-baler",
-      "lifting-equipment-qatar-overview",
-      "scissor-lift-cost-factors-qatar",
-      "automatic-hydraulic-bollard-how-it-works"
-    ],
-    "note": "These four articles are already written in PR #61 (branch content/2026-11-30, open and awaiting the owner because it also changes site code). The daily task skips them while PR #61 is open; once it is merged they are marked published by that PR. Remove this block after PR #61 is merged or closed."
-  }
+  ]
 }
