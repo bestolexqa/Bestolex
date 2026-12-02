@@ -59,12 +59,11 @@
 
       <!-- Featured Image -->
       <div class="relative h-[300px] sm:h-[450px] rounded-3xl overflow-hidden shadow-2xl mb-12 border border-gray-100 dark:border-gray-800" data-aos="zoom-in">
-        <NuxtImg 
-          :src="article.image" 
-          :alt="article.imageAlt?.[locale] || article.title[locale]" 
-          class="w-full h-full object-cover" 
-          format="webp" 
-          loading="eager" 
+        <SiteImage
+          :src="article.image"
+          :alt="article.imageAlt?.[locale] || article.title[locale]"
+          class="w-full h-full object-cover"
+          loading="eager"
         />
       </div>
 
@@ -96,7 +95,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           <div v-for="p in relatedProducts" :key="p.id" class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow border border-gray-100 dark:border-gray-700 flex flex-col">
             <NuxtLink :to="localePath(`/products/${p.id}`)" class="block h-44 overflow-hidden bg-white">
-              <NuxtImg v-if="p.image" :src="p.image" :alt="p.name?.[locale]" class="w-full h-full object-contain p-2" format="webp" loading="lazy" sizes="400px" />
+              <SiteImage v-if="p.image" :src="p.image" :alt="p.name?.[locale]" class="w-full h-full object-contain p-2" format="webp" loading="lazy" sizes="400px" />
             </NuxtLink>
             <div class="p-5 flex-1 flex flex-col gap-4 justify-between">
               <NuxtLink :to="localePath(`/products/${p.id}`)" class="font-bold text-gray-900 dark:text-white hover:text-primary transition">
@@ -140,7 +139,7 @@
             class="bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow border border-gray-100 dark:border-gray-700 hover:shadow-xl transition group flex flex-col"
           >
             <div class="h-40 overflow-hidden">
-              <NuxtImg :src="rel.image" :alt="rel.title[locale]" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" format="webp" loading="lazy" />
+              <SiteImage :src="rel.image" :alt="rel.title[locale]" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
             </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <h4 class="font-bold text-gray-900 dark:text-white mb-3 group-hover:text-primary transition line-clamp-2">

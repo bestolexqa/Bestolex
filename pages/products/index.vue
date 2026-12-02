@@ -11,7 +11,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <div v-for="(category, index) in products" :key="category.id" class="bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition group border border-transparent hover:border-primary" :data-aos="'fade-up'" :data-aos-delay="index * 100">
           <NuxtLink :to="localePath(categoryPath(category.id))" class="block h-56 overflow-hidden relative">
-            <NuxtImg :src="category.image" :alt="category.title[locale]" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" format="webp" loading="lazy" />
+            <SiteImage :src="category.image" :alt="category.title[locale]" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" format="webp" loading="lazy" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
               <h2 class="font-bold text-2xl text-white">{{ category.title[locale] }}</h2>
             </div>

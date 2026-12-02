@@ -97,7 +97,10 @@ manual approval step. If the reviewer cannot clear an article, it is not publish
    a closer term has demand. Read the live posts named in `avoidOverlapWith`.
 3. Write both languages per article (1,000–1,800 words each), with tables from `catalog.py`.
 4. Images: `python3 tools/blog/images.py cover server/assets/blog/<slug>.json --product <id>`
-   and one or two `figure` images. Look at each image before using it.
+   and one or two `figure` images. Look at each image before using it. Since 30 Nov 2026 the site's image
+   optimiser answers 402 for variants it has not cached (Vercel Hobby quota), so only photos the live product
+   pages already use can be fetched; try another `--photo-index` or product when one fails. Covers and figures
+   under `/blog/` are served as they are (`components/BlogImage.vue`), not through the optimiser.
 5. `python3 tools/blog/qa.py server/assets/blog/<slug>.json` until there are no errors.
 6. Independent review: a separate agent that has not seen the drafting reads both files with
    the reviewer checklist below, fixes what it can in place, and returns PASS or FAIL with
@@ -155,6 +158,12 @@ Two git-tracked files change how dashboard (Bunny) articles appear without editi
 - `server/blog-meta/overrides.json`: `category`, `seoTitle` and `desc` for a dashboard article, applied by
   `withRepoArticles()` in `server/utils/repoArticles.ts`. The text still comes from the dashboard. Repo files keep
   their own metadata, so an article moved into the repo needs no override.
+
+- `server/blog-meta/en-slugs.json`: the English URL of a dashboard article whose `id` is Arabic. The English page
+  is `/en/blog/<slug>`; the Arabic-id English URL answers **301** to it, and the sitemap, `llms.txt`, hreflang and
+  every blog link use it (`blogSlug()` in `utils/blogSlug.ts`). Slugs are lowercase ASCII with hyphens, ≤ 70
+  characters, unique, and never the id of another article. New repo articles already have English ids and need
+  no entry. In English content, link a legacy article by its slug (`/en/blog/<slug>`); in Arabic, by its Arabic id.
 
 Run `python3 tools/blog/meta_check.py` after any change: categories from the fixed list, `seoTitle` 20–60 and
 `desc` 120–155 characters in both languages, the content rules, and no redirect chains.
