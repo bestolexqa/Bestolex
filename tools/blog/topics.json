@@ -1,6 +1,8 @@
 {
   "about": "Backlog for the daily articles. Plan approved by the owner on 2 Dec 2026 (08:34, «اعتمد الخطة وابدأ من الان»; doc https://claude.ai/artifact/X3CcgUatGe896TR6GHtxu4): 3 articles per working day (Sunday–Thursday) from 3 Dec, 5 per day from 20 Dec if the quality gate holds. Daily slots: 1 = SAB TECH sections (section 'sabtech', market 'qa'); 2 = energy solutions ('energy', 'qa'); 3 = gold mining ('gold', 'africa-me', never naming Sudan); from 20 Dec slot 4 = gold on Sun/Tue/Thu and energy on Mon/Wed, slot 5 = sourcing (Sun/Tue), sector guide (Mon), heavy equipment or overview (Wed), refresh of an old article (Thu). A scheduled task takes the first 'planned' topic of its section without 'blockedBy', re-checks the keyword in Semrush (qa for Qatar; zw/gh/eg for gold), reads the live posts in 'avoidOverlapWith', writes both languages and sets status 'published' with the date and file. A topic whose intent is already covered by a live article is deferred with a note, never written.",
   "source": "Semrush keyword research: qa 16 Nov and 2 Dec 2026; zw, gh, eg 2 Dec 2026 (plan doc section 4)",
+  "rhythm": 3,
+  "rhythmNote": "3 = slots 1–3 daily (from 3 Dec 2026). The gate review on 17 Dec sets 5 (slots 4–5 from 20 Dec) only if ≥ 90 % of articles passed the independent review on the first round and ≥ 70 % of articles published 3–14 Dec show impressions in Search Console; otherwise it stays 3.",
   "topics": [
     {
       "id": "scissor-lift-table-guide-qatar",
@@ -811,7 +813,7 @@
     },
     {
       "id": "generator-sizing-kva-kw-qatar",
-      "status": "planned",
+      "status": "published",
       "section": "energy",
       "market": "qa",
       "category": "حلول الطاقة",
@@ -833,7 +835,9 @@
         "load worksheet table",
         "prime vs standby decision table"
       ],
-      "avoidOverlapWith": []
+      "avoidOverlapWith": [],
+      "publishedAt": "2026-12-02T12:00:00+03:00",
+      "file": "server/assets/blog/generator-sizing-kva-kw-qatar.json"
     },
     {
       "id": "solar-panels-buying-guide-qatar",
@@ -1054,7 +1058,7 @@
     },
     {
       "id": "hammer-crusher-ball-mill-gold-plant",
-      "status": "planned",
+      "status": "published",
       "section": "gold",
       "market": "africa-me",
       "category": "تعدين الذهب",
@@ -1076,7 +1080,9 @@
         "family_table ball-mills-small-medium (GZM + small wet)",
         "decision table by plant size"
       ],
-      "avoidOverlapWith": []
+      "avoidOverlapWith": [],
+      "publishedAt": "2026-12-02T12:05:00+03:00",
+      "file": "server/assets/blog/hammer-crusher-ball-mill-gold-plant.json"
     },
     {
       "id": "jaw-crusher-selection-gold-mining",
