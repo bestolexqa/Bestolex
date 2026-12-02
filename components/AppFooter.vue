@@ -76,7 +76,7 @@
         </div>
       </div>
 
-      <!-- Qatar products: same categories and order as the header menu -->
+      <!-- Products & Solutions: the Qatar categories, same order as the header menu -->
       <nav class="lg:col-span-2" :aria-label="t.qatar">
         <h3 class="text-base font-bold text-white mb-4">{{ t.qatar }}</h3>
         <ul class="space-y-2.5 text-sm">
@@ -221,7 +221,7 @@ const exportCategories = computed(() => EXPORT_IDS.map(id => (navData.value || [
 const TEXT = {
   ar: {
     about: 'الوكيل الحصري لمنتجات ساب تك في قطر: أنظمة التحميل والمستودعات، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية، إلى جانب حلول الطاقة والتوريد حسب الطلب.',
-    qatar: 'منتجات قطر',
+    qatar: 'المنتجات والحلول',
     sourcing: 'التوريد حسب الطلب',
     export: 'التصدير والمشاريع الدولية',
     stages: 'مراحل وأقسام',
@@ -237,7 +237,7 @@ const TEXT = {
   },
   en: {
     about: 'Exclusive agent of SAB TECH products in Qatar: loading & warehouse systems, waste & recycling, perimeter protection and industrial doors, plus energy solutions and on-demand sourcing.',
-    qatar: 'Qatar Products',
+    qatar: 'Products & Solutions',
     sourcing: 'Sourcing on Request',
     export: 'Export & International Projects',
     stages: 'stages and sections',
