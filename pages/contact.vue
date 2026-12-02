@@ -166,6 +166,7 @@
             <h2 class="text-3xl font-bold mb-8 text-gray-800 dark:text-white">{{ locale === 'ar' ? 'أرسل لنا رسالة' : 'Send us a message' }}</h2>
             
             <form class="space-y-6 relative z-10" @submit.prevent="submitForm">
+          <div class="hidden" aria-hidden="true"><label>Website <input v-model="hp" type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
               
               <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
@@ -329,6 +330,7 @@ const productGroups = computed(() => navList().map(c => ({
 const loading = ref(false)
 const statusMessage = ref('')
 const statusType = ref('') // 'success' or 'error'
+const hp = ref('') // honeypot: real visitors never see or fill it
 
 const submitForm = async () => {
   loading.value = true
@@ -336,10 +338,11 @@ const submitForm = async () => {
   
   try {
     const picked = allProducts.find(p => p.id === form.value.productId)
-    await $fetch('/api/contact', {
+    const res = await $fetch('/api/contact', {
       method: 'POST',
       body: {
         ...form.value,
+        website: hp.value,
         productName: picked ? `${picked.name?.ar || ''} - ${picked.name?.en || ''}` : '',
         categoryTitle: picked ? (picked.catTitle?.ar || '') : '',
         productUrl: picked ? `${SITE_URL}/products/${picked.id}` : '',
@@ -349,7 +352,8 @@ const submitForm = async () => {
     
     trackLead({ formName: 'contact', requestType: form.value.requestType, productId: form.value.productId })
     statusType.value = 'success'
-    statusMessage.value = locale.value === 'ar' ? 'تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.' : 'Your message has been sent successfully! We will contact you soon.'
+    const refNo = res?.requestId ? (locale.value === 'ar' ? ` رقم الطلب: ${res.requestId}.` : ` Request number: ${res.requestId}.`) : ''
+    statusMessage.value = (locale.value === 'ar' ? 'تم إرسال رسالتك بنجاح.' : 'Your message has been sent successfully.') + refNo + (locale.value === 'ar' ? ' سنتواصل معك قريباً.' : ' We will contact you soon.')
     
     // Reset form
     form.value = emptyForm()

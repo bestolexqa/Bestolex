@@ -50,6 +50,7 @@
         </section>
 
         <form class="bg-white dark:bg-gray-900 border border-[#E1E3E3] dark:border-gray-700 rounded-xl p-5 flex flex-col gap-4" @submit.prevent="sendMail">
+          <div class="hidden" aria-hidden="true"><label>Website <input v-model="hp" type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
           <h2 class="m-0 font-display font-semibold text-[19px]">{{ isAr ? 'بياناتك' : 'Your details' }}</h2>
           <div class="flex flex-col gap-1.5">
             <label for="q-name" class="text-[15px] font-bold">{{ isAr ? 'الاسم' : 'Name' }} <span class="font-normal text-[#5E5F5F] dark:text-gray-400">{{ isAr ? '(مطلوب)' : '(required)' }}</span></label>
@@ -85,7 +86,7 @@
 
 <script setup>
 import { whatsappLink } from '~/utils/leads'
-import { trackLead } from '~/utils/track'
+import { trackLead, trackContact } from '~/utils/track'
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
@@ -103,6 +104,7 @@ const form = reactive({ name: '', phone: '', email: '', country: 'Egypt', notes:
 const ready = computed(() => !!form.name && !!form.phone && (cart.count.value > 0 || !!form.notes.trim()))
 const sections = computed(() => new Set(cart.items.value.map(i => i.section?.en)).size)
 const busy = ref(false)
+const hp = ref('') // honeypot: real visitors never see or fill it
 const error = ref('')
 const sent = ref(false)
 
@@ -123,7 +125,7 @@ const message = () => [
 
 const sendWhatsapp = () => {
   if (!ready.value) return
-  trackLead({ formName: 'quote_cart_whatsapp', requestType: 'quote', productId: cart.items.value[0]?.familyId })
+  trackContact('whatsapp_click', { formName: 'quote_cart_whatsapp', productId: cart.items.value[0]?.familyId })
   window.open(whatsappLink(message()), '_blank', 'noopener')
 }
 
@@ -142,6 +144,7 @@ const sendMail = async () => {
         categoryTitle: [...new Set(cart.items.value.map(i => i.section.ar))].join('، ') || 'تعدين الذهب',
         productUrl: typeof window !== 'undefined' ? window.location.origin + localePath('/quote') : '',
         message: message(),
+        website: hp.value,
         isQuoteRequest: true
       }
     })
