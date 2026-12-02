@@ -738,7 +738,9 @@ const BLOG_CATEGORY_BY_PRODUCT_CATEGORY = {
   'docking-systems': 'أنظمة التحميل والمستودعات',
   'perimeter-protection': 'الحماية المحيطية',
   'industrial-doors': 'الأبواب الصناعية',
-  'other-products': 'المعدات الثقيلة'
+  'other-products': 'المعدات الثقيلة',
+  'energy-solutions': 'حلول الطاقة',
+  'gold-mining': 'تعدين الذهب'
 }
 
 // بطاقات المقالات بلا نصوصها، وهي مخزّنة في الخادم خمس دقائق

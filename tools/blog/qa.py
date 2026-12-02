@@ -38,7 +38,14 @@ CATEGORIES = {
     'الحماية المحيطية': 'Perimeter Protection',
     'الأبواب الصناعية': 'Industrial Doors',
     'المعدات الثقيلة': 'Heavy Equipment',
+    'حلول الطاقة': 'Energy Solutions',
+    'تعدين الذهب': 'Gold Mining',
+    'التوريد حسب الطلب': 'On-Demand Sourcing',
 }
+# Gold-mining articles address buyers in Africa and the Middle East (owner decision 27 Nov 2026:
+# the section never names Sudan). Every other section addresses Qatar.
+GOLD_CATEGORY = 'تعدين الذهب'
+SABTECH_CATEGORY_NAMES = {'أنظمة التحميل والمستودعات', 'النفايات وإعادة التدوير', 'الحماية المحيطية', 'الأبواب الصناعية', 'المعدات الثقيلة'}
 
 ALLOWED_BRANDS = {'sab tech', 'sabtech', 'inkema', 'beringer', 'garsite'}
 OTHER_BRANDS = [
@@ -47,6 +54,13 @@ OTHER_BRANDS = [
     'strautmann', 'harmony', 'marathon', 'wastequip', 'mil-tek', 'avermann', 'presona', 'macpresse',
     'heald', 'frontier pitts', 'atg access', 'gunnebo', 'boon edam', 'came', 'faac', 'nice ', 'bft ',
     'dormakaba', 'hikvision', 'dahua', 'uveye', 'comm port', 'gatekeeper',
+    # energy: only engine makers may be named (owner decision 27 Nov 2026), not controller,
+    # alternator or panel/inverter brands
+    'deep sea electronics', 'deepsea', 'comap', 'smartgen', 'stamford', 'leroy somer', 'leroy-somer', 'mecc alte',
+    'huawei', 'growatt', 'deye', 'victron', 'longi', 'jinko', 'trina', 'canadian solar', 'ja solar', 'sungrow',
+    # mining equipment makers: no manufacturer names in the gold-mining section
+    'metso', 'sandvik', 'warman', 'weir minerals', 'knelson', 'outotec', 'flsmidth', 'atlas copco', 'epiroc',
+    'liming', 'shanghai zenith', 'jxsc', 'xinhai', 'zoneding', 'henan hongji',
 ]
 
 CERTIFICATIONS = json.loads((Path(__file__).resolve().parent / 'certifications.json').read_text(encoding='utf-8'))
@@ -54,7 +68,7 @@ RATING_CODE = re.compile(r'V/\d{4,5}\[N\d[A-Z]?\]/\d+/\d+:-?\d+(?:\.\d+)?(?:/\d+
 
 ALLOWED_EXTERNAL = (
     'bsigroup.com', 'iso.org', 'astm.org', 'gov.qa', 'mme.gov.qa', 'moi.gov.qa', 'mm.gov.qa',
-    'km.qa', 'kahramaa.qa', 'qcs', 'qna.org.qa', 'wa.me/97451505014', 'tel:+97451505014', 'mailto:info@bestolex.com',
+    'km.qa', 'kahramaa.qa', 'qcs', 'qna.org.qa', 'iec.ch', 'wa.me/97451505014', 'tel:+97451505014', 'mailto:info@bestolex.com',
 )
 
 
@@ -147,6 +161,9 @@ def check_article(path: Path, cat: Catalog, live: list[dict], others: list[dict]
         except ValueError:
             rep.err('structure: publishAt must be ISO 8601 with offset, e.g. 2026-11-22T07:00:00+03:00')
     cat_ar = (a.get('category') or {}).get('ar')
+    gold = cat_ar == GOLD_CATEGORY
+    sabtech = cat_ar in SABTECH_CATEGORY_NAMES
+    rep.stats['section'] = 'gold' if gold else ('sabtech' if sabtech else (cat_ar or '?'))
     if cat_ar not in CATEGORIES:
         rep.err(f'structure: category.ar must be one of {list(CATEGORIES)}')
     elif (a.get('category') or {}).get('en') != CATEGORIES[cat_ar]:
@@ -261,11 +278,18 @@ def check_article(path: Path, cat: Catalog, live: list[dict], others: list[dict]
             if not re.search(r'alt="[^"]{5,}"', tag):
                 rep.err(f'{L} images: every image needs descriptive alt text')
 
-        # Qatar angle and call to action
-        if lang == 'ar' and not re.search(r'قطر|الدوحة', text):
-            rep.err('AR local: mention Qatar/Doha in the body')
-        if lang == 'en' and not re.search(r'Qatar|Doha', text):
-            rep.err('EN local: mention Qatar/Doha in the body')
+        # market angle and call to action: Qatar for every section except gold mining, which
+        # addresses Africa and the Middle East and never names Sudan
+        if gold:
+            if lang == 'ar' and not re.search(r'أفريقيا|إفريقيا|الشرق الأوسط', text):
+                rep.err('AR market: a gold-mining article addresses buyers in Africa and the Middle East; say so')
+            if lang == 'en' and not re.search(r'Africa|Middle East', text):
+                rep.err('EN market: a gold-mining article addresses buyers in Africa and the Middle East; say so')
+        else:
+            if lang == 'ar' and not re.search(r'قطر|الدوحة', text):
+                rep.err('AR local: mention Qatar/Doha in the body')
+            if lang == 'en' and not re.search(r'Qatar|Doha', text):
+                rep.err('EN local: mention Qatar/Doha in the body')
         if not re.search(r'wa\.me/97451505014|/contact|عرض سعر|quotation|quote', content, re.I):
             rep.err(f'{L} cta: end with a quote request (link to /contact or WhatsApp 51505014)')
 
@@ -281,7 +305,10 @@ def check_article(path: Path, cat: Catalog, live: list[dict], others: list[dict]
             (r'\b(?:P1|M50|M40|M30|K12|K8|K4)\b', 'claims: crash rating codes need a certificate for a named model'),
             (r'(?:\d[\d,.]*\s*(?:ريال|ر\.ق|qar|qr\b|\$|usd|دولار|درهم|aed))|(?:(?:qar|qr|\$|usd)\s*\d)', 'prices are not allowed without approval'),
             (r'الأفضل\s+في\s+قطر|الرائد[ةه]|الأول\s+في\s+قطر|best\s+in\s+qatar|\bthe\s+leading\b|\bleading\s+(?:supplier|company|provider|brand|distributor)|number\s+one|no\.\s*1|\bpremier\b|market\s+leader', 'unverifiable superlative'),
-            (r'60\s*(?:hz|هرتز)|220\s*/\s*380', 'electrical supply 60 Hz / 220-380 V is not confirmed for Qatar (task 33)'),
+            (r'60\s*(?:hz|هرتز)|220\s*/\s*380' if sabtech else None, 'electrical supply 60 Hz / 220-380 V is not confirmed for Qatar (task 33)'),
+            (r'السودان|سوداني|\bsudan' if gold else None, 'gold-mining section never names Sudan (owner decision 27 Nov 2026); say Africa and the Middle East'),
+            (r'زئبق|\bmercury\b(?!\s*\()' if gold else None, 'no mercury in the gold-mining section'),
+            (r'(?:\d+(?:[.,]\d+)?\s*(?:g|kg|mg|ppm|غرام|جرام|كجم|ملغ)\s*(?:/|لكل|per)\s*(?:t|ton|tonne|l|liter|litre|طن|لتر))' if gold else None, 'no reagent dosages or chemical process instructions in gold-mining articles'),
             (r'\[يحتاج تأكيد|\btodo\b|lorem|image prompt|data-placeholder|(?<!\d)\[n\d+\](?![/:])|as an ai|كنموذج ذكاء', 'placeholder or AI leftover in text'),
         ]
         # crash-test ratings: only the exact codes of certified models listed in relatedProducts,
@@ -312,6 +339,8 @@ def check_article(path: Path, cat: Catalog, live: list[dict], others: list[dict]
                 rep.err(f'{L} claims: CE marking belongs to SAB TECH products; say so: "{s[:90]}"')
             if re.search(r'25\s*\+|\+\s*25|25\s*(?:عام|سنة|عاماً|years)', sl) and not mentions_sabtech:
                 rep.err(f'{L} claims: 25+ years is SAB TECH\'s experience, not Bestolex\'s: "{s[:90]}"')
+            if gold and re.search(r'سيانيد|cyanide|كاشف|reagent|نترات|nitrate|حمض|acid', sl) and not re.search(r'مرخّص|مرخص|licen[cs]ed', sl):
+                rep.warn(f'{L} chemicals: process chemicals are for licensed operators only; say so and give no procedure: "{s[:90]}"')
             if re.search(r'pas\s*68|iwa\s*14|astm\s*f\s*2656|hcis', sl):
                 rep.warn(f'{L} claims: standard named; allowed only to explain the standard, never as a product rating: "{s[:90]}"')
             if re.search(r'(?:خدمات|ورشة|ورش|إصلاح)\s+(?:الأنظمة\s+|المعدات\s+)?(?:ال)?هيدروليك|hydraulic\s+(?:services|repairs?|workshop)', sl) and not re.search(r'شريك|partner', sl):
@@ -328,7 +357,7 @@ def check_article(path: Path, cat: Catalog, live: list[dict], others: list[dict]
         text_numbers = set()
         for lang in ('ar', 'en'):
             body = strip_html((a.get('content') or {}).get(lang) or '')
-            for m in re.finditer(r'(\d+(?:[.,]\d+)?)\s*(طن|tons?|t\b|كجم|kg|ملم|مم|mm|متر|m\b|كيلوواط|kw|حصان|hp|م/ث|m/s|ثانية|seconds?|cm|سم|%)', body, re.I):
+            for m in re.finditer(r'(\d+(?:[.,]\d+)?)\s*(طن/ساعة|t/h|طن|tons?|t\b|كجم|kg|ملم|مم|mm|متر|m\b|كيلوفولت أمبير|كيلو فولت أمبير|kva|كيلوواط ساعة|kwh|كيلوواط|kw|واط|w\b|فولت|v\b|أمبير ساعة|ah\b|حصان|hp|م/ث|m/s|ثانية|seconds?|cm|سم|%)', body, re.I):
                 n = m.group(1).replace(',', '')
                 if n not in known and n not in {'1', '2', '3', '4', '5', '10', '100'}:
                     text_numbers.add(f'{m.group(1)} {m.group(2)}')
