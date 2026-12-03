@@ -55,9 +55,10 @@
             </form>
           </div>
         </div>
-        <div class="relative flex-[1_1_560px] min-h-[300px] md:min-h-[440px]">
-          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" :alt="isAr ? 'معدات الغسيل وتركيز الذهب من غلاف كتالوج BXC-05: مجاري حلزونية وأجهزة جيج ومركّز طارد مركزي' : 'Washing and gold concentration equipment from the BXC-05 catalogue cover: spirals, jigs and a centrifugal concentrator'"
-            class="absolute inset-0 w-full h-full object-cover gm-mask" style="object-position: 50% 78%" fetchpriority="high">
+        <!-- Owner's 16:9 composite (4 Dec 2026): shown whole, edges faded into the section; mb-16 keeps it above the 64px cut -->
+        <div class="relative flex-[1_1_560px] aspect-video md:aspect-auto md:min-h-[440px] mb-16">
+          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="900" :alt="isAr ? 'معدات لكل مراحل تعدين الذهب: حفارة وشاحنة تعدين ولودر، ومضخة لب، ومجارٍ حلزونية وجيج ومركّز طارد مركزي، وأجهزة مختبر، ومولد وبرج إنارة، ومعدات سلامة' : 'Equipment for every stage of gold mining: drill rig, haul truck and loader, slurry pump, spirals, jig and centrifugal concentrator, laboratory equipment, a generator and light tower, and safety gear'"
+            class="absolute inset-0 w-full h-full object-contain gm-fade" fetchpriority="high">
         </div>
       </div>
     </section>
