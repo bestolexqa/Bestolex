@@ -21,43 +21,28 @@
 
         <div class="mt-8 md:mt-10 grid grid-cols-[minmax(0,1fr)] gap-8 lg:gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] items-start">
 
-          <!-- The film -->
-          <figure v-if="video" class="m-0">
-            <div class="fl-screen relative aspect-video rounded-2xl overflow-hidden bg-black">
-              <iframe
-                v-if="playing && video.youtubeId"
-                :src="`https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0`"
-                :title="t(video.title)"
-                class="absolute inset-0 w-full h-full"
-                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen
-              ></iframe>
-              <video
-                v-else-if="playing"
-                ref="videoEl"
-                :src="video.src"
-                class="absolute inset-0 w-full h-full bg-black"
-                controls
-                autoplay
-                playsinline
-                preload="auto"
-                :aria-label="t(video.title)"
-              ></video>
-              <button v-else type="button" @click="playVideo" class="group absolute inset-0 w-full h-full text-start" :aria-label="isAr ? 'شغّل الفيديو' : 'Play the film'">
-                <img :src="video.poster" :alt="t(video.title)" width="854" height="412" class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-[1.02]" loading="eager" fetchpriority="high" decoding="async">
-                <span aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent"></span>
-                <span class="absolute bottom-0 inset-x-0 p-5 md:p-7 flex items-center gap-4">
-                  <span aria-hidden="true" class="fl-play flex-shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#E99E05] text-[#191919] flex items-center justify-center transition group-hover:scale-105">
-                    <svg class="w-7 h-7 md:w-8 md:h-8 translate-x-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
-                  </span>
-                  <span class="flex flex-col">
-                    <span class="font-display text-lg md:text-2xl font-bold text-white">{{ isAr ? 'شاهد الشاحنة في دقيقة' : 'See the truck in under a minute' }}</span>
-                    <span class="text-sm text-[#D4D5D5]" dir="ltr">0:{{ String(video.seconds).padStart(2, '0') }}</span>
-                  </span>
-                </span>
-              </button>
-            </div>
-            <figcaption class="mt-3 text-sm text-[#A9AAAA]">{{ t(video.note) }}</figcaption>
+          <!-- Actual photo of the trucks; opens that truck's gallery -->
+          <figure v-if="hero" class="m-0">
+            <button type="button" @click="openHero" class="fl-screen group relative block w-full aspect-video rounded-2xl overflow-hidden bg-[#0d0d0d] text-start" :aria-label="isAr ? 'افتح صور الشاحنة رقم ' + hero.unit : 'Open the photos of Truck No. ' + hero.unit">
+              <img
+                :src="hero.src"
+                :srcset="heroSrcset"
+                sizes="(min-width: 1280px) 680px, (min-width: 1024px) 56vw, calc(100vw - 2.5rem)"
+                :width="hero.w"
+                :height="hero.h"
+                :alt="t(hero.alt)"
+                class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-[1.02]"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              >
+              <span aria-hidden="true" class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/55 to-transparent"></span>
+              <span class="absolute bottom-2.5 right-2.5 md:bottom-4 md:right-4 inline-flex items-center gap-1.5 md:gap-2 rounded-full bg-[#191919]/85 backdrop-blur px-3 py-1.5 md:px-3.5 md:py-2 text-xs md:text-sm font-bold text-white transition group-hover:bg-[#E99E05] group-hover:text-[#191919]">
+                <svg class="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 0 1 2-2h.93a2 2 0 0 0 1.66-.9l.82-1.2A2 2 0 0 1 10.07 4h3.86a2 2 0 0 1 1.66.9l.82 1.2a2 2 0 0 0 1.66.9H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z" /><circle cx="12" cy="13" r="3.5" /></svg>
+                {{ isAr ? 'صور الشاحنات الفعلية' : 'Photos of the actual trucks' }}
+              </span>
+            </button>
+            <figcaption class="mt-3 text-sm text-[#A9AAAA]">{{ t(hero.caption) }}</figcaption>
           </figure>
 
           <!-- The four units, each with its hour meter -->
@@ -493,7 +478,8 @@ const t = (v) => (v && typeof v === 'object' ? (v[loc.value] ?? v.ar ?? '') : (v
 
 const fleet = computed(() => props.product.fleet)
 const units = computed(() => fleet.value.units || [])
-const video = computed(() => fleet.value.video || null)
+const hero = computed(() => fleet.value.hero || null)
+const heroSrcset = computed(() => (hero.value?.widths || []).map(w => `${hero.value.pattern.replace('{w}', w)} ${w}w`).join(', '))
 const faq = computed(() => props.product.faq?.[loc.value] || [])
 const NR = ['Not recorded', 'غير مسجّل']
 const isNR = (v) => NR.includes(String(v || '').trim())
@@ -506,16 +492,6 @@ const heroLine = computed(() => isAr.value
 const meterDigits = (u) => {
   const [whole, tenth] = String(u.meter || '').replace(/,/g, '').split('.')
   return { whole: (whole || '').padStart(5, '0').split(''), tenth: tenth || '' }
-}
-
-// The film plays only after the visitor presses play (no autoplay, no download before that).
-const playing = ref(false)
-const videoEl = ref(null)
-const playVideo = () => {
-  playing.value = true
-  try {
-    $fetch('/api/analytics/track', { method: 'POST', body: { event_type: 'video_play', target_name: props.product.id } })
-  } catch (e) {}
 }
 
 // Selection shared by the cards, the table and the form.
@@ -571,6 +547,14 @@ const openUnit = (n) => {
     window.history.replaceState({ ...window.history.state }, '', url.toString())
   }
   nextTick(() => scrollTo('details'))
+}
+// The hero photo opens its truck's gallery at that photo, full screen.
+const openHero = () => {
+  const h = hero.value
+  if (!h) return
+  setActive(h.unit)
+  photoIdx[h.unit] = h.galleryIndex || 0
+  lightbox.value = true
 }
 const requestUnit = (n) => {
   if (!isSelected(n)) toggle(n)

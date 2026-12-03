@@ -9263,6 +9263,7 @@
         "image": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
         "coverImage": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
         "cardImage": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
+        "ogImage": "/products/garsite-aircraft-refuellers/hero/truck-1-fleet-share.jpg",
         "images": [
           "/products/garsite-aircraft-refuellers/truck-1/card.webp",
           "/products/garsite-aircraft-refuellers/truck-2/card.webp",
@@ -11494,18 +11495,26 @@
               }
             }
           ],
-          "video": {
-            "src": "/videos/bestolex-garsite-aircraft-refuellers.mp4",
-            "poster": "/products/garsite-aircraft-refuellers/video-poster.webp",
-            "seconds": 52,
-            "youtubeId": null,
-            "title": {
-              "en": "Garsite 10,000-gallon aircraft refueller: promotional film",
-              "ar": "شاحنة تزويد الطائرات بالوقود Garsite سعة 10,000 جالون: فيديو تعريفي"
+          "hero": {
+            "src": "/products/garsite-aircraft-refuellers/hero/truck-1-fleet-1280.webp",
+            "widths": [
+              640,
+              960,
+              1280,
+              1600
+            ],
+            "pattern": "/products/garsite-aircraft-refuellers/hero/truck-1-fleet-{w}.webp",
+            "w": 1600,
+            "h": 900,
+            "unit": 1,
+            "galleryIndex": 1,
+            "alt": {
+              "en": "Garsite 10,000-gallon aircraft refueler Truck No. 1 (F-251) in the Doha yard, with the other trucks beside it",
+              "ar": "شاحنة تزويد الطائرات بالوقود Garsite سعة 10,000 جالون، الشاحنة رقم 1 (F-251)، في ساحة الدوحة وبجانبها الشاحنات الأخرى"
             },
-            "note": {
-              "en": "Promotional film. The photos further down are of the actual trucks.",
-              "ar": "فيديو تعريفي. الصور في الأسفل للشاحنات الفعلية."
+            "caption": {
+              "en": "Actual photo: Truck No. 1 (F-251) in the Doha yard, with the other trucks beside it.",
+              "ar": "صورة فعلية: الشاحنة رقم 1 (F-251) في ساحة الدوحة، وبجانبها الشاحنات الأخرى."
             }
           },
           "facts": [
