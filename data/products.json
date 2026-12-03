@@ -9270,12 +9270,12 @@
           "/products/garsite-aircraft-refuellers/truck-4/card.webp"
         ],
         "description": {
-          "en": "Four used 2011 Garsite aircraft refuelers that previously operated at Hamad International Airport in Qatar. Each is an aviation fuel truck with a 10,000 US gallon (about 37,854 litre) tank for Jet A / Jet A-1, a six-cylinder QSC240 diesel engine and a 3000HS transmission on an RF10RD-1-1C chassis rated at 105,000 lb GVWR. Recorded hours run from about 4,645 to 6,093. The trucks are in Doha, Qatar, open to inspection before purchase, sold singly or as a set of four, and shipped to any country.",
-          "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، موديل 2011، عملت سابقاً في مطار حمد الدولي في قطر. كل منها شاحنة وقود طيران بخزان سعته 10,000 جالون أمريكي (نحو 37,854 لتراً) لوقود Jet A / Jet A-1، ومحرك ديزل QSC240 بست أسطوانات، وناقل حركة 3000HS، على شاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093 ساعة. الشاحنات في الدوحة، قطر، ومتاحة للمعاينة قبل الشراء، وتُباع منفردة أو مجموعة من أربع، ونشحنها إلى أي دولة."
+          "en": "Four used 2011 Garsite aircraft refuelers that previously operated at Hamad International Airport in Qatar. Each is an aviation fuel truck with a 10,000 US gallon (about 37,854 litre) 304 stainless steel tank for Jet A / Jet A-1, a six-cylinder QSC240 diesel engine and a 3000HS transmission on an RF10RD-1-1C chassis rated at 105,000 lb GVWR. Recorded hours run from about 4,645 to 6,093. The trucks are in Doha, Qatar, open to inspection before purchase, sold singly or as a set of four, and shipped to any country.",
+          "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، موديل 2011، عملت سابقاً في مطار حمد الدولي في قطر. كل منها شاحنة وقود طيران بخزان من الفولاذ المقاوم للصدأ 304 سعته 10,000 جالون أمريكي (نحو 37,854 لتراً) لوقود Jet A / Jet A-1، ومحرك ديزل QSC240 بست أسطوانات، وناقل حركة 3000HS، على شاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093 ساعة. الشاحنات في الدوحة، قطر، ومتاحة للمعاينة قبل الشراء، وتُباع منفردة أو مجموعة من أربع، ونشحنها إلى أي دولة."
         },
         "summary": {
-          "en": "Four used 2011 Garsite aircraft refuelers (aviation fuel trucks), each with a 10,000 US gallon (37,854 L) tank for Jet A / Jet A-1, previously operated at Hamad International Airport, Qatar. Recorded hours run from about 4,645 to 6,093. All four are in Doha, open to inspection, sold singly or together, and shipped to any country.",
-          "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، موديل 2011، في كل منها خزان سعته 10,000 جالون أمريكي (37,854 لتراً) لوقود الطائرات Jet A / Jet A-1، وعملت سابقاً في مطار حمد الدولي في قطر. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093. الأربع في الدوحة ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة."
+          "en": "Four used 2011 Garsite aircraft refuelers (aviation fuel trucks), each with a 10,000 US gallon (37,854 L) 304 stainless steel tank for Jet A / Jet A-1, previously operated at Hamad International Airport, Qatar. Recorded hours run from about 4,645 to 6,093. All four are in Doha, open to inspection, sold singly or together, and shipped to any country.",
+          "ar": "أربع شاحنات Garsite مستعملة لتزويد الطائرات بالوقود، موديل 2011، في كل منها خزان من الفولاذ المقاوم للصدأ 304 سعته 10,000 جالون أمريكي (37,854 لتراً) لوقود الطائرات Jet A / Jet A-1، وعملت سابقاً في مطار حمد الدولي في قطر. ساعات التشغيل المسجلة من نحو 4,645 إلى 6,093. الأربع في الدوحة ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة."
         },
         "stats": {
           "en": [
@@ -9338,6 +9338,10 @@
               "value": "10,000 US gallons (~37,854 litres) each"
             },
             {
+              "label": "Tank material",
+              "value": "304 stainless steel"
+            },
+            {
               "label": "Aviation fuel meter",
               "value": "10MSD-2, 300 GPM / 150 PSI"
             },
@@ -9392,6 +9396,10 @@
               "value": "10,000 جالون أمريكي (نحو 37,854 لتراً) لكل شاحنة"
             },
             {
+              "label": "مادة الخزان",
+              "value": "فولاذ مقاوم للصدأ (ستانلس) 304"
+            },
+            {
               "label": "عداد وقود الطيران",
               "value": "10MSD-2، 300 جالون/دقيقة / 150 PSI"
             },
@@ -9443,7 +9451,7 @@
             },
             {
               "q": "How do the four trucks differ?",
-              "a": "All four are 2011 Garsite refuelers with a 10,000 US gallon tank, a QSC240 engine, a 3000HS transmission and an RF10RD-1-1C chassis rated at 105,000 lb GVWR. They differ in recorded hours (about 4,644.5, 5,055.9, 5,865 and 6,093), in serial numbers and in what each unit's record lists: Trucks 2, 3 and 4 list a CDF-230P filter monitor with 27 elements rated up to 810 US GPM, and Trucks 3 and 4 list an SA-240 304 stainless steel tank. The comparison table shows every recorded value side by side."
+              "a": "All four are 2011 Garsite refuelers with a 10,000 US gallon 304 stainless steel tank, a QSC240 engine, a 3000HS transmission and an RF10RD-1-1C chassis rated at 105,000 lb GVWR. They differ in recorded hours (about 4,644.5, 5,055.9, 5,865 and 6,093), in serial numbers and in what each unit's record lists: Trucks 2, 3 and 4 list a CDF-230P filter monitor with 27 elements rated up to 810 US GPM. The comparison table shows every recorded value side by side."
             },
             {
               "q": "Which truck has the fewest operating hours?",
@@ -9481,7 +9489,7 @@
             },
             {
               "q": "ما الفرق بين الشاحنات الأربع؟",
-              "a": "الأربع شاحنات Garsite موديل 2011، في كل منها خزان سعته 10,000 جالون أمريكي، ومحرك QSC240، وناقل حركة 3000HS، وشاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. وتختلف في ساعات التشغيل المسجلة (نحو 4,644.5 و5,055.9 و5,865 و6,093)، وفي الأرقام التسلسلية وفيما يذكره سجل كل شاحنة: الشاحنات 2 و3 و4 يذكر سجلها وعاء فلترة CDF-230P بـ27 عنصراً حتى 810 جالون/دقيقة، والشاحنتان 3 و4 خزانهما من الفولاذ المقاوم للصدأ SA-240 304. ويعرض جدول المقارنة كل القيم المسجلة جنباً إلى جنب."
+              "a": "الأربع شاحنات Garsite موديل 2011، في كل منها خزان من الفولاذ المقاوم للصدأ 304 سعته 10,000 جالون أمريكي، ومحرك QSC240، وناقل حركة 3000HS، وشاسيه RF10RD-1-1C بوزن إجمالي مقنن 105,000 رطل. وتختلف في ساعات التشغيل المسجلة (نحو 4,644.5 و5,055.9 و5,865 و6,093)، وفي الأرقام التسلسلية وفيما يذكره سجل كل شاحنة: الشاحنات 2 و3 و4 يذكر سجلها وعاء فلترة CDF-230P بـ27 عنصراً حتى 810 جالون/دقيقة. ويعرض جدول المقارنة كل القيم المسجلة جنباً إلى جنب."
             },
             {
               "q": "أي شاحنة هي الأقل ساعات تشغيل؟",
@@ -9541,8 +9549,8 @@
               },
               "meter": "4,644.5",
               "highlight": {
-                "en": "The fewest recorded hours of the four, about 4,644.5. Garsite package 10MS-800A-FL-AEDAS, serial 6427, built February 2011. Its record lists filtration without an element count and does not list the tank material, so check both at the inspection.",
-                "ar": "الأقل ساعات تشغيل بين الأربع، نحو 4,644.5 ساعة مسجلة. حزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6427، من تصنيع فبراير 2011. يذكر سجلها الفلترة دون عدد العناصر ولا يذكر مادة الخزان، فيُتحقق منهما في المعاينة."
+                "en": "The fewest recorded hours of the four, about 4,644.5. 304 stainless steel tank and Garsite package 10MS-800A-FL-AEDAS, serial 6427, built February 2011. Its record lists filtration without an element count, so check it at the inspection.",
+                "ar": "الأقل ساعات تشغيل بين الأربع، نحو 4,644.5 ساعة مسجلة. خزان من الفولاذ المقاوم للصدأ 304، وحزمة جارسيت 10MS-800A-FL-AEDAS برقم تسلسلي 6427، من تصنيع فبراير 2011. يذكر سجلها الفلترة دون عدد العناصر، فيُتحقق منه في المعاينة."
               },
               "card": "/products/garsite-aircraft-refuellers/truck-1/card.webp",
               "gallery": [
@@ -9733,7 +9741,7 @@
                   },
                   {
                     "label": "Tank material",
-                    "value": "Not recorded"
+                    "value": "304 stainless steel"
                   },
                   {
                     "label": "Tank serial (VIN)",
@@ -9819,7 +9827,7 @@
                   },
                   {
                     "label": "مادة الخزان",
-                    "value": "غير مسجّل"
+                    "value": "فولاذ مقاوم للصدأ (ستانلس) 304"
                   },
                   {
                     "label": "الرقم التسلسلي للخزان (VIN)",
@@ -9899,8 +9907,8 @@
               },
               "meter": "5,055.9",
               "highlight": {
-                "en": "About 5,055.9 recorded hours, the fewest among the trucks with the 27-element CDF-230P filter monitor (up to 810 US GPM). Chassis and tank built January 2011. Its record does not list the Garsite package serial or the tank material.",
-                "ar": "نحو 5,055.9 ساعة مسجلة، وهي الأقل بين الشاحنات المزودة بوعاء الفلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة). الشاسيه والخزان من تصنيع يناير 2011. لا يذكر سجلها الرقم التسلسلي لحزمة جارسيت ولا مادة الخزان."
+                "en": "About 5,055.9 recorded hours, the fewest among the trucks with the 27-element CDF-230P filter monitor (up to 810 US GPM). 304 stainless steel tank; chassis and tank built January 2011. Its record does not list the Garsite package serial.",
+                "ar": "نحو 5,055.9 ساعة مسجلة، وهي الأقل بين الشاحنات المزودة بوعاء الفلترة CDF-230P بـ27 عنصراً (حتى 810 جالون/دقيقة). خزانها من الفولاذ المقاوم للصدأ 304، والشاسيه والخزان من تصنيع يناير 2011. لا يذكر سجلها الرقم التسلسلي لحزمة جارسيت."
               },
               "card": "/products/garsite-aircraft-refuellers/truck-2/card.webp",
               "gallery": [
@@ -10102,7 +10110,7 @@
                   },
                   {
                     "label": "Tank material",
-                    "value": "Not recorded"
+                    "value": "304 stainless steel"
                   },
                   {
                     "label": "Tank serial (VIN)",
@@ -10188,7 +10196,7 @@
                   },
                   {
                     "label": "مادة الخزان",
-                    "value": "غير مسجّل"
+                    "value": "فولاذ مقاوم للصدأ (ستانلس) 304"
                   },
                   {
                     "label": "الرقم التسلسلي للخزان (VIN)",
@@ -10259,8 +10267,8 @@
                 "ar": "الشاحنة رقم 3"
               },
               "tag": {
-                "en": "Stainless steel tank",
-                "ar": "خزان مقاوم للصدأ"
+                "en": "27-element filtration",
+                "ar": "فلترة 27 عنصراً"
               },
               "hours": {
                 "en": "5,865 h",
@@ -10650,8 +10658,8 @@
                 "ar": "الشاحنة رقم 4"
               },
               "tag": {
-                "en": "Stainless steel tank",
-                "ar": "خزان مقاوم للصدأ"
+                "en": "27-element filtration",
+                "ar": "فلترة 27 عنصراً"
               },
               "hours": {
                 "en": "6,093 h",
@@ -11222,24 +11230,10 @@
                     "en": "Tank material",
                     "ar": "مادة الخزان"
                   },
-                  "values": [
-                    {
-                      "en": "Not recorded",
-                      "ar": "غير مسجّل"
-                    },
-                    {
-                      "en": "Not recorded",
-                      "ar": "غير مسجّل"
-                    },
-                    {
-                      "en": "SA-240 304 stainless steel",
-                      "ar": "فولاذ مقاوم للصدأ SA-240 304"
-                    },
-                    {
-                      "en": "SA-240 304 stainless steel",
-                      "ar": "فولاذ مقاوم للصدأ SA-240 304"
-                    }
-                  ]
+                  "all": {
+                    "en": "304 stainless steel",
+                    "ar": "فولاذ مقاوم للصدأ (ستانلس) 304"
+                  }
                 },
                 {
                   "label": {
@@ -11537,12 +11531,12 @@
             },
             {
               "label": {
-                "en": "Tank capacity",
-                "ar": "سعة الخزان"
+                "en": "Tank",
+                "ar": "الخزان"
               },
               "value": {
-                "en": "10,000 US gallons (37,854 litres) each",
-                "ar": "10,000 جالون أمريكي (37,854 لتراً) لكل شاحنة"
+                "en": "10,000 US gallons (37,854 litres) each, 304 stainless steel",
+                "ar": "10,000 جالون أمريكي (37,854 لتراً) لكل شاحنة، من الفولاذ المقاوم للصدأ 304"
               }
             },
             {
