@@ -23,7 +23,9 @@
           <label :for="id('country')" class="text-[15px] font-bold">{{ isAr ? 'الدولة' : 'Country' }}</label>
           <select :id="id('country')" v-model="f.country" class="qq-input" :aria-invalid="!!err.country" :aria-describedby="err.country ? id('country-err') : undefined">
             <option value="" disabled>{{ isAr ? 'اختر الدولة' : 'Choose the country' }}</option>
-            <option v-for="c in LEAD_COUNTRIES" :key="c.id" :value="c.id">{{ isAr ? c.ar : c.en }}</option>
+            <optgroup v-for="g in groups" :key="g.id" :label="g.label">
+              <option v-for="c in g.countries" :key="c.id" :value="c.id">{{ countryOption(c, locale) }}</option>
+            </optgroup>
             <option :value="OTHER_COUNTRY">{{ isAr ? 'بلد آخر' : 'Other country' }}</option>
           </select>
           <p v-if="err.country" :id="id('country-err')" class="qq-err">{{ err.country }}</p>
@@ -50,7 +52,7 @@
 import { requestNumber } from '~/utils/leads'
 import { trackLead, trackEvent } from '~/utils/track'
 import { getAttribution } from '~/utils/attribution'
-import { LEAD_COUNTRIES, OTHER_COUNTRY, countryLabel, nextPhone } from '~/utils/countries'
+import { OTHER_COUNTRY, countryGroups, countryOption, countryLabel, nextPhone } from '~/utils/countries'
 
 const props = defineProps({
   product: { type: Object, required: true },
@@ -60,6 +62,7 @@ const props = defineProps({
 })
 
 const isAr = computed(() => props.locale === 'ar')
+const groups = computed(() => countryGroups(props.locale))
 const t = (v) => (v && typeof v === 'object' ? (v[props.locale] || v.ar || '') : (v || ''))
 const id = (k) => `qq-${props.product.id}-${k}`
 const L = (ar, en) => (isAr.value ? ar : en)

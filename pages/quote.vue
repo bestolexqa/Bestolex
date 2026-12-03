@@ -76,7 +76,9 @@
             <label for="q-country" class="text-[15px] font-bold">{{ isAr ? 'الدولة' : 'Country' }} <span class="font-normal text-[#5E5F5F] dark:text-gray-400">{{ req }}</span></label>
             <select id="q-country" v-model="form.country" class="gm-input" :aria-invalid="!!errors.country" :aria-describedby="errors.country ? 'q-country-err' : undefined">
               <option value="" disabled>{{ isAr ? 'اختر الدولة' : 'Choose the country' }}</option>
-              <option v-for="c in LEAD_COUNTRIES" :key="c.id" :value="c.id">{{ isAr ? c.ar : c.en }}</option>
+              <optgroup v-for="g in groups" :key="g.id" :label="g.label">
+                <option v-for="c in g.countries" :key="c.id" :value="c.id">{{ countryOption(c, locale) }}</option>
+              </optgroup>
               <option :value="OTHER_COUNTRY">{{ isAr ? 'بلد آخر' : 'Other country' }}</option>
             </select>
             <p v-if="errors.country" id="q-country-err" class="gm-err">{{ errors.country }}</p>
@@ -155,13 +157,14 @@
 import { whatsappLink, requestNumber } from '~/utils/leads'
 import { trackLead, trackEvent } from '~/utils/track'
 import { getAttribution } from '~/utils/attribution'
-import { LEAD_COUNTRIES, OTHER_COUNTRY, countryLabel, nextPhone } from '~/utils/countries'
+import { OTHER_COUNTRY, countryGroups, countryOption, countryLabel, nextPhone } from '~/utils/countries'
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
 const router = useRouter()
 const cart = useQuoteCart()
 const isAr = computed(() => locale.value === 'ar')
+const groups = computed(() => countryGroups(locale.value))
 const t = (v) => (v && typeof v === 'object' ? (v[locale.value] || v.ar || '') : (v || ''))
 const req = computed(() => (isAr.value ? '(مطلوب)' : '(required)'))
 const opt = computed(() => (isAr.value ? '(اختياري)' : '(optional)'))
