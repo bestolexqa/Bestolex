@@ -40,7 +40,7 @@
           </div>
         </div>
         <div class="relative flex-[1_1_560px] min-h-[280px] md:min-h-[440px]">
-          <img v-if="stage.cover" :src="stage.cover" :alt="isAr ? `معدات ${t(stage.title)} من غلاف كتالوج ${stage.code}` : `${t(stage.title)} equipment from the ${stage.code} catalogue cover`"
+          <img v-if="stage.cover" :src="stage.cover" :srcset="goldSrcset(stage.cover)" sizes="(min-width: 768px) 50vw, 100vw" :alt="isAr ? `معدات ${t(stage.title)} من غلاف كتالوج ${stage.code}` : `${t(stage.title)} equipment from the ${stage.code} catalogue cover`"
             class="absolute inset-0 w-full h-full object-cover gm-mask" style="object-position: 50% 80%" fetchpriority="high">
         </div>
       </div>
@@ -122,7 +122,7 @@
         <div class="grid gap-7 grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))]">
           <NuxtLink v-for="s in stage.next" :key="s.id" :to="localePath(`/gold-mining/${s.id}`)" class="gm-card flex items-center gap-[18px] text-[#191919] dark:text-white">
             <div class="gm-frame flex-[0_0_132px] aspect-[4/3] border border-[#E1E3E3] dark:border-gray-600 rounded-xl overflow-hidden bg-white transition">
-              <img :src="s.image" :alt="t(s.title)" loading="lazy" class="w-full h-full object-cover block">
+              <img :src="goldSmall(s.image)" :alt="t(s.title)" loading="lazy" decoding="async" class="w-full h-full object-cover block">
             </div>
             <div class="flex flex-col gap-1.5 min-w-0">
               <h3 class="m-0 font-display font-semibold text-xl">{{ t(s.title) }}</h3>
@@ -150,6 +150,7 @@
 
 <script setup>
 import { whatsappLink } from '~/utils/leads'
+import { goldSrcset, goldSmall } from '~/utils/img'
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
@@ -204,6 +205,7 @@ useSeoMeta({
   robots: () => (stage.value.cards.length ? 'index, follow' : 'noindex, follow')
 })
 useHead(() => ({
+  link: stage.value?.cover ? [{ rel: 'preload', as: 'image', href: stage.value.cover, imagesrcset: goldSrcset(stage.value.cover), imagesizes: '(min-width: 768px) 50vw, 100vw', fetchpriority: 'high', key: 'hero-preload' }] : [],
   script: [{
     type: 'application/ld+json',
     innerHTML: JSON.stringify({
