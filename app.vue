@@ -46,12 +46,23 @@ const siteGraph = JSON.stringify({
   ]
 })
 
+const { locale } = useI18n()
+const fontPreloads = computed(() => {
+  const sub = locale.value === 'ar' ? 'arabic' : 'latin'
+  return [`/fonts/tajawal-${sub}-400-normal.woff2`, `/fonts/changa-${sub}-wght-normal.woff2`]
+    .map(href => ({ rel: 'preload', as: 'font', type: 'font/woff2', href, crossorigin: '', key: href }))
+})
+
 useHead(() => ({
   htmlAttrs: {
     lang: i18nHead.value.htmlAttrs?.lang,
     dir: i18nHead.value.htmlAttrs?.dir
   },
-  link: [...(i18nHead.value.link || [])],
+  link: [
+    ...(i18nHead.value.link || []),
+    // The body font and the heading font of the page's language, fetched before the CSS asks for them.
+    ...fontPreloads.value
+  ],
   meta: [...(i18nHead.value.meta || [])],
   script: [{ type: 'application/ld+json', key: 'ld-site', innerHTML: siteGraph }]
 }))

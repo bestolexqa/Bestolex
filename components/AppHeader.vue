@@ -141,7 +141,7 @@
         <NuxtLink :to="localePath('/about')" class="hover:text-primary dark:hover:text-primary transition font-medium whitespace-nowrap" active-class="text-primary">{{ t('about') }}</NuxtLink>
 
         <!-- Blog Multi-Level Dropdown (Desktop) -->
-        <div class="group">
+        <div class="group" @mouseenter="blogMenuSeen = true" @focusin="blogMenuSeen = true">
           <NuxtLink :to="localePath('/blog')" class="hover:text-primary dark:hover:text-primary transition font-medium flex items-center gap-1" active-class="text-primary">
             {{ locale === 'ar' ? 'المدونة' : 'Blog' }}
             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transition-transform group-hover:rotate-180 duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -207,7 +207,9 @@
                     class="p-3 bg-white dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 hover:border-primary/50 dark:hover:border-primary/50 transition flex items-center gap-3 group/art shadow-sm hover:shadow"
                   >
                     <img 
-                      :src="art.image" 
+                      :src="blogMenuSeen ? art.image : undefined"
+                      loading="lazy"
+                      decoding="async" 
                       :alt="art.title?.[locale] || art.title_ar || (locale === 'ar' ? 'صورة المقال' : 'Article Image')"
                       class="w-12 h-12 rounded-lg object-cover flex-shrink-0 bg-gray-100 dark:bg-gray-700 group-hover/art:scale-105 transition"
                     >
@@ -525,6 +527,9 @@ const blogCategories = computed(() => {
 })
 
 const activeBlogCategory = ref('')
+// Article thumbnails in the blog menu load only once the menu is first opened (batch 2: they were
+// fetched on every page).
+const blogMenuSeen = ref(false)
 watch(blogCategories, (list) => {
   if (list.length && !list.some(c => c.name_ar === activeBlogCategory.value)) {
     activeBlogCategory.value = list[0].name_ar

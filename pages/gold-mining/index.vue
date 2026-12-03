@@ -56,7 +56,7 @@
           </div>
         </div>
         <div class="relative flex-[1_1_560px] min-h-[300px] md:min-h-[440px]">
-          <img src="/gold-mining/hero.webp" :alt="isAr ? 'معدات الغسيل وتركيز الذهب من غلاف كتالوج BXC-05: مجاري حلزونية وأجهزة جيج ومركّز طارد مركزي' : 'Washing and gold concentration equipment from the BXC-05 catalogue cover: spirals, jigs and a centrifugal concentrator'"
+          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" :alt="isAr ? 'معدات الغسيل وتركيز الذهب من غلاف كتالوج BXC-05: مجاري حلزونية وأجهزة جيج ومركّز طارد مركزي' : 'Washing and gold concentration equipment from the BXC-05 catalogue cover: spirals, jigs and a centrifugal concentrator'"
             class="absolute inset-0 w-full h-full object-cover gm-mask" style="object-position: 50% 78%" fetchpriority="high">
         </div>
       </div>
@@ -85,7 +85,7 @@
                 <span v-if="s.licensed" class="text-sm font-bold border border-[#191919] dark:border-gray-300 rounded-md px-2.5 py-0.5">{{ isAr ? 'للجهات المرخّصة فقط' : 'Licensed buyers only' }}</span>
               </div>
               <!-- Mobile: a small photo beside the title keeps each stage row short -->
-              <img :src="s.image" alt="" aria-hidden="true" loading="lazy" class="md:hidden flex-none w-[84px] h-[64px] rounded-[10px] bg-[#EEF0F0] object-cover">
+              <img :src="goldSmall(s.image)" alt="" aria-hidden="true" loading="lazy" decoding="async" class="md:hidden flex-none w-[84px] h-[64px] rounded-[10px] bg-[#EEF0F0] object-cover">
               </div>
               <p class="m-0 text-[16px] md:text-[17px] leading-[1.8] text-[#444545] dark:text-gray-300 max-w-[560px]">{{ t(s.short) }}</p>
               <div class="flex flex-wrap items-baseline gap-x-7 gap-y-3">
@@ -96,7 +96,7 @@
               </div>
             </div>
             <div class="hidden md:block flex-[0_1_320px] aspect-[16/10] rounded-[14px] overflow-hidden bg-[#EEF0F0]">
-              <img :src="s.image" :alt="t(s.title)" loading="lazy" class="w-full h-full object-cover">
+              <img :src="s.image" :srcset="goldSrcset(s.image)" sizes="320px" :alt="t(s.title)" loading="lazy" decoding="async" class="w-full h-full object-cover">
             </div>
           </li>
         </ol>
@@ -115,7 +115,7 @@
         </div>
         <div class="grid gap-5 grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))]">
           <NuxtLink v-for="s in support" :key="s.id" :to="localePath(`/gold-mining/${s.id}`)" class="flex flex-col text-white bg-[#222323] border border-[#343535] rounded-[14px] overflow-hidden hover:border-[#E99E05] transition">
-            <img :src="s.image" :alt="t(s.title)" loading="lazy" class="w-full aspect-video object-cover block">
+            <img :src="s.image" :srcset="goldSrcset(s.image)" sizes="(min-width: 768px) 380px, 100vw" :alt="t(s.title)" loading="lazy" decoding="async" class="w-full aspect-video object-cover block">
             <div class="px-5 pt-5 pb-6 flex flex-col gap-2.5">
               <span class="font-display font-medium text-[15px] text-[#B9BABA]">{{ s.code.replace(' · ', isAr ? ' و ' : ' & ') }}</span>
               <h3 class="m-0 font-display font-semibold text-[23px] leading-[1.3]">{{ t(s.title) }}</h3>
@@ -134,7 +134,7 @@
               <h3 class="m-0 font-display font-semibold text-[25px] leading-[1.3]">{{ isAr ? 'المعدات الثقيلة' : 'Heavy equipment' }}</h3>
               <p class="m-0 text-base leading-[1.75] text-[#C4C5C5]">{{ isAr ? 'شاحنات تعدين، ورافعات على شاحنات، ولوادر للمناجم تحت الأرض، نورّدها حسب الطلب.' : 'Mining trucks, truck-mounted cranes and underground loaders, supplied on request.' }}</p>
             </div>
-            <img src="/gold-mining/support/heavy-equipment.webp" :alt="isAr ? 'شاحنة تعدين ورافعة على شاحنة من غلاف كتالوج BXH-01' : 'Mining truck and truck-mounted crane from the BXH-01 catalogue cover'" loading="lazy" class="flex-[1_1_240px] min-w-0 h-60 object-cover block">
+            <img src="/gold-mining/support/heavy-equipment.webp" :srcset="goldSrcset('/gold-mining/support/heavy-equipment.webp')" sizes="(min-width: 768px) 300px, 100vw" decoding="async" :alt="isAr ? 'شاحنة تعدين ورافعة على شاحنة من غلاف كتالوج BXH-01' : 'Mining truck and truck-mounted crane from the BXH-01 catalogue cover'" loading="lazy" class="flex-[1_1_240px] min-w-0 h-60 object-cover block">
           </NuxtLink>
           <NuxtLink :to="localePath('/products/category/energy-solutions')" class="flex flex-wrap text-white bg-[#222323] border border-[#343535] rounded-[14px] overflow-hidden hover:border-[#E99E05] transition">
             <div class="flex-[1_1_260px] p-7 flex flex-col gap-3 justify-center">
@@ -204,6 +204,7 @@
 <script setup>
 import { whatsappLink } from '~/utils/leads'
 import { rowId } from '~/utils/miningUi'
+import { goldSrcset, goldSmall } from '~/utils/img'
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
@@ -255,6 +256,8 @@ const desc = computed(() => isAr.value
   : 'Gold mining equipment for every stage, from exploration and drilling to crushing, gold concentration, processing and smelting. Supply to the Middle East and Africa.')
 useSeoMeta({ title, description: desc, ogTitle: title, ogDescription: desc, ogImage: `${SITE}/gold-mining/hero.webp`, ogType: 'website', twitterCard: 'summary_large_image' })
 useHead(() => ({
+  // The hero is the largest element on phones: fetch it with the HTML (batch 2, LCP).
+  link: [{ rel: 'preload', as: 'image', href: '/gold-mining/hero.webp', imagesrcset: goldSrcset('/gold-mining/hero.webp'), imagesizes: '(min-width: 768px) 50vw, 100vw', fetchpriority: 'high', key: 'hero-preload' }],
   script: [{
     type: 'application/ld+json',
     innerHTML: JSON.stringify({

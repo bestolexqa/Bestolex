@@ -24,6 +24,8 @@ export default defineNuxtConfig({
     '/api/admin/migrate-cdn': { isr: false, vercel: { maxDuration: 120 } },
     // Basic security headers on every response (item 25). A Content-Security-Policy comes later,
     // once GTM/GA4 and the CDN hosts are final.
+    // Font files never change under the same name: cache them for a year.
+    '/fonts/**': { headers: { 'Cache-Control': 'public, max-age=31536000, immutable' } },
     '/**': {
       headers: {
         'X-Content-Type-Options': 'nosniff',
@@ -81,7 +83,6 @@ export default defineNuxtConfig({
     '@nuxtjs/tailwindcss',
     '@nuxtjs/i18n',
     '@vueuse/nuxt',
-    '@nuxtjs/supabase',
     '@nuxt/image'
   ],
   image: {
@@ -124,13 +125,9 @@ export default defineNuxtConfig({
     baseUrl: 'https://www.bestolex.com',
     detectBrowserLanguage: false
   },
-  supabase: {
-    url: process.env.SUPABASE_URL || 'https://example.supabase.co',
-    // SUPABASE_KE is the historical, misspelled name of this variable in Vercel
-    key: process.env.SUPABASE_KEY || process.env.SUPABASE_KE || 'example-key',
-    redirect: false
-  },
+
   css: [
+    '~/assets/css/fonts.css',
     'aos/dist/aos.css',
     '~/assets/css/design-system.css'
   ],
@@ -150,9 +147,8 @@ export default defineNuxtConfig({
         { name: 'twitter:card', content: 'summary_large_image' }
       ],
       link: [
-        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Changa:wght@500;600;700;800&family=Tajawal:wght@300;400;500;700;800;900&display=swap' },
+        // Fonts are self-hosted (assets/css/fonts.css, public/fonts); the two files each page needs first are
+        // preloaded per language in app.vue. The Google Fonts stylesheet blocked rendering for ~0.8 s on mobile.
         // Icons drawn from the brand's own Logo/Icon/icon.svg (Illustrator paths, #E99E05 and #6F7070).
         // The BX mark is 2.5:1, so at a 16 px tab it collapses to a 6 px smear: the ICO's 16 px frame
         // carries the B alone and its 32/48 frames carry the full BX, and every larger icon is BX.

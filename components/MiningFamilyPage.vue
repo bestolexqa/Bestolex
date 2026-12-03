@@ -45,7 +45,7 @@
           </div>
           <div v-if="images.length > 1" class="flex gap-2">
             <button v-for="(im, i) in images" :key="im" type="button" class="w-16 h-16 rounded-lg bg-[#EEF0F0] overflow-hidden border-2" :class="i === shot ? 'border-[#191919] dark:border-[#E99E05]' : 'border-transparent'" :aria-label="(isAr ? 'الصورة ' : 'Image ') + (i + 1)" @click="shot = i">
-              <img :src="im" alt="" class="w-full h-full object-contain mix-blend-multiply">
+              <img :src="im" alt="" loading="lazy" decoding="async" class="w-full h-full object-contain mix-blend-multiply">
             </button>
           </div>
           <figcaption class="text-sm text-[#5E5F5F] dark:text-gray-400">{{ isAr ? `الصورة من كتالوج ${ctx.stage.code}، الإصدار ${ctx.stage.edition}` : `Image from catalogue ${ctx.stage.code}, edition ${ctx.stage.edition}` }}</figcaption>
@@ -247,6 +247,8 @@ const plain = (s) => String(s || '').replace(/[⁦-⁩⁠]/g, '')
 const intro = computed(() => t(props.product.description).split('\n')[0])
 const images = computed(() => (props.product.images?.length ? props.product.images : [props.product.image]).filter(Boolean))
 const shot = ref(0)
+// The first product photo is the largest element on phones: fetch it with the HTML (batch 2, LCP).
+useHead(() => ({ link: images.value[0] ? [{ rel: 'preload', as: 'image', href: images.value[0], fetchpriority: 'high', key: 'hero-preload' }] : [] }))
 const features = computed(() => props.product.features?.[props.locale] || [])
 const faqs = computed(() => props.product.faq?.[props.locale] || [])
 const howName = computed(() => {
