@@ -540,7 +540,8 @@ const absoluteUrl = (u) => (/^https?:\/\//.test(u) ? u : `https://www.bestolex.c
 
 const shareImage = computed(() => {
   if (!product.value) return 'https://www.bestolex.com/logo.png'
-  const raw = product.value.cardImage || product.value.image || product.value.images?.[0] || product.value.coverImage || ''
+  // ogImage: a 1200 x 630 share picture where a product has one (the Garsite landing page).
+  const raw = product.value.ogImage || product.value.cardImage || product.value.image || product.value.images?.[0] || product.value.coverImage || ''
   if (!raw) return 'https://www.bestolex.com/logo.png'
   if (raw.startsWith('http://') || raw.startsWith('https://')) return raw
   return `https://www.bestolex.com${raw.startsWith('/') ? '' : '/'}${raw}`
