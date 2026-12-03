@@ -127,7 +127,7 @@
           </li>
           <li class="flex items-start gap-2.5">
             <svg class="w-4 h-4 mt-0.5 text-[#25D366] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 12.05 0Zm0 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 5.45 0 9.884 4.434 9.881 9.892-.003 5.45-4.437 9.884-9.885 9.884Z" /></svg>
-            <a href="https://wa.me/97451505014" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition">
+            <a href="https://wa.me/97451505014" data-wa="footer" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition">
               {{ t.whatsapp }} <span dir="ltr">+974 5150 5014</span>
             </a>
           </li>
@@ -146,7 +146,7 @@
           <div class="flex items-center gap-3">
             <!-- WhatsApp -->
             <a 
-              href="https://wa.me/97451505014" 
+              href="https://wa.me/97451505014" data-wa="footer" 
               target="_blank" 
               rel="noopener noreferrer"
               class="w-10 h-10 rounded-xl bg-gray-800 border border-gray-700/70 hover:bg-[#25D366] text-gray-300 hover:text-white flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110 hover:shadow-green-500/30 group"

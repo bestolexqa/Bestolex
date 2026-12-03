@@ -8,8 +8,8 @@ SERVICE_AR = ('نحدد الموديل المناسب من بيانات موقع
               'والشرق الأوسط وأفريقيا، مع التركيب والتدريب والصيانة عبر مهندسينا وفنيينا.')
 
 FAQ_QUOTE = ('ما المطلوب لعرض السعر، ومتى يصل؟', 'What do you need for a quotation, and when will it arrive?',
-             'أرسل لنا الموديل أو كود BX من الجدول، والكمية، وبلد التسليم، وظروف الموقع إن وُجدت. يتولى طلبك فريق مبيعات خلال الساعة الأولى، ونرسل عرض السعر خلال 3 أيام عمل.',
-             'Send us the model or BX code from the table, the quantity, the delivery country and any site conditions. A sales team takes up your request within the first hour, and we send the quotation within 3 working days.')
+             'أرسل لنا الموديل أو كود BX من الجدول، والكمية، وبلد التسليم، وظروف الموقع إن وُجدت. نرد على طلبك خلال ساعات العمل بتوقيت الدوحة، ونرسل عرض السعر خلال 3 أيام عمل.',
+             'Send us the model or BX code from the table, the quantity, the delivery country and any site conditions. We reply during Doha business hours (GMT+3), and we send the quotation within 3 working days.')
 FAQ_SHIP = ('هل تشحنون خارج قطر، وما شروط التصدير؟', 'Do you ship outside Qatar, and on what export terms?',
             'نعم، نورّد ونشحن إلى المشاريع في الشرق الأوسط وأفريقيا. نتفق على شروط التصدير والتسليم مع كل عميل حسب الطلب وبلد الوجهة، ونراجع كل طلب وفق قواعد العقوبات والتصدير المعمول بها قبل إرسال عرض السعر.',
             'Yes. We supply and ship to projects in the Middle East and Africa. Export and delivery terms are agreed with each customer according to the order and the destination, and every request is checked against the applicable sanctions and export rules before we send the quotation.')

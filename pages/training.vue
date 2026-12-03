@@ -881,6 +881,7 @@
 </template>
 
 <script setup>
+import { getAttribution } from '~/utils/attribution'
 import { ref, onMounted, onUnmounted } from 'vue'
 import { useI18n } from 'vue-i18n'
 
@@ -1011,6 +1012,7 @@ const submitTrainingForm = async () => {
     const res = await $fetch('/api/contact', {
       method: 'POST',
       body: {
+        attribution: getAttribution(),
         name: form.value.name,
         company: form.value.company,
         jobTitle: form.value.jobTitle,

@@ -35,8 +35,8 @@
           </div>
           <div class="flex flex-wrap gap-3">
             <a href="#models" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</a>
-            <a v-if="ctx.stage.catalogue" :href="ctx.stage.catalogue" download class="gm-btn-line">{{ isAr ? 'تنزيل الكتالوج (PDF)' : 'Download the catalogue (PDF)' }}</a>
-            <a v-else :href="waCatalogue" target="_blank" rel="noopener" class="gm-btn-line">{{ isAr ? `اطلب كتالوج ${ctx.stage.code}` : `Request catalogue ${ctx.stage.code}` }}</a>
+            <a v-if="ctx.stage.catalogue" :href="ctx.stage.catalogue" download :data-catalogue="ctx.stage.code" class="gm-btn-line">{{ isAr ? 'تنزيل الكتالوج (PDF)' : 'Download the catalogue (PDF)' }}</a>
+            <a v-else :href="waCatalogue" target="_blank" rel="noopener" data-wa="catalogue" class="gm-btn-line">{{ isAr ? `اطلب كتالوج ${ctx.stage.code}` : `Request catalogue ${ctx.stage.code}` }}</a>
           </div>
         </div>
         <figure class="flex-[1_1_480px] m-0 flex flex-col gap-2.5 order-1 md:order-2 w-full">
@@ -163,7 +163,7 @@
             </li>
           </ul>
           <NuxtLink :to="localePath('/quote')" class="flex items-center justify-center min-h-[52px] rounded-[10px] bg-[#E99E05] text-[#191919] text-[17px] font-extrabold">{{ isAr ? 'مراجعة الطلب وإرساله' : 'Review and send' }}</NuxtLink>
-          <a :href="waAsk" target="_blank" rel="noopener" class="text-[15px] text-white text-center underline">{{ isAr ? 'أو اسأل عبر واتساب' : 'or ask on WhatsApp' }} <span dir="ltr">+974 5150 5014</span></a>
+          <a :href="waAsk" target="_blank" rel="noopener" data-wa="question" class="text-[15px] text-white text-center underline">{{ isAr ? 'أو اسأل عبر واتساب' : 'or ask on WhatsApp' }} <span dir="ltr">+974 5150 5014</span></a>
         </aside>
       </div>
     </section>
@@ -174,6 +174,8 @@
         {{ isAr ? `مراجعة الطلب (${cart.count.value})` : `Review the request (${cart.count.value})` }}
       </NuxtLink>
     </div>
+
+    <MiningQuickForm :product="product" :stage-code="ctx.stage.code || ''" :series-code="familyCode" :locale="locale" />
 
     <!-- How to choose, features, FAQ, related families -->
     <section class="bg-white dark:bg-gray-900">
@@ -267,6 +269,10 @@ const series = computed(() => (props.family.types || []).map((tp) => {
   })
   return { id: tp.id, label: tp.label, intro: tp.intro, countUnit: tp.countUnit, total: tp.models.length, code: codes.length === 1 ? codes[0] : '', cols, keyCols, rows }
 }))
+const familyCode = computed(() => {
+  const codes = [...new Set(series.value.map(s => s.code).filter(Boolean))]
+  return codes.length === 1 ? codes[0] : ''
+})
 const cell = (r, c) => (r.specs?.[c.key] ? t(r.specs[c.key]) : (isAr.value ? '—' : '—'))
 const wide = (r, c) => cell(r, c).length > 28
 

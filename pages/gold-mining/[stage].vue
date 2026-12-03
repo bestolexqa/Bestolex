@@ -33,9 +33,9 @@
             <div class="flex flex-wrap gap-3">
               <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</NuxtLink>
               <template v-if="stage.catalogues?.length">
-                <a v-for="c in stage.catalogues" :key="c.code" :href="c.file" download class="gm-btn-ghost" @click="trackDownload(c.code)">{{ isAr ? `تنزيل كتالوج ${c.code} (PDF)` : `Download ${c.code} (PDF)` }}</a>
+                <a v-for="c in stage.catalogues" :key="c.code" :href="c.file" download :data-catalogue="c.code" class="gm-btn-ghost" @click="trackDownload(c.code)">{{ isAr ? `تنزيل كتالوج ${c.code} (PDF)` : `Download ${c.code} (PDF)` }}</a>
               </template>
-              <a v-else :href="waCatalogue" target="_blank" rel="noopener" class="gm-btn-ghost">{{ isAr ? `اطلب كتالوج ${stage.code}` : `Request ${stage.code}` }}</a>
+              <a v-else :href="waCatalogue" target="_blank" rel="noopener" data-wa="catalogue" class="gm-btn-ghost">{{ isAr ? `اطلب كتالوج ${stage.code}` : `Request ${stage.code}` }}</a>
             </div>
           </div>
         </div>
@@ -108,8 +108,8 @@
           </p>
         </div>
         <div class="flex-[1_1_300px] flex flex-wrap gap-3">
-          <a v-if="stage.catalogue" :href="stage.catalogue" download class="gm-btn-line" @click="trackDownload">{{ isAr ? `تنزيل كتالوج ${stage.code} (PDF)` : `Download ${stage.code} (PDF)` }}</a>
-          <a v-else :href="waCatalogue" target="_blank" rel="noopener" class="gm-btn-line">{{ isAr ? `اطلب كتالوج ${stage.code}` : `Request ${stage.code}` }}</a>
+          <a v-if="stage.catalogue" :href="stage.catalogue" download :data-catalogue="stage.code" class="gm-btn-line" @click="trackDownload">{{ isAr ? `تنزيل كتالوج ${stage.code} (PDF)` : `Download ${stage.code} (PDF)` }}</a>
+          <a v-else :href="waCatalogue" target="_blank" rel="noopener" data-wa="catalogue" class="gm-btn-line">{{ isAr ? `اطلب كتالوج ${stage.code}` : `Request ${stage.code}` }}</a>
           <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</NuxtLink>
         </div>
       </div>
@@ -140,7 +140,7 @@
           <h2 class="m-0 font-display font-bold text-[26px] md:text-[32px] leading-[1.3]">{{ t(stage.cta.title) }}</h2>
           <p class="m-0 text-[17px] md:text-[18px] leading-[1.8]">{{ t(stage.cta.text) }}</p>
         </div>
-        <a :href="waAsk" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 min-h-[56px] px-[26px] rounded-[10px] bg-[#191919] text-white text-[17px] font-extrabold">
+        <a :href="waAsk" target="_blank" rel="noopener" data-wa="question" class="inline-flex items-center gap-2.5 min-h-[56px] px-[26px] rounded-[10px] bg-[#191919] text-white text-[17px] font-extrabold">
           {{ isAr ? 'اسأل عبر واتساب' : 'Ask on WhatsApp' }} <span dir="ltr">+974 5150 5014</span>
         </a>
       </div>
