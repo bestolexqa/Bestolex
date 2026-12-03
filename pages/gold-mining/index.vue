@@ -23,7 +23,7 @@
             </p>
             <div class="flex flex-wrap gap-3">
               <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'ابدأ طلب عرض سعر' : 'Start a quote request' }}</NuxtLink>
-              <a :href="waLink" target="_blank" rel="noopener" class="gm-btn-ghost" :aria-label="isAr ? 'تواصل عبر واتساب على الرقم +974 5150 5014' : 'WhatsApp +974 5150 5014'">
+              <a :href="waLink" target="_blank" rel="noopener" data-wa="quote" class="gm-btn-ghost" :aria-label="isAr ? 'تواصل عبر واتساب على الرقم +974 5150 5014' : 'WhatsApp +974 5150 5014'">
                 {{ isAr ? 'واتساب' : 'WhatsApp' }} <span dir="ltr">+974 5150 5014</span>
               </a>
             </div>
@@ -184,6 +184,7 @@
         <ul class="list-none m-0 p-0 grid gap-x-10 grid-cols-[repeat(auto-fit,minmax(min(360px,100%),1fr))]">
           <li v-for="c in catalogues" :key="c.code" class="border-t border-[#D5D7D7] dark:border-gray-600">
             <a :href="c.file || waCatalogue(c)" :target="c.file ? undefined : '_blank'" :rel="c.file ? undefined : 'noopener'" :download="c.file ? '' : undefined"
+              :data-catalogue="c.file ? c.code : undefined" :data-wa="c.file ? undefined : 'catalogue'"
               class="flex items-center gap-4 min-h-[60px] text-[#191919] dark:text-white hover:bg-white/60 dark:hover:bg-gray-700/50"
               :aria-label="c.file ? (isAr ? `تنزيل كتالوج ${t(c.title)}، الإصدار ${c.edition}، PDF` : `Download the ${t(c.title)} catalogue, edition ${c.edition}, PDF`) : (isAr ? `اطلب نسخة من كتالوج ${t(c.title)} عبر واتساب` : `Request the ${t(c.title)} catalogue on WhatsApp`)" @click="c.file && trackDownload(c)">
               <span class="flex-[0_0_76px] font-display font-bold text-[17px]">{{ c.code }}</span>
@@ -233,8 +234,8 @@ const steps = computed(() => isAr.value
   ? ['أضف الموديلات التي تحتاجها من أي مرحلة إلى طلب العرض.', 'اكتب اسمك وهاتفك وبلد الموقع، وأرسل الطلب عبر واتساب أو البريد.', 'نرسل لك عرض السعر والتفاصيل الفنية للموديلات المطلوبة.']
   : ['Add the models you need, from any stage, to the quote request.', 'Enter your name, phone and site country, and send the request by WhatsApp or e-mail.', 'We send you the quotation and the technical details of the models.'])
 const terms = computed(() => isAr.value
-  ? ['يتولى طلبك فريق مبيعات خلال الساعة الأولى.', 'نرسل عرض السعر خلال 3 أيام عمل.', 'شروط التصدير والتسليم نتفق عليها حسب كل طلب وبلد الوجهة.', 'نراجع كل طلب وفق قواعد العقوبات والتصدير قبل إرسال عرض السعر.']
-  : ['A sales team takes up your request within the first hour.', 'We send the quotation within 3 working days.', 'Export and delivery terms are agreed for each order and destination.', 'Every request is checked against the applicable sanctions and export rules before we quote.'])
+  ? ['نرد على طلبك خلال ساعات العمل بتوقيت الدوحة (GMT+3).', 'نرسل عرض السعر خلال 3 أيام عمل.', 'شروط التصدير والتسليم نتفق عليها حسب كل طلب وبلد الوجهة.', 'نراجع كل طلب وفق قواعد العقوبات والتصدير قبل إرسال عرض السعر.']
+  : ['We reply to your request during Doha business hours (GMT+3).', 'We send the quotation within 3 working days.', 'Export and delivery terms are agreed for each order and destination.', 'Every request is checked against the applicable sanctions and export rules before we quote.'])
 
 // Search: family names, model names and BX codes on the site.
 const q = ref('')

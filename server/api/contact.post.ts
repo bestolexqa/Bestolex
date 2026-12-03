@@ -1,6 +1,7 @@
 import { useServerSupabase } from '~~/server/utils/supabase'
 import { isMailConfigured, leadRecipients, sendLeadMail } from '~~/server/utils/leadMailer'
-import { REQUEST_TYPES, requestTypeLabel } from '~~/utils/leads'
+import { REQUEST_TYPES, REQUEST_ID_RE, requestNumber, requestTypeLabel } from '~~/utils/leads'
+import { ATTRIBUTION_KEYS } from '~~/utils/attribution'
 
 // Receives the product quote form and the contact form.
 // Required: a name, plus a phone number or an email (item 21: fewer required fields).
@@ -10,14 +11,29 @@ const clip = (v: unknown, max = 500) => (typeof v === 'string' ? v.trim().slice(
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-// Request number shown to the visitor, put in the mail subject and stored with the lead,
-// so sales, the database and the visitor refer to the same request (strategy 2027, 07).
-// Doha date + 6 random characters, e.g. BX-261202-K7Q2XM.
-const requestNumber = () => {
-  const d = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(2, 10).replace(/-/g, '')
-  const rnd = (globalThis.crypto?.randomUUID?.() || Math.random().toString(36).slice(2) + Date.now().toString(36))
-    .replace(/[^a-z0-9]/gi, '').slice(-6).toUpperCase()
-  return `BX-${d}-${rnd}`
+// Channels: "form" (a form sent from the page), "email" (/quote "send the request"),
+// "whatsapp" (/quote saves the request, then opens WhatsApp with the same request number).
+const CHANNELS = ['form', 'email', 'whatsapp'] as const
+const ATTR_EXTRA = ['landing_page', 'referrer', 'first_seen', 'returning', 'visit_landing_page', 'submit_page'] as const
+
+// Only known keys, short strings: the browser sends this, so it is never trusted further.
+function cleanAttribution (raw: unknown): Record<string, string> {
+  const out: Record<string, string> = {}
+  if (!raw || typeof raw !== 'object') return out
+  for (const k of [...ATTRIBUTION_KEYS, ...ATTR_EXTRA]) {
+    const v = clip((raw as Record<string, unknown>)[k], 500)
+    if (v) out[k] = v
+  }
+  return out
+}
+
+// "google / cpc / mining-ar" or "Google Ads (gclid)" or the referring site, for the sales mail.
+function sourceLabel (a: Record<string, string>): string {
+  const utm = [a.utm_source, a.utm_medium, a.utm_campaign].filter(Boolean).join(' / ')
+  if (utm) return utm + (a.gclid || a.gbraid || a.wbraid ? ' (Google Ads)' : '')
+  if (a.gclid || a.gbraid || a.wbraid) return 'Google Ads'
+  if (a.referrer) return a.referrer
+  return 'مباشر أو غير معروف'
 }
 
 export default defineEventHandler(async (event) => {
@@ -27,9 +43,12 @@ export default defineEventHandler(async (event) => {
   // every field get the normal answer, but nothing is mailed or stored.
   if (clip(body.website, 200)) {
     console.warn('[lead] honeypot field filled; request dropped')
-    return { success: true, requestId: requestNumber() }
+    return { success: true, requestId: REQUEST_ID_RE.test(String(body.requestId || '')) ? body.requestId : requestNumber() }
   }
-  const requestId = requestNumber()
+  const requestId = REQUEST_ID_RE.test(String(body.requestId || '')) ? String(body.requestId) : requestNumber()
+  const channel = CHANNELS.includes(body.channel) ? body.channel as typeof CHANNELS[number] : 'form'
+  const formName = clip(body.formName, 60)
+  const attribution = cleanAttribution(body.attribution)
   // config is read inside the mailer now
   const supabase = useServerSupabase()
 
@@ -46,7 +65,15 @@ export default defineEventHandler(async (event) => {
     productName: clip(body.productName, 300),
     categoryTitle: clip(body.categoryTitle, 160),
     productUrl: clip(body.productUrl, 500),
-    message: clip(body.message, 5000)
+    message: clip(body.message, 5000),
+    // Gold-mining project request (/quote with an empty list, and the family quick form)
+    equipment: clip(body.equipment, 500),
+    capacity: clip(body.capacity, 120),
+    oreType: clip(body.oreType, 80),
+    powerSource: clip(body.powerSource, 80),
+    projectStage: clip(body.projectStage, 80),
+    timeline: clip(body.timeline, 80),
+    licenseNumber: clip(body.licenseNumber, 120)
   }
 
   if (!lead.name || (!lead.phone && !lead.email)) {
@@ -68,14 +95,22 @@ export default defineEventHandler(async (event) => {
     lead.country && `الدولة: ${lead.country}`,
     typeAr && `نوع الطلب: ${typeAr}`,
     lead.location && `موقع المشروع: ${lead.location}`,
-    lead.company && `مقدم الطلب: ${lead.name}`
+    lead.company && `مقدم الطلب: ${lead.name}`,
+    lead.equipment && `المعدات المطلوبة: ${lead.equipment}`,
+    lead.capacity && `الطاقة المطلوبة: ${lead.capacity}`,
+    lead.oreType && `نوع الخام: ${lead.oreType}`,
+    lead.powerSource && `مصدر الطاقة: ${lead.powerSource}`,
+    lead.projectStage && `المشروع: ${lead.projectStage}`,
+    lead.timeline && `موعد الشراء المتوقع: ${lead.timeline}`,
+    lead.licenseNumber && `رقم الترخيص: ${lead.licenseNumber}`,
+    channel === 'whatsapp' && 'القناة: واتساب (فتح العميل واتساب بعد حفظ الطلب)'
   ].filter(Boolean) as string[]
   const storedMessage = [lead.message, extraLines.join('\n')].filter(Boolean).join('\n\n')
 
   let stored = false
   if (supabase) {
     try {
-      const { error: dbError } = await supabase.from('quote_requests').insert([{
+      const row: Record<string, unknown> = {
         company_name: lead.company || lead.name,
         job_title: lead.jobTitle || na,
         email: lead.email || na,
@@ -86,8 +121,17 @@ export default defineEventHandler(async (event) => {
         product_url: lead.productUrl || null,
         message: storedMessage,
         is_quote_request: isQuote,
-        status: 'new'
-      }])
+        status: 'new',
+        attribution: { ...attribution, channel, form_name: formName || null, country: lead.country || null, request_id: requestId }
+      }
+      let { error: dbError } = await supabase.from('quote_requests').insert([row])
+      // The attribution column is added by supabase/migrations/20261203_quote_requests_attribution.sql;
+      // until it exists the lead is still stored, without it.
+      if (dbError && /attribution/.test(String(dbError.message || ''))) {
+        console.warn('[lead] attribution column missing; storing without it')
+        delete row.attribution
+        ;({ error: dbError } = await supabase.from('quote_requests').insert([row]))
+      }
       if (dbError) console.warn('Supabase quote insertion error:', dbError)
       else stored = true
     } catch (dbErr) {
@@ -110,7 +154,11 @@ export default defineEventHandler(async (event) => {
     ['موقع المشروع', lead.location || na],
     ['الدولة', lead.country || na],
     ['المنتج', productName],
-    ['القسم', lead.categoryTitle || na]
+    ['القسم', lead.categoryTitle || na],
+    ['القناة', channel === 'whatsapp' ? 'واتساب' : channel === 'email' ? 'نموذج الطلب (إرسال)' : 'نموذج'],
+    ['مصدر الزيارة', sourceLabel(attribution)],
+    ['صفحة الدخول', attribution.landing_page || na],
+    ['أُرسل من', attribution.submit_page || na]
   ]
 
   const plainText = [

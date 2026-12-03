@@ -502,6 +502,7 @@
 </template>
 
 <script setup>
+import { getAttribution } from '~/utils/attribution'
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
@@ -679,6 +680,7 @@ const submitQuote = async () => {
     const response = await $fetch('/api/contact', {
       method: 'POST',
       body: {
+        attribution: getAttribution(),
         ...form.value,
         productId: product.value?.id,
         productName: `${productNameAr} - ${productNameEn}`,

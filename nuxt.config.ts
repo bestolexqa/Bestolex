@@ -176,6 +176,9 @@ export default defineNuxtConfig({
               'analytics_storage': 'denied',
               'wait_for_update': 500
             });
+            // Keep ad click ids (gclid, gbraid, wbraid) in the URL when cookies are refused,
+            // so the click can still be tied to a request (mining-campaign list, 3 Dec 2026).
+            gtag('set', 'url_passthrough', true);
             // 2. If user previously saved consent, apply update immediately
             try {
               var savedConsent = localStorage.getItem('bestolex_cookie_consent');

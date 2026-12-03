@@ -254,6 +254,7 @@
 </template>
 
 <script setup>
+import { getAttribution } from '~/utils/attribution'
 import { computed } from 'vue'
 import { REQUEST_TYPES, whatsappLink } from '~/utils/leads'
 import { trackLead } from '~/utils/track'
@@ -341,6 +342,7 @@ const submitForm = async () => {
     const res = await $fetch('/api/contact', {
       method: 'POST',
       body: {
+        attribution: getAttribution(),
         ...form.value,
         website: hp.value,
         productName: picked ? `${picked.name?.ar || ''} - ${picked.name?.en || ''}` : '',

@@ -22,3 +22,16 @@ export function requestTypeLabel(id: string | undefined, locale: string = 'ar'):
 export function whatsappLink(text: string): string {
   return `https://wa.me/97451505014?text=${encodeURIComponent(text)}`
 }
+
+// Request number shown to the visitor, put in the mail subject and stored with the lead, so
+// sales, the database and the visitor refer to the same request (strategy 2027, 07).
+// Doha date + 6 random characters, e.g. BX-261202-K7Q2XM. The browser makes one for a WhatsApp
+// request, so the WhatsApp message and the stored lead carry the same number.
+export const REQUEST_ID_RE = /^BX-\d{6}-[A-Z0-9]{6}$/
+
+export function requestNumber (): string {
+  const d = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(2, 10).replace(/-/g, '')
+  const rnd = (globalThis.crypto?.randomUUID?.() || Math.random().toString(36).slice(2) + Date.now().toString(36))
+    .replace(/[^a-z0-9]/gi, '').slice(-6).toUpperCase()
+  return `BX-${d}-${rnd.padStart(6, '0')}`
+}

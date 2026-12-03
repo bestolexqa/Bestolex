@@ -459,6 +459,7 @@
 </template>
 
 <script setup>
+import { getAttribution } from '~/utils/attribution'
 import { ref, reactive, computed, watch, nextTick, onMounted, onUnmounted } from 'vue'
 import { whatsappLink } from '~/utils/leads'
 import { trackLead } from '~/utils/track'
@@ -653,6 +654,7 @@ const submit = async () => {
     const res = await $fetch('/api/contact', {
       method: 'POST',
       body: {
+        attribution: getAttribution(),
         name: form.value.name,
         phone: form.value.phone,
         email: form.value.email,

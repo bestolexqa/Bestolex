@@ -650,7 +650,7 @@ const chainMarks = [
 
 const goldHandling = [
   { ar: 'الرد على طلبات العروض خلال 3 أيام عمل', en: 'Reply to quotation requests within 3 working days' },
-  { ar: 'فريق مبيعات يُخصَّص للطلب من الساعة الأولى', en: 'A sales team assigned to the request from the first hour' },
+  { ar: 'الرد خلال ساعات العمل بتوقيت الدوحة (GMT+3)', en: 'Replies during Doha business hours (GMT+3)' },
   { ar: 'فحص العقوبات قبل إرسال أي عرض', en: 'Sanctions screening before any quotation is sent' },
   { ar: 'شروط التصدير يُتفق عليها لكل طلب ولكل مشترٍ', en: 'Export terms agreed per request and per buyer' },
   { ar: 'الشحن إلى ميناء الوصول', en: 'Shipping to the destination port' }

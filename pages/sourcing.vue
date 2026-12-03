@@ -284,6 +284,7 @@
 </template>
 
 <script setup>
+import { getAttribution } from '~/utils/attribution'
 import { ref, computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { whatsappLink } from '~/utils/leads'
@@ -407,6 +408,7 @@ const submit = async () => {
     const res = await $fetch('/api/contact', {
       method: 'POST',
       body: {
+        attribution: getAttribution(),
         name: form.value.name,
         company: form.value.company,
         phone: form.value.phone,
