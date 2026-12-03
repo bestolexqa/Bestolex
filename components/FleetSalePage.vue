@@ -1,5 +1,5 @@
 <template>
-  <div class="fleet text-[#191919] pb-20 lg:pb-0">
+  <div class="fleet text-[color:var(--fl-ink)] pb-20 lg:pb-0">
 
     <!-- ===== Hero: headline, the film, the four units with their hour meters, two actions ===== -->
     <section class="fl-hero text-white" aria-labelledby="fleet-title">
@@ -94,23 +94,23 @@
     </section>
 
     <!-- ===== Sale terms ===== -->
-    <section class="bg-white border-b border-[#E1E3E3]" aria-labelledby="fleet-terms-title">
+    <section class="bg-[color:var(--fl-bg)] border-b border-[color:var(--fl-line)]" aria-labelledby="fleet-terms-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-10 md:py-12">
         <h2 id="fleet-terms-title" class="sr-only">{{ isAr ? 'شروط البيع' : 'Sale terms' }}</h2>
         <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
           <div v-for="(f, i) in fleet.terms" :key="i" class="fl-term py-4 lg:py-1 sm:px-6 lg:px-8 first:ps-0">
-            <dt class="font-display text-lg md:text-xl font-bold text-[#191919]">{{ t(f.title) }}</dt>
-            <dd class="mt-1.5 text-base text-[#5E5F5F] leading-relaxed">{{ t(f.text) }}</dd>
+            <dt class="font-display text-lg md:text-xl font-bold text-[color:var(--fl-ink)]">{{ t(f.title) }}</dt>
+            <dd class="mt-1.5 text-base text-[color:var(--fl-ink-2)] leading-relaxed">{{ t(f.text) }}</dd>
           </div>
         </dl>
       </div>
     </section>
 
     <!-- ===== At a glance + who buys these refuelers (plain facts that search engines and AI assistants can quote) ===== -->
-    <section v-if="fleet.facts?.length" class="bg-white" aria-labelledby="fleet-facts-title">
+    <section v-if="fleet.facts?.length" class="bg-[color:var(--fl-bg)]" aria-labelledby="fleet-facts-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20 grid gap-12 lg:gap-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-start">
         <div>
-          <h2 id="fleet-facts-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'الشاحنات في سطور' : 'The refuelers at a glance' }}</h2>
+          <h2 id="fleet-facts-title" class="fl-h2 font-display font-bold text-[color:var(--fl-ink)]">{{ isAr ? 'الشاحنات في سطور' : 'The refuelers at a glance' }}</h2>
           <dl class="fl-facts mt-6">
             <div v-for="(f, i) in fleet.facts" :key="i">
               <dt>{{ t(f.label) }}</dt>
@@ -119,12 +119,12 @@
           </dl>
         </div>
         <div v-if="fleet.audiences?.length">
-          <h2 class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'لمن تناسب هذه الشاحنات' : 'Who these refuelers suit' }}</h2>
-          <p class="mt-3 text-lg text-[#444545] leading-relaxed max-w-[60ch]">{{ isAr ? 'شاحنات بسعة 10,000 جالون جاهزة للتسليم، لمن يحتاج إلى زيادة أسطول التزويد أو تجديده دون انتظار تصنيع شاحنات جديدة.' : 'Ready 10,000-gallon trucks for operators who need to add to or renew a fuelling fleet without waiting for new-build equipment.' }}</p>
+          <h2 class="fl-h2 font-display font-bold text-[color:var(--fl-ink)]">{{ isAr ? 'لمن تناسب هذه الشاحنات' : 'Who these refuelers suit' }}</h2>
+          <p class="mt-3 text-lg text-[color:var(--fl-ink-2)] leading-relaxed max-w-[60ch]">{{ isAr ? 'شاحنات بسعة 10,000 جالون جاهزة للتسليم، لمن يحتاج إلى زيادة أسطول التزويد أو تجديده دون انتظار تصنيع شاحنات جديدة.' : 'Ready 10,000-gallon trucks for operators who need to add to or renew a fuelling fleet without waiting for new-build equipment.' }}</p>
           <ul class="mt-7 grid gap-x-8 gap-y-6 sm:grid-cols-2">
             <li v-for="(a, i) in fleet.audiences" :key="i" class="border-t-2 border-[#E99E05] pt-3">
-              <h3 class="font-display text-lg font-bold text-[#191919]">{{ t(a.title) }}</h3>
-              <p class="mt-1.5 text-[15px] text-[#444545] leading-relaxed">{{ t(a.text) }}</p>
+              <h3 class="font-display text-lg font-bold text-[color:var(--fl-ink)]">{{ t(a.title) }}</h3>
+              <p class="mt-1.5 text-[15px] text-[color:var(--fl-ink-2)] leading-relaxed">{{ t(a.text) }}</p>
             </li>
           </ul>
         </div>
@@ -132,31 +132,31 @@
     </section>
 
     <!-- ===== Choose a truck ===== -->
-    <section id="trucks" class="scroll-mt-24 bg-[#F2F3F3]" aria-labelledby="fleet-trucks-title">
+    <section id="trucks" class="scroll-mt-24 bg-[color:var(--fl-bg-alt)]" aria-labelledby="fleet-trucks-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
         <div class="max-w-[62ch] mb-10">
-          <h2 id="fleet-trucks-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'اختر شاحنة التزويد المناسبة' : 'Choose your aircraft refueler' }}</h2>
-          <p class="mt-3 text-lg text-[#444545] leading-relaxed">{{ isAr ? 'المواصفات الأساسية واحدة في الأربع. تختلف في ساعات التشغيل وفيما يذكره سجل كل شاحنة. اطلب شاحنة أو أكثر.' : 'All four share the core specification. They differ in hours and in what each truck\'s record lists. Ask for one truck or several.' }}</p>
+          <h2 id="fleet-trucks-title" class="fl-h2 font-display font-bold text-[color:var(--fl-ink)]">{{ isAr ? 'اختر شاحنة التزويد المناسبة' : 'Choose your aircraft refueler' }}</h2>
+          <p class="mt-3 text-lg text-[color:var(--fl-ink-2)] leading-relaxed">{{ isAr ? 'المواصفات الأساسية واحدة في الأربع. تختلف في ساعات التشغيل وفيما يذكره سجل كل شاحنة. اطلب شاحنة أو أكثر.' : 'All four share the core specification. They differ in hours and in what each truck\'s record lists. Ask for one truck or several.' }}</p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
           <article v-for="u in units" :key="u.key" class="fl-card flex flex-col" :class="{ 'is-on': isSelected(u.number) }">
-            <button type="button" @click="openUnit(u.number)" class="block bg-white rounded-t-[13px] overflow-hidden" :aria-label="(isAr ? 'صور ومواصفات ' : 'Photos and specs of ') + t(u.label)">
+            <button type="button" @click="openUnit(u.number)" class="fl-plate block bg-white rounded-t-[13px] overflow-hidden" :aria-label="(isAr ? 'صور ومواصفات ' : 'Photos and specs of ') + t(u.label)">
               <img :src="u.card" :alt="`${t(product.name)}: ${t(u.label)}`" width="1024" height="1024" class="w-full aspect-[5/4] object-contain p-2" loading="lazy" decoding="async">
             </button>
             <div class="flex flex-col gap-4 p-5 md:p-6 flex-1">
               <div>
-                <h3 class="font-display text-xl md:text-2xl font-bold text-[#191919]">{{ t(u.label) }}</h3>
-                <p class="text-sm font-bold text-[#8A5D00] mt-0.5">{{ t(u.tag) }}</p>
+                <h3 class="font-display text-xl md:text-2xl font-bold text-[color:var(--fl-ink)]">{{ t(u.label) }}</h3>
+                <p class="text-sm font-bold text-[color:var(--fl-gold-ink)] mt-0.5">{{ t(u.tag) }}</p>
               </div>
               <div class="fl-meter fl-meter--light self-start" dir="ltr" :aria-label="(isAr ? 'عداد الساعات ' : 'Hour meter ') + u.meter">
                 <span v-for="(d, di) in meterDigits(u).whole" :key="'w' + di" class="fl-drum" aria-hidden="true"><span>{{ d }}</span></span>
                 <span v-if="meterDigits(u).tenth" class="fl-drum fl-drum--tenth" aria-hidden="true"><span>{{ meterDigits(u).tenth }}</span></span>
                 <span class="fl-unit-h" aria-hidden="true">h</span>
               </div>
-              <p class="text-[15px] text-[#444545] leading-relaxed flex-1">{{ t(u.highlight) }}</p>
+              <p class="text-[15px] text-[color:var(--fl-ink-2)] leading-relaxed flex-1">{{ t(u.highlight) }}</p>
               <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="fl-link self-start">
                 {{ isAr ? 'نزّل بروشور الشاحنة' : 'Download the truck brochure' }}
-                <span class="text-sm font-medium text-[#6F7070]">{{ isAr ? `(${u.brochure.pages} صفحات، PDF)` : `(PDF, ${u.brochure.pages} pages)` }}</span>
+                <span class="text-sm font-medium text-[color:var(--fl-muted)]">{{ isAr ? `(${u.brochure.pages} صفحات، PDF)` : `(PDF, ${u.brochure.pages} pages)` }}</span>
               </a>
               <div class="grid grid-cols-2 gap-2">
                 <button type="button" @click="toggle(u.number)" :aria-pressed="isSelected(u.number) ? 'true' : 'false'" class="fl-btn-sm" :class="isSelected(u.number) ? 'fl-btn-sm--on' : 'fl-btn-sm--gold'">
@@ -171,11 +171,11 @@
     </section>
 
     <!-- ===== Comparison table ===== -->
-    <section id="compare" class="scroll-mt-24 bg-white" aria-labelledby="fleet-compare-title">
+    <section id="compare" class="scroll-mt-24 bg-[color:var(--fl-bg)]" aria-labelledby="fleet-compare-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
         <div class="max-w-[62ch] mb-8">
-          <h2 id="fleet-compare-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'قارن شاحنات التزويد الأربع' : 'Compare the four aircraft refuelers' }}</h2>
-          <p class="mt-3 text-lg text-[#444545] leading-relaxed">{{ isAr ? 'كل قيمة مسجلة لكل شاحنة. ما تشترك فيه الأربع يظهر في سطر واحد، والذهبي يعلّم أقل ساعات تشغيل.' : 'Every recorded value for each truck. What all four share sits on one line; gold marks the fewest hours.' }}</p>
+          <h2 id="fleet-compare-title" class="fl-h2 font-display font-bold text-[color:var(--fl-ink)]">{{ isAr ? 'قارن شاحنات التزويد الأربع' : 'Compare the four aircraft refuelers' }}</h2>
+          <p class="mt-3 text-lg text-[color:var(--fl-ink-2)] leading-relaxed">{{ isAr ? 'كل قيمة مسجلة لكل شاحنة. ما تشترك فيه الأربع يظهر في سطر واحد، والذهبي يعلّم أقل ساعات تشغيل.' : 'Every recorded value for each truck. What all four share sits on one line; gold marks the fewest hours.' }}</p>
         </div>
         <div class="fl-table-wrap overflow-x-auto">
           <table class="fl-table min-w-[860px] w-full table-fixed">
@@ -183,14 +183,14 @@
             <colgroup><col class="w-[24%]"><col v-for="u in units" :key="u.key"></colgroup>
             <thead>
               <tr>
-                <th scope="col" class="fl-sticky align-bottom text-sm font-bold text-[#6F7070]">{{ isAr ? 'المواصفة' : 'Specification' }}</th>
+                <th scope="col" class="fl-sticky align-bottom text-sm font-bold text-[color:var(--fl-muted)]">{{ isAr ? 'المواصفة' : 'Specification' }}</th>
                 <th v-for="u in units" :key="u.key" scope="col" class="align-bottom">
                   <div class="flex flex-col items-start gap-2 pb-1">
-                    <img :src="thumbOf(u.card)" alt="" width="72" height="72" class="w-16 h-16 rounded-lg bg-white border border-[#E1E3E3] object-contain" loading="eager" decoding="async">
-                    <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="font-display text-lg font-bold text-[#191919] hover:text-[#8A5D00]">{{ t(u.label) }}</a>
-                    <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="text-xs font-bold text-[#6F7070] underline underline-offset-4 hover:text-[#191919]">{{ isAr ? 'صفحة الشاحنة' : 'Truck page' }}</a>
-                    <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="text-xs font-bold text-[#6F7070] underline underline-offset-4 hover:text-[#191919]">{{ isAr ? 'البروشور (PDF)' : 'Brochure (PDF)' }}</a>
-                    <button type="button" @click="toggle(u.number)" :aria-pressed="isSelected(u.number) ? 'true' : 'false'" class="mt-1 text-xs font-bold rounded-md px-2.5 py-1.5 border transition" :class="isSelected(u.number) ? 'bg-[#191919] text-white border-[#191919]' : 'border-[#191919] text-[#191919] hover:bg-[#E99E05] hover:border-[#E99E05]'">
+                    <img :src="thumbOf(u.card)" alt="" width="72" height="72" class="fl-plate w-16 h-16 rounded-lg bg-white border border-[color:var(--fl-line)] object-contain" loading="eager" decoding="async">
+                    <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="font-display text-lg font-bold text-[color:var(--fl-ink)] hover:text-[color:var(--fl-gold-ink)]">{{ t(u.label) }}</a>
+                    <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="text-xs font-bold text-[color:var(--fl-muted)] underline underline-offset-4 hover:text-[color:var(--fl-ink)]">{{ isAr ? 'صفحة الشاحنة' : 'Truck page' }}</a>
+                    <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="text-xs font-bold text-[color:var(--fl-muted)] underline underline-offset-4 hover:text-[color:var(--fl-ink)]">{{ isAr ? 'البروشور (PDF)' : 'Brochure (PDF)' }}</a>
+                    <button type="button" @click="toggle(u.number)" :aria-pressed="isSelected(u.number) ? 'true' : 'false'" class="mt-1 text-xs font-bold rounded-md px-2.5 py-1.5 border transition" :class="isSelected(u.number) ? 'bg-[color:var(--fl-ink)] text-[color:var(--fl-card)] border-[color:var(--fl-ink)]' : 'border-[color:var(--fl-strong)] text-[color:var(--fl-ink)] hover:bg-[#E99E05] hover:border-[#E99E05] hover:text-[#191919]'">
                       {{ isSelected(u.number) ? (isAr ? 'مختارة ✓' : 'Selected ✓') : (isAr ? 'اختر' : 'Select') }}
                     </button>
                   </div>
@@ -202,29 +202,29 @@
                 <th :colspan="units.length + 1" scope="colgroup">{{ t(g.title) }}</th>
               </tr>
               <tr v-for="(r, ri) in g.rows" :key="ri">
-                <th scope="row" class="fl-sticky font-bold text-[#191919]">{{ t(r.label) }}</th>
-                <td v-if="r.all" :colspan="units.length" class="text-[#333434]">
+                <th scope="row" class="fl-sticky font-bold text-[color:var(--fl-ink)]">{{ t(r.label) }}</th>
+                <td v-if="r.all" :colspan="units.length" class="text-[color:var(--fl-ink-3)]">
                   <span :dir="isAr ? 'rtl' : 'ltr'">{{ t(r.all) }}</span>
-                  <span class="ms-2 text-xs font-bold text-[#8A8B8B]">{{ isAr ? '(الأربع)' : '(all four)' }}</span>
+                  <span class="ms-2 text-xs font-bold text-[color:var(--fl-faint)]">{{ isAr ? '(الأربع)' : '(all four)' }}</span>
                 </td>
                 <template v-else>
                   <td v-for="(v, vi) in r.values" :key="vi" :class="cellClass(r, vi, v)">
                     <span :dir="isAr ? 'rtl' : 'ltr'">{{ t(v) }}</span>
-                    <span v-if="r.best === vi" class="block text-xs font-bold mt-1 text-[#8A5D00]">{{ isAr ? 'الأقل بين الأربع' : 'Fewest of the four' }}</span>
+                    <span v-if="r.best === vi" class="block text-xs font-bold mt-1 text-[color:var(--fl-gold-ink)]">{{ isAr ? 'الأقل بين الأربع' : 'Fewest of the four' }}</span>
                   </td>
                 </template>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="text-sm text-[#6F7070] mt-4 max-w-[90ch]">{{ t(fleet.compareNote) }}</p>
+        <p class="text-sm text-[color:var(--fl-muted)] mt-4 max-w-[90ch]">{{ t(fleet.compareNote) }}</p>
       </div>
     </section>
 
     <!-- ===== Photos and full specs per truck ===== -->
-    <section id="details" class="scroll-mt-24 bg-[#F2F3F3]" aria-labelledby="fleet-details-title">
+    <section id="details" class="scroll-mt-24 bg-[color:var(--fl-bg-alt)]" aria-labelledby="fleet-details-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
-        <h2 id="fleet-details-title" class="fl-h2 font-display font-bold text-[#191919] mb-7">{{ isAr ? 'كل شاحنة بصورها ومواصفاتها' : 'Each refueler, photo by photo' }}</h2>
+        <h2 id="fleet-details-title" class="fl-h2 font-display font-bold text-[color:var(--fl-ink)] mb-7">{{ isAr ? 'كل شاحنة بصورها ومواصفاتها' : 'Each refueler, photo by photo' }}</h2>
 
         <div role="tablist" :aria-label="isAr ? 'الشاحنات' : 'Trucks'" class="fl-tabs mb-8">
           <button
@@ -248,13 +248,13 @@
           <!-- Gallery -->
           <div>
             <figure class="m-0">
-              <button type="button" @click="lightbox = true" class="relative block w-full bg-white rounded-2xl overflow-hidden border border-[#E1E3E3]" :aria-label="isAr ? 'تكبير الصورة' : 'Enlarge photo'">
+              <button type="button" @click="lightbox = true" class="fl-plate relative block w-full bg-white rounded-2xl overflow-hidden border border-[color:var(--fl-line)]" :aria-label="isAr ? 'تكبير الصورة' : 'Enlarge photo'">
                 <img :src="photo(u).src" :alt="`${t(u.label)}: ${t(photo(u).label)}`" :width="photo(u).w" :height="photo(u).h" class="w-full aspect-[4/3] object-contain" decoding="async">
                 <span class="absolute top-3 end-3 bg-[#191919]/85 text-white text-xs font-bold rounded-md px-2 py-1" dir="ltr">{{ photoIdx[u.number] + 1 }} / {{ u.gallery.length }}</span>
               </button>
               <figcaption class="flex items-center justify-between gap-3 mt-3">
                 <button type="button" @click="step(u, -1)" class="fl-arrow" :aria-label="isAr ? 'الصورة السابقة' : 'Previous photo'"><svg class="w-5 h-5 rtl:-scale-x-100" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg></button>
-                <span class="text-base font-bold text-[#191919] text-center">{{ t(photo(u).label) }}</span>
+                <span class="text-base font-bold text-[color:var(--fl-ink)] text-center">{{ t(photo(u).label) }}</span>
                 <button type="button" @click="step(u, 1)" class="fl-arrow" :aria-label="isAr ? 'الصورة التالية' : 'Next photo'"><svg class="w-5 h-5 rtl:-scale-x-100" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg></button>
               </figcaption>
             </figure>
@@ -266,7 +266,7 @@
                 @click="photoIdx[u.number] = gi"
                 :aria-label="t(g.label)"
                 :aria-pressed="photoIdx[u.number] === gi ? 'true' : 'false'"
-                class="aspect-square bg-white rounded-lg overflow-hidden border-2 transition"
+                class="fl-plate aspect-square bg-white rounded-lg overflow-hidden border-2 transition"
                 :class="photoIdx[u.number] === gi ? 'border-[#E99E05]' : 'border-transparent opacity-75 hover:opacity-100'"
               >
                 <img :src="g.thumb" alt="" width="160" height="160" class="w-full h-full object-cover" loading="lazy" decoding="async">
@@ -277,11 +277,11 @@
           <!-- Specs -->
           <div class="flex flex-col gap-5">
             <div>
-              <h3 class="font-display text-2xl font-bold text-[#191919]">{{ t(u.label) }}</h3>
-              <p class="text-sm font-bold text-[#8A5D00] mt-0.5">{{ t(u.tag) }}</p>
-              <p class="mt-3 text-base text-[#333434] leading-relaxed">{{ t(u.highlight) }}</p>
+              <h3 class="font-display text-2xl font-bold text-[color:var(--fl-ink)]">{{ t(u.label) }}</h3>
+              <p class="text-sm font-bold text-[color:var(--fl-gold-ink)] mt-0.5">{{ t(u.tag) }}</p>
+              <p class="mt-3 text-base text-[color:var(--fl-ink-3)] leading-relaxed">{{ t(u.highlight) }}</p>
             </div>
-            <div class="bg-white rounded-2xl border border-[#E1E3E3] overflow-hidden">
+            <div class="bg-[color:var(--fl-card)] rounded-2xl border border-[color:var(--fl-line)] overflow-hidden">
               <table class="fl-specs w-full">
                 <caption class="sr-only">{{ (isAr ? 'مواصفات ' : 'Specifications of ') + t(u.label) }}</caption>
                 <tbody>
@@ -303,7 +303,7 @@
               <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="fl-btn fl-btn--line sm:col-span-2">
                 <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" /></svg>
                 {{ isAr ? `نزّل بروشور الشاحنة رقم ${u.number}` : `Download the ${t(u.label)} brochure` }}
-                <span class="text-sm font-medium text-[#6F7070]">{{ isAr ? `(${u.brochure.pages} صفحات، PDF)` : `(PDF, ${u.brochure.pages} pages)` }}</span>
+                <span class="text-sm font-medium text-[color:var(--fl-muted)]">{{ isAr ? `(${u.brochure.pages} صفحات، PDF)` : `(PDF, ${u.brochure.pages} pages)` }}</span>
               </a>
             </div>
           </div>
@@ -312,7 +312,7 @@
     </section>
 
     <!-- ===== How buying works: a real sequence, so it is numbered ===== -->
-    <section id="how-to-buy" class="scroll-mt-24 bg-[#191919] text-white" aria-labelledby="fleet-steps-title">
+    <section id="how-to-buy" class="fl-band scroll-mt-24 bg-[color:var(--fl-band)] text-white" aria-labelledby="fleet-steps-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
         <h2 id="fleet-steps-title" class="fl-h2 font-display font-bold mb-10">{{ isAr ? 'كيف تتم عملية الشراء' : 'How buying works' }}</h2>
         <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
@@ -326,19 +326,19 @@
     </section>
 
     <!-- ===== Buyer's inspection checklist (general practice, not claims about these trucks) ===== -->
-    <section v-if="fleet.checklist?.length" class="bg-[#F2F3F3]" aria-labelledby="fleet-check-title">
+    <section v-if="fleet.checklist?.length" class="bg-[color:var(--fl-bg-alt)]" aria-labelledby="fleet-check-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20">
         <div class="max-w-[62ch] mb-9">
-          <h2 id="fleet-check-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'ماذا تفحص في شاحنة تزويد وقود مستعملة' : 'What to check on a used aircraft refueler' }}</h2>
-          <p class="mt-3 text-lg text-[#444545] leading-relaxed">{{ isAr ? 'هذه النقاط نجهّز لها في المعاينة بالدوحة، سواء حضرت بنفسك أو أرسلت فاحصاً من طرفك.' : 'We prepare for these points at the inspection in Doha, whether you attend yourself or send your own inspector.' }}</p>
+          <h2 id="fleet-check-title" class="fl-h2 font-display font-bold text-[color:var(--fl-ink)]">{{ isAr ? 'ماذا تفحص في شاحنة تزويد وقود مستعملة' : 'What to check on a used aircraft refueler' }}</h2>
+          <p class="mt-3 text-lg text-[color:var(--fl-ink-2)] leading-relaxed">{{ isAr ? 'هذه النقاط نجهّز لها في المعاينة بالدوحة، سواء حضرت بنفسك أو أرسلت فاحصاً من طرفك.' : 'We prepare for these points at the inspection in Doha, whether you attend yourself or send your own inspector.' }}</p>
         </div>
         <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <li v-for="(c, i) in fleet.checklist" :key="i" class="bg-white border border-[#DADCDC] rounded-[14px] p-5 md:p-6">
-            <h3 class="font-display text-lg font-bold text-[#191919]">{{ t(c.title) }}</h3>
-            <p class="mt-2 text-[15px] text-[#444545] leading-relaxed">{{ t(c.text) }}</p>
+          <li v-for="(c, i) in fleet.checklist" :key="i" class="bg-[color:var(--fl-card)] border border-[color:var(--fl-edge)] rounded-[14px] p-5 md:p-6">
+            <h3 class="font-display text-lg font-bold text-[color:var(--fl-ink)]">{{ t(c.title) }}</h3>
+            <p class="mt-2 text-[15px] text-[color:var(--fl-ink-2)] leading-relaxed">{{ t(c.text) }}</p>
           </li>
         </ul>
-        <p v-if="fleet.guide" class="mt-8 text-base text-[#444545]">
+        <p v-if="fleet.guide" class="mt-8 text-base text-[color:var(--fl-ink-2)]">
           {{ isAr ? 'للمزيد عن معدات التزويد وجودة الوقود والسلامة:' : 'More on refuelling equipment, fuel quality and safety:' }}
           <NuxtLink :to="localePath(`/blog/${fleet.guide.id}`)" class="fl-link">{{ t(fleet.guide.title) }}</NuxtLink>
         </p>
@@ -346,27 +346,27 @@
     </section>
 
     <!-- ===== FAQ ===== -->
-    <section v-if="faq.length" class="bg-white" aria-labelledby="fleet-faq-title">
+    <section v-if="faq.length" class="bg-[color:var(--fl-bg)]" aria-labelledby="fleet-faq-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20 grid gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
         <div>
-          <h2 id="fleet-faq-title" class="fl-h2 font-display font-bold text-[#191919]">{{ isAr ? 'أسئلة المشترين عن شاحنات تزويد الطائرات' : 'Buyers\' questions about these refuelers' }}</h2>
-          <p class="mt-3 text-base text-[#5E5F5F] leading-relaxed">{{ isAr ? 'سؤالك غير موجود؟ راسلنا على واتساب.' : 'Question not here? Message us on WhatsApp.' }}</p>
+          <h2 id="fleet-faq-title" class="fl-h2 font-display font-bold text-[color:var(--fl-ink)]">{{ isAr ? 'أسئلة المشترين عن شاحنات تزويد الطائرات' : 'Buyers\' questions about these refuelers' }}</h2>
+          <p class="mt-3 text-base text-[color:var(--fl-ink-2)] leading-relaxed">{{ isAr ? 'سؤالك غير موجود؟ راسلنا على واتساب.' : 'Question not here? Message us on WhatsApp.' }}</p>
           <a :href="waHref" target="_blank" rel="noopener noreferrer" @click="trackWa('faq')" class="fl-link mt-3 inline-flex" dir="ltr">+974 5150 5014</a>
         </div>
         <div>
-          <details v-for="(item, i) in faq" :key="i" class="group border-b border-[#E1E3E3] py-5 first:pt-0">
-            <summary class="fl-summary font-display text-lg md:text-xl font-bold text-[#191919] cursor-pointer flex items-start justify-between gap-4">
+          <details v-for="(item, i) in faq" :key="i" class="group border-b border-[color:var(--fl-line)] py-5 first:pt-0">
+            <summary class="fl-summary font-display text-lg md:text-xl font-bold text-[color:var(--fl-ink)] cursor-pointer flex items-start justify-between gap-4">
               <span>{{ item.q }}</span>
               <span aria-hidden="true" class="flex-shrink-0 mt-1 text-[#E99E05] transition-transform group-open:rotate-45 text-2xl leading-none">+</span>
             </summary>
-            <p class="mt-3 text-base md:text-lg text-[#444545] leading-relaxed max-w-[70ch]">{{ item.a }}</p>
+            <p class="mt-3 text-base md:text-lg text-[color:var(--fl-ink-2)] leading-relaxed max-w-[70ch]">{{ item.a }}</p>
           </details>
         </div>
       </div>
     </section>
 
     <!-- ===== Request an offer ===== -->
-    <section id="request" class="scroll-mt-24 bg-[#191919] text-white border-b border-white/10" aria-labelledby="fleet-request-title">
+    <section id="request" class="fl-band scroll-mt-24 bg-[color:var(--fl-band)] text-white border-b border-white/10" aria-labelledby="fleet-request-title">
       <div class="container mx-auto px-4 md:px-8 lg:px-12 py-14 md:py-20 grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-start">
         <div>
           <h2 id="fleet-request-title" class="fl-h2 font-display font-bold">{{ isAr ? 'اطلب عرضك' : 'Request your offer' }}</h2>
@@ -390,17 +390,17 @@
           </dl>
         </div>
 
-        <form @submit.prevent="submit" class="bg-white text-[#191919] rounded-2xl p-6 md:p-10 space-y-6">
+        <form @submit.prevent="submit" class="fl-form bg-[color:var(--fl-card)] text-[color:var(--fl-ink)] rounded-2xl p-6 md:p-10 space-y-6">
           <div class="hidden" aria-hidden="true"><label>Website <input v-model="hp" type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 
           <fieldset>
             <legend class="fl-label">{{ isAr ? 'الشاحنة المطلوبة* (واحدة أو أكثر)' : 'Truck(s) you want* (one or more)' }}</legend>
             <div class="grid grid-cols-2 gap-2.5">
-              <label v-for="u in units" :key="u.key" class="flex items-center gap-3 border rounded-xl px-4 py-3 cursor-pointer transition" :class="isSelected(u.number) ? 'border-[#E99E05] bg-[#FFF6E2]' : 'border-[#E1E3E3] hover:border-[#A9AAAA]'">
+              <label v-for="u in units" :key="u.key" class="flex items-center gap-3 border rounded-xl px-4 py-3 cursor-pointer transition" :class="isSelected(u.number) ? 'border-[#E99E05] bg-[color:var(--fl-gold-tint)]' : 'border-[color:var(--fl-line)] hover:border-[color:var(--fl-hover-line)]'">
                 <input type="checkbox" :checked="isSelected(u.number)" @change="toggle(u.number)" class="w-5 h-5 accent-[#E99E05]">
                 <span class="flex flex-col">
                   <span class="font-bold">{{ t(u.label) }}</span>
-                  <span class="text-xs text-[#6F7070]" dir="ltr">{{ t(u.hours) }}</span>
+                  <span class="text-xs text-[color:var(--fl-muted)]" dir="ltr">{{ t(u.hours) }}</span>
                 </span>
               </label>
             </div>
@@ -442,7 +442,7 @@
             <span v-if="loading">{{ isAr ? 'جاري الإرسال...' : 'Sending...' }}</span>
             <span v-else>{{ submitLabel }}</span>
           </button>
-          <p v-if="status" :class="statusType === 'success' ? 'text-green-700' : 'text-red-600'" class="text-center font-bold text-base" role="status">{{ status }}</p>
+          <p v-if="status" :class="statusType === 'success' ? 'text-[color:var(--fl-ok)]' : 'text-[color:var(--fl-err)]'" class="text-center font-bold text-base" role="status">{{ status }}</p>
         </form>
       </div>
     </section>
@@ -612,7 +612,7 @@ useHead({ bodyAttrs: { class: 'fleet-landing' } })
 const cellClass = (r, vi, v) => {
   if (r.best === vi) return 'is-best'
   if (isNR(t(v))) return 'is-nr'
-  return 'text-[#333434]'
+  return 'text-[color:var(--fl-ink-3)]'
 }
 
 // WhatsApp: the message carries the page link and the trucks picked so far.
@@ -703,9 +703,6 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 </script>
 
 <style scoped>
-/* The landing page keeps its own palette in the site's dark theme too (fixed light and dark bands). */
-.fleet { color-scheme: light; }
-
 /* Hero: charcoal with a faint ramp-light glow behind the film, nothing else decorative. */
 .fl-hero {
   background:
@@ -761,7 +758,7 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 .fl-meter--light .fl-drum { width: 1.6rem; height: 2.2rem; line-height: 2.2rem; font-size: 1.25rem; }
 .fl-meter--light .fl-drum > span { animation: none; }
 .fl-meter--light .fl-drum--tenth { box-shadow: inset 0 0 0 1px #d6d8d8; }
-.fl-meter--light .fl-unit-h { color: #6F7070; }
+.fl-meter--light .fl-unit-h { color: var(--fl-muted); }
 @media (max-width: 639px) {
   .fl-drum { width: 1.2rem; height: 1.75rem; line-height: 1.75rem; font-size: 1rem; }
   .fl-unit-h { margin-inline-start: 4px; }
@@ -789,8 +786,8 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 .fl-btn--gold:hover { background: #d08f04; }
 .fl-btn--light { background: #fff; color: #191919; }
 .fl-btn--light:hover { background: #ececec; }
-.fl-btn--line { border: 1px solid #191919; color: #191919; background: #fff; font-weight: 700; }
-.fl-btn--line:hover { background: #191919; color: #fff; }
+.fl-btn--line { border: 1px solid var(--fl-strong); color: var(--fl-ink); background: transparent; font-weight: 700; }
+.fl-btn--line:hover { background: var(--fl-ink); color: var(--fl-card); }
 .fl-btn-sm {
   min-height: 46px;
   padding: 0 0.75rem;
@@ -802,68 +799,68 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 }
 .fl-btn-sm--gold { background: #E99E05; color: #191919; }
 .fl-btn-sm--gold:hover { background: #d08f04; }
-.fl-btn-sm--on { background: #191919; color: #fff; }
-.fl-btn-sm--line { border: 1px solid #191919; color: #191919; }
-.fl-btn-sm--line:hover { background: #191919; color: #fff; }
-.fl-link { font-weight: 700; color: #191919; text-decoration: underline; text-decoration-color: #E99E05; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.fl-btn-sm--on { background: var(--fl-ink); color: var(--fl-card); }
+.fl-btn-sm--line { border: 1px solid var(--fl-strong); color: var(--fl-ink); }
+.fl-btn-sm--line:hover { background: var(--fl-ink); color: var(--fl-card); }
+.fl-link { font-weight: 700; color: var(--fl-ink); text-decoration: underline; text-decoration-color: #E99E05; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 
 /* Sale terms: one band, separated by rules rather than boxes. */
 @media (min-width: 640px) {
-  .fl-term + .fl-term { border-inline-start: 1px solid #E1E3E3; }
+  .fl-term + .fl-term { border-inline-start: 1px solid var(--fl-line); }
   .fl-term:nth-child(3) { border-inline-start: 0; padding-inline-start: 0; }
 }
 @media (min-width: 1024px) {
-  .fl-term:nth-child(3) { border-inline-start: 1px solid #E1E3E3; padding-inline-start: 2rem; }
+  .fl-term:nth-child(3) { border-inline-start: 1px solid var(--fl-line); padding-inline-start: 2rem; }
 }
 
 /* Truck cards */
 .fl-card {
-  background: #fff;
-  border: 1px solid #DADCDC;
+  background: var(--fl-card);
+  border: 1px solid var(--fl-edge);
   border-radius: 14px;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .fl-card.is-on { border-color: #E99E05; box-shadow: 0 0 0 1px #E99E05; }
 
 /* Comparison table */
-.fl-table-wrap { border: 1px solid #DADCDC; border-radius: 14px; }
+.fl-table-wrap { border: 1px solid var(--fl-edge); border-radius: 14px; }
 .fl-table { border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; }
-.fl-table th, .fl-table td { padding: 12px 16px; text-align: start; vertical-align: top; border-bottom: 1px solid #ECEDED; font-size: 15px; }
-.fl-table thead th { background: #fff; border-bottom: 1px solid #191919; padding-top: 18px; }
+.fl-table th, .fl-table td { padding: 12px 16px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--fl-line-soft); font-size: 15px; }
+.fl-table thead th { background: var(--fl-bg); border-bottom: 1px solid var(--fl-strong); padding-top: 18px; }
 .fl-table tbody tr:last-child th, .fl-table tbody tr:last-child td { border-bottom: 0; }
 .fl-table tbody:last-of-type tr:last-child th, .fl-table tbody:last-of-type tr:last-child td { border-bottom: 0; }
-.fl-group th { background: #F2F3F3; color: #191919; font-family: 'Changa', 'Tajawal', sans-serif; font-weight: 700; font-size: 15px; padding-top: 14px; padding-bottom: 10px; }
-.fl-sticky { position: sticky; inset-inline-start: 0; z-index: 1; background: #fff; }
-.fl-table td.is-best { background: #FFF1D4; color: #191919; font-weight: 700; }
-.fl-table td.is-nr, .fl-specs td.is-nr { color: #8A8B8B; font-style: italic; }
+.fl-group th { background: var(--fl-group); color: var(--fl-ink); font-family: 'Changa', 'Tajawal', sans-serif; font-weight: 700; font-size: 15px; padding-top: 14px; padding-bottom: 10px; }
+.fl-sticky { position: sticky; inset-inline-start: 0; z-index: 1; background: var(--fl-bg); }
+.fl-table td.is-best { background: var(--fl-best); color: var(--fl-ink); font-weight: 700; }
+.fl-table td.is-nr, .fl-specs td.is-nr { color: var(--fl-faint); font-style: italic; }
 
 /* Per-truck specs */
-.fl-specs th, .fl-specs td { padding: 11px 16px; text-align: start; vertical-align: top; border-bottom: 1px solid #ECEDED; font-size: 15px; }
+.fl-specs th, .fl-specs td { padding: 11px 16px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--fl-line-soft); font-size: 15px; }
 .fl-specs tr:last-child th, .fl-specs tr:last-child td { border-bottom: 0; }
-.fl-specs th { width: 46%; font-weight: 700; color: #191919; }
-.fl-specs td { color: #333434; font-variant-numeric: tabular-nums; }
+.fl-specs th { width: 46%; font-weight: 700; color: var(--fl-ink); }
+.fl-specs td { color: var(--fl-ink-3); font-variant-numeric: tabular-nums; }
 
 /* Tabs */
 .fl-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .fl-tab {
   display: inline-flex; flex-direction: column; align-items: flex-start;
-  padding: 0.7rem 1.1rem; border-radius: 10px; border: 1px solid #DADCDC; background: #fff; color: #444545;
+  padding: 0.7rem 1.1rem; border-radius: 10px; border: 1px solid var(--fl-edge); background: var(--fl-card); color: var(--fl-ink-2);
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
-.fl-tab:hover { border-color: #191919; color: #191919; }
-.fl-tab[aria-selected='true'] { background: #191919; border-color: #191919; color: #fff; }
+.fl-tab:hover { border-color: var(--fl-strong); color: var(--fl-ink); }
+.fl-tab[aria-selected='true'] { background: var(--fl-ink); border-color: var(--fl-ink); color: var(--fl-card); }
 .fl-tab:focus-visible { outline: 3px solid #E99E05; outline-offset: 2px; }
 .fl-arrow {
-  width: 44px; height: 44px; border-radius: 10px; border: 1px solid #191919; color: #191919; background: #fff;
+  width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--fl-strong); color: var(--fl-ink); background: var(--fl-card);
   display: inline-flex; align-items: center; justify-content: center; transition: background 0.15s ease, color 0.15s ease;
 }
-.fl-arrow:hover { background: #191919; color: #fff; }
+.fl-arrow:hover { background: var(--fl-ink); color: var(--fl-card); }
 
 /* Key facts: label and value on one ruled line. */
-.fl-facts > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid #ECEDED; }
-.fl-facts > div:first-child { border-top: 1px solid #191919; }
-.fl-facts dt { font-weight: 700; color: #191919; font-size: 15px; }
-.fl-facts dd { color: #333434; font-size: 15px; line-height: 1.6; }
+.fl-facts > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--fl-line-soft); }
+.fl-facts > div:first-child { border-top: 1px solid var(--fl-strong); }
+.fl-facts dt { font-weight: 700; color: var(--fl-ink); font-size: 15px; }
+.fl-facts dd { color: var(--fl-ink-3); font-size: 15px; line-height: 1.6; }
 
 /* Steps */
 .fl-step-n { display: block; font-size: 3.4rem; line-height: 1; color: #E99E05; }
@@ -874,12 +871,13 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 .fl-summary::-webkit-details-marker { display: none; }
 
 /* Form */
-.fl-label { display: block; margin-bottom: 0.5rem; font-size: 0.875rem; font-weight: 700; color: #374151; }
+.fl-label { display: block; margin-bottom: 0.5rem; font-size: 0.875rem; font-weight: 700; color: var(--fl-label); }
 .fl-input {
-  width: 100%; padding: 0.85rem 1rem; background: #F7F8F8; border: 1px solid #DADCDC; border-radius: 10px; color: #191919; outline: none;
+  width: 100%; padding: 0.85rem 1rem; background: var(--fl-input); border: 1px solid var(--fl-input-line); border-radius: 10px; color: var(--fl-ink); outline: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .fl-input:focus { border-color: #E99E05; box-shadow: 0 0 0 3px rgba(233, 158, 5, 0.25); }
+.fl-input::placeholder { color: var(--fl-faint); opacity: 1; }
 
 @media (prefers-reduced-motion: reduce) {
   .fl-drum > span { animation: none; }
@@ -888,6 +886,33 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 </style>
 
 <style>
+/* Light and dark palettes for the landing page. Non-scoped so html.dark (set by the site's theme toggle) reaches it.
+   The hero, the buying steps and the request band stay charcoal in both modes. */
+.fleet {
+  --fl-bg: #FFFFFF; --fl-bg-alt: #F2F3F3; --fl-card: #FFFFFF; --fl-band: #191919;
+  --fl-ink: #191919; --fl-ink-2: #444545; --fl-ink-3: #333434; --fl-label: #374151;
+  --fl-muted: #6F7070; --fl-faint: #767777; --fl-gold-ink: #8A5D00;
+  --fl-line: #E1E3E3; --fl-line-soft: #ECEDED; --fl-edge: #DADCDC; --fl-strong: #191919; --fl-hover-line: #A9AAAA;
+  --fl-group: #F2F3F3; --fl-best: #FFF1D4; --fl-gold-tint: #FFF6E2;
+  --fl-input: #F7F8F8; --fl-input-line: #DADCDC; --fl-ok: #15803D; --fl-err: #DC2626;
+  color-scheme: light;
+}
+html.dark .fleet {
+  --fl-bg: #141515; --fl-bg-alt: #1B1C1C; --fl-card: #222323; --fl-band: #1E1F1F;
+  --fl-ink: #F3F3F3; --fl-ink-2: #C3C4C4; --fl-ink-3: #D7D8D8; --fl-label: #D7D8D8;
+  --fl-muted: #A3A4A4; --fl-faint: #959696; --fl-gold-ink: #F2B43A;
+  --fl-line: #323333; --fl-line-soft: #2A2B2B; --fl-edge: #3A3B3B; --fl-strong: #D0D1D1; --fl-hover-line: #6F7070;
+  --fl-group: #272828; --fl-best: rgba(233, 158, 5, 0.2); --fl-gold-tint: rgba(233, 158, 5, 0.14);
+  --fl-input: #1A1B1B; --fl-input-line: #444545; --fl-ok: #4ADE80; --fl-err: #F87171;
+  color-scheme: dark;
+}
+html.dark .fleet .fl-hero { box-shadow: inset 0 -1px 0 #2A2B2B; }
+html.dark .fleet .fl-band { border-top: 1px solid #2C2D2D; }
+html.dark .fleet .fl-form { border: 1px solid var(--fl-edge); }
+/* Photos and white product cut-outs: plate and image dimmed together, so cut-out edges stay invisible and photos lose their glare. */
+html.dark .fleet .fl-plate { background: #E8E8E8; }
+html.dark .fleet .fl-plate img, html.dark .fleet img.fl-plate { filter: brightness(0.92); }
+
 /* On phones the landing page's own action bar replaces the site's floating buttons. */
 @media (max-width: 1023px) {
   body.fleet-landing .bx-float { display: none !important; }
