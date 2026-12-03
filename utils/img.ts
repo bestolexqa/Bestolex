@@ -3,7 +3,8 @@
 // photo.webp keeps the full size; photo-480.webp / photo-800.webp sit next to it.
 const PRESETS: { match: RegExp, widths: number[], full: number }[] = [
   { match: /^\/gold-mining\/stages\/[^/]+-photo\.webp$/, widths: [480, 800], full: 1280 },
-  { match: /^\/gold-mining\/support\/[^/]+\.webp$/, widths: [480], full: 900 },
+  // Support and category images: the owner's 4:3 set of 3 Dec 2026, 1280x960 + 800 + 480.
+  { match: /^\/gold-mining\/support\/[^/]+\.webp$/, widths: [480, 800], full: 1280 },
   { match: /^\/gold-mining\/covers\/[^/]+\.webp$/, widths: [800, 1200], full: 1588 },
   { match: /^\/gold-mining\/hero\.webp$/, widths: [800, 1200], full: 1588 }
 ]

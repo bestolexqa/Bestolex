@@ -134,7 +134,7 @@
               <h3 class="m-0 font-display font-semibold text-[25px] leading-[1.3]">{{ isAr ? 'المعدات الثقيلة' : 'Heavy equipment' }}</h3>
               <p class="m-0 text-base leading-[1.75] text-[#C4C5C5]">{{ isAr ? 'شاحنات تعدين، ورافعات على شاحنات، ولوادر للمناجم تحت الأرض، نورّدها حسب الطلب.' : 'Mining trucks, truck-mounted cranes and underground loaders, supplied on request.' }}</p>
             </div>
-            <img src="/gold-mining/support/heavy-equipment.webp" :srcset="goldSrcset('/gold-mining/support/heavy-equipment.webp')" sizes="(min-width: 768px) 300px, 100vw" decoding="async" :alt="isAr ? 'شاحنة تعدين ورافعة على شاحنة من غلاف كتالوج BXH-01' : 'Mining truck and truck-mounted crane from the BXH-01 catalogue cover'" loading="lazy" class="flex-[1_1_240px] min-w-0 h-60 object-cover block">
+            <img src="/gold-mining/support/heavy-equipment.webp" :srcset="goldSrcset('/gold-mining/support/heavy-equipment.webp')" sizes="(min-width: 768px) 300px, 100vw" decoding="async" :alt="isAr ? 'شاحنة تعدين قلابة ورافعة على شاحنة ولودر للمناجم تحت الأرض' : 'Mining dump truck, truck-mounted crane and underground mine loader'" loading="lazy" class="flex-[1_1_240px] min-w-0 h-60 object-cover block">
           </NuxtLink>
           <NuxtLink :to="localePath('/products/category/energy-solutions')" class="flex flex-wrap text-white bg-[#222323] border border-[#343535] rounded-[14px] overflow-hidden hover:border-[#E99E05] transition">
             <div class="flex-[1_1_260px] p-7 flex flex-col gap-3 justify-center">
@@ -142,9 +142,7 @@
               <h3 class="m-0 font-display font-semibold text-[25px] leading-[1.3]">{{ isAr ? 'الطاقة للموقع: مولدات الديزل والغاز' : 'Site power: diesel and gas generators' }}</h3>
               <p class="m-0 text-base leading-[1.75] text-[#C4C5C5]">{{ isAr ? 'مجموعات توليد ومولدات محمولة ومحركات لتشغيل الكسارات ومصانع المعالجة بعيداً عن الشبكة.' : 'Generator sets, portable generators and engines to run crushers and processing plants off the grid.' }}</p>
             </div>
-            <div class="flex-[1_1_240px] min-w-0 h-60 bg-[#EEF0F0]">
-              <img src="/products/diesel-generator-sets/diesel-genset-silent.webp" :alt="isAr ? 'مجموعة توليد ديزل صامتة' : 'Silent diesel generator set'" loading="lazy" class="w-full h-full object-contain p-4 mix-blend-multiply">
-            </div>
+            <img src="/gold-mining/support/diesel-gas-generators.webp" :srcset="goldSrcset('/gold-mining/support/diesel-gas-generators.webp')" sizes="(min-width: 768px) 300px, 100vw" decoding="async" :alt="isAr ? 'مجموعة توليد غاز مفتوحة ومولد ديزل صامت ولوحة تحكم كهربائية' : 'Open gas generator set, silent diesel generator and electrical control panel'" loading="lazy" class="flex-[1_1_240px] min-w-0 h-60 object-cover block">
           </NuxtLink>
         </div>
       </div>
