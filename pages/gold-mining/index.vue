@@ -55,9 +55,9 @@
             </form>
           </div>
         </div>
-        <!-- Owner's 16:9 composite (4 Dec 2026): shown whole, edges faded into the section; mb-16 keeps it above the 64px cut -->
+        <!-- Owner's 16:9 mine scene (4 Dec 2026, baked-in logo removed: its Arabic line was misspelt): shown whole, edges faded into the section; mb-16 keeps it above the 64px cut -->
         <div class="relative flex-[1_1_560px] aspect-video md:aspect-auto md:min-h-[440px] mb-16">
-          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="900" :alt="isAr ? 'معدات لكل مراحل تعدين الذهب: حفارة وشاحنة تعدين ولودر، ومضخة لب، ومجارٍ حلزونية وجيج ومركّز طارد مركزي، وأجهزة مختبر، ومولد وبرج إنارة، ومعدات سلامة' : 'Equipment for every stage of gold mining: drill rig, haul truck and loader, slurry pump, spirals, jig and centrifugal concentrator, laboratory equipment, a generator and light tower, and safety gear'"
+          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="900" :alt="isAr ? 'منجم ذهب مكشوف: حفارة تحمّل الخام، وشاحنات تعدين، وكسارة فكية وسيور ناقلة وطاحونة كرات، وطاولة غسيل، وخزانات معالجة، وسبائك ذهب' : 'Open-pit gold mine: an excavator loading ore, haul trucks, a jaw crusher, conveyors and a ball mill, a washing table, process tanks and gold bars'"
             class="absolute inset-0 w-full h-full object-contain gm-fade" fetchpriority="high">
         </div>
       </div>
