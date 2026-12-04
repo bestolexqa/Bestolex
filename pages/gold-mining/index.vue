@@ -197,11 +197,16 @@
         <p class="m-0 text-sm text-[#5E5F5F] dark:text-gray-400">{{ isAr ? 'الكتالوجات التي عليها «اطلب نسخة» تُحدَّث إصداراتها، ونرسلها لك على واتساب أو البريد.' : 'Catalogues marked “Request” are being updated; we send them by WhatsApp or e-mail.' }}</p>
       </div>
     </section>
+
+    <!-- Phones: quote and WhatsApp bar -->
+    <MiningMobileBar :wa-href="waLink" :locale="locale" />
   </div>
 </template>
 
 <script setup>
-import { whatsappLink } from '~/utils/leads'
+import { whatsappLink, miningWaText } from '~/utils/leads'
+import { sourceTag } from '~/utils/attribution'
+import { SITE_URL } from '~/utils/seo'
 import { rowId } from '~/utils/miningUi'
 import { goldSrcset, goldSmall } from '~/utils/img'
 
@@ -224,7 +229,10 @@ const railStyle = (i) => {
   return { ...side, top: '0', bottom: '0' }
 }
 
-const waLink = computed(() => whatsappLink(isAr.value ? 'السلام عليكم، أريد عرض سعر لمعدات تعدين الذهب.' : 'Hello, I would like a quote for gold mining equipment.'))
+// Ready-made WhatsApp message (hero button and phone bar): page link and a reference (GM · source).
+const src = ref('WEB')
+onMounted(() => { src.value = sourceTag() })
+const waLink = computed(() => whatsappLink(miningWaText({ ar: isAr.value, item: isAr.value ? 'معدات تعدين الذهب' : 'gold mining equipment', url: `${SITE_URL}${localePath('/gold-mining')}`, ref: `GM · ${src.value}` })))
 const waCatalogue = (c) => whatsappLink(isAr.value ? `السلام عليكم، أرجو إرسال كتالوج ${c.code} (${c.title.ar}).` : `Hello, please send me the ${c.code} catalogue (${c.title.en}).`)
 const trackDownload = (c) => {
   try { $fetch('/api/analytics/track', { method: 'POST', body: { event_type: 'datasheet_request', target_name: `كتالوج ${c.code}` } }) } catch (e) {}

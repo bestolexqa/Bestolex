@@ -36,7 +36,29 @@ function sourceLabel (a: Record<string, string>): string {
   return 'مباشر أو غير معروف'
 }
 
+// Per-IP limit (strategy 2027, P0): a buyer sends one or two requests; a burst is a script.
+// The count lives in the warm server instance, which is enough to stop simple floods without
+// a separate store. Lines tagged [lead-alert] are the ones to watch in the Vercel logs.
+const WINDOW_MS = 10 * 60 * 1000
+const MAX_PER_WINDOW = 8
+const hits = new Map<string, number[]>()
+function overLimit (ip: string): boolean {
+  const now = Date.now()
+  const recent = (hits.get(ip) || []).filter(at => now - at < WINDOW_MS)
+  recent.push(now)
+  hits.set(ip, recent)
+  if (hits.size > 5000) {
+    for (const [key, times] of hits) if (!times.some(at => now - at < WINDOW_MS)) hits.delete(key)
+  }
+  return recent.length > MAX_PER_WINDOW
+}
+
 export default defineEventHandler(async (event) => {
+  const ip = getRequestIP(event, { xForwardedFor: true }) || 'unknown'
+  if (overLimit(ip)) {
+    console.warn(`[lead-alert] rate_limited ip=${ip}`)
+    throw createError({ statusCode: 429, statusMessage: 'Too many requests, please try again in a few minutes', data: { reason: 'rate_limited' } })
+  }
   const body = (await readBody(event)) || {}
 
   // Honeypot: the forms carry a hidden "website" field that people never see. Bots that fill
@@ -108,6 +130,7 @@ export default defineEventHandler(async (event) => {
   const storedMessage = [lead.message, extraLines.join('\n')].filter(Boolean).join('\n\n')
 
   let stored = false
+  const storedAttribution = { ...attribution, channel, form_name: formName || null, country: lead.country || null, request_id: requestId }
   if (supabase) {
     try {
       const row: Record<string, unknown> = {
@@ -122,7 +145,7 @@ export default defineEventHandler(async (event) => {
         message: storedMessage,
         is_quote_request: isQuote,
         status: 'new',
-        attribution: { ...attribution, channel, form_name: formName || null, country: lead.country || null, request_id: requestId }
+        attribution: storedAttribution
       }
       let { error: dbError } = await supabase.from('quote_requests').insert([row])
       // The attribution column is added by supabase/migrations/20261203_quote_requests_attribution.sql;
@@ -139,12 +162,15 @@ export default defineEventHandler(async (event) => {
     }
   }
 
-  const subject = (isQuote
+  // Nobody reads the logs in real time, so a lead that missed the database says so in its own mail.
+  if (!stored) console.error(`[lead-alert] db_insert_failed ${requestId}`)
+  const subject = (stored ? '' : '⚠ غير محفوظ في قاعدة البيانات · ') + (isQuote
     ? `طلب ${typeAr || 'عرض سعر'}: ${productName} - من ${lead.name}`
     : `رسالة جديدة من الموقع${typeAr ? ` (${typeAr})` : ''}: ${lead.name}`) + ` [${requestId}]`
 
   const rows: [string, string][] = [
     ['رقم الطلب', requestId],
+    ...(stored ? [] : [['حفظ الطلب', '⚠ لم يُحفظ في قاعدة البيانات، أضِفه إلى السجل يدوياً'] as [string, string]]),
     ['الاسم', lead.name],
     ['الشركة', lead.company || na],
     ['المسمى الوظيفي', lead.jobTitle || na],
@@ -228,9 +254,21 @@ export default defineEventHandler(async (event) => {
   }
 
   if (stored) {
-    // The mailbox is down but the request is safe in the database.
+    // The mailbox is down but the request is safe in the database. Mark the row, so the
+    // dashboard shows which requests never reached the inbox.
+    console.error(`[lead-alert] mail_failed ${requestId} (stored)`)
+    const admin = useSupabaseAdmin()
+    if (admin) {
+      try {
+        await admin.from('quote_requests').update({ attribution: { ...storedAttribution, mail_status: 'failed' } }).eq('attribution->>request_id', requestId)
+      } catch (markErr) {
+        console.warn('[lead] could not mark mail_status on the stored row:', markErr)
+      }
+    }
     return { success: true, requestId, stored: true, mailDelivered: false }
   }
+
+  console.error(`[lead-alert] lost ${requestId}: neither stored nor mailed`)
 
   throw createError({
     statusCode: 502,

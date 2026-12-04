@@ -145,11 +145,16 @@
         </a>
       </div>
     </section>
+
+    <!-- Phones: quote and WhatsApp bar -->
+    <MiningMobileBar v-if="stage" :wa-href="waQuote" :locale="locale" />
   </div>
 </template>
 
 <script setup>
-import { whatsappLink } from '~/utils/leads'
+import { whatsappLink, miningWaText } from '~/utils/leads'
+import { sourceTag } from '~/utils/attribution'
+import { SITE_URL } from '~/utils/seo'
 import { goldSrcset, goldSmall } from '~/utils/img'
 
 const { locale } = useI18n()
@@ -182,6 +187,10 @@ const familiesLine = (g) => {
 
 const waCatalogue = computed(() => whatsappLink(isAr.value ? `السلام عليكم، أرجو إرسال كتالوج ${stage.value.code} (${stage.value.title.ar}).` : `Hello, please send me the ${stage.value.code} catalogue (${stage.value.title.en}).`))
 const waAsk = computed(() => whatsappLink(isAr.value ? `السلام عليكم، أحتاج مساعدة في اختيار معدات ${stage.value.title.ar}.` : `Hello, I need help choosing ${stage.value.title.en} equipment.`))
+// Ready-made WhatsApp message for the bar: stage, catalogue code, page link and a reference (code · source).
+const src = ref('WEB')
+onMounted(() => { src.value = sourceTag() })
+const waQuote = computed(() => whatsappLink(miningWaText({ ar: isAr.value, item: isAr.value ? `معدات ${stage.value.title.ar}` : `${stage.value.title.en} equipment`, code: stage.value.code, url: `${SITE_URL}${route.path}`, ref: `${stage.value.code || 'GM'} · ${src.value}` })))
 const trackDownload = (code) => {
   try { $fetch('/api/analytics/track', { method: 'POST', body: { event_type: 'datasheet_request', target_name: `كتالوج ${typeof code === 'string' ? code : stage.value.code}` } }) } catch (e) {}
 }
