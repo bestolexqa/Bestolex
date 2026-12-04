@@ -46,6 +46,16 @@ export function requestNumber (): string {
   return `BX-${d}-${rnd.padStart(6, '0')}`
 }
 
+// Reference for a WhatsApp or phone click (contact-click request from the ads project, 4 Dec 2026):
+// the same Doha date + 6 characters as a request number, with WA or TEL instead of BX so it is never
+// mistaken for a stored quote request. A WhatsApp click puts it in the ready-made message, so sales
+// can match the chat to the stored click (table contact_clicks).
+export const CLICK_REF_RE = /^(WA|TEL)-\d{6}-[A-Z0-9]{6}$/
+
+export function clickRef (kind: 'whatsapp' | 'phone'): string {
+  return requestNumber().replace(/^BX/, kind === 'whatsapp' ? 'WA' : 'TEL')
+}
+
 // Quote-request statuses on the dashboard (merged proposal, approved 4 Dec 2026). "completed" is the old
 // last step, kept so a row saved with it still shows a label.
 export const LEAD_STATUSES = [

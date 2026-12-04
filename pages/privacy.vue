@@ -9,7 +9,7 @@
         <header class="text-center border-b border-gray-200 dark:border-gray-800 pb-10 mb-12">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-400 text-xs sm:text-sm font-semibold mb-4">
             <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-            {{ locale === 'ar' ? 'آخر تحديث: 16 سبتمبر 2026' : 'Last Updated: 16 September 2026' }}
+            {{ locale === 'ar' ? 'آخر تحديث: 4 ديسمبر 2026' : 'Last Updated: 4 December 2026' }}
           </div>
           <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight mb-4">
             {{ locale === 'ar' ? 'سياسة الخصوصية' : 'Privacy Policy' }}
@@ -408,6 +408,9 @@
               <h3 class="font-bold text-lg text-gray-900 dark:text-white mb-2">إشارات القياس عند عدم منح الموافقة</h3>
               <p class="text-sm sm:text-base text-gray-600 dark:text-gray-300">
                 بحسب إعدادات Google Consent Mode المستخدمة، قد تُرسَل إلى Google إشارات قياس محدودة لا تستخدم ملفات تعريف الارتباط عندما لا تُمنح الموافقة، وذلك لأغراض القياس المجمع والنمذجة وتحسين دقة التقارير، وفق إعدادات الخدمة وسياسات Google.
+              </p>
+              <p class="text-sm sm:text-base text-gray-600 dark:text-gray-300 mt-3">
+                وعند نقرك زر واتساب أو رقم الهاتف في الموقع، نسجّل في خادمنا وقت النقرة والصفحة ومصدر الزيارة، ومنه معرّف النقرة الإعلانية إذا وصلت من إعلان Google، دون اسمك أو رقمك أو بريدك. ونرسل إلى Google Ads معرّف النقرة الإعلانية ووقت النقرة فقط، لنعرف عدد طلبات التواصل التي جاءت من إعلاناتنا. ولا نرسلها للزوار من الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا إلا بعد موافقتهم على ملفات التسويق.
               </p>
             </div>
 
@@ -952,6 +955,9 @@
               <h3 class="font-bold text-lg text-gray-900 dark:text-white mb-2">Measurement signals without consent</h3>
               <p class="text-sm sm:text-base text-gray-600 dark:text-gray-300">
                 Depending on the Google Consent Mode settings in use, limited cookieless measurement signals may be sent to Google when consent is not given, for aggregated measurement, modelling and improving report accuracy, in accordance with the service settings and Google's policies.
+              </p>
+              <p class="text-sm sm:text-base text-gray-600 dark:text-gray-300 mt-3">
+                When you click a WhatsApp button or a phone number on the website, our server records the time, the page and where your visit came from, including the ad click identifier if you arrived from a Google ad, without your name, number or email. We send Google Ads only the ad click identifier and the time of the click, to count the contact requests that came from our ads. For visitors from the EU, the EEA, the United Kingdom and Switzerland, this is sent only after they accept marketing cookies.
               </p>
             </div>
 
