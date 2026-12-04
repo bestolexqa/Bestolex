@@ -281,7 +281,7 @@
                 <th scope="col" class="text-start px-3 sm:px-4 py-3">{{ t('الكتالوج', 'Catalogue') }}</th>
                 <th scope="col" class="text-start px-3 sm:px-4 py-3">{{ t('المرحلة أو القسم', 'Stage or section') }}</th>
                 <th scope="col" class="text-start px-3 sm:px-4 py-3">{{ t('عائلات', 'Families') }}</th>
-                <th scope="col" class="text-start px-3 sm:px-4 py-3">{{ t('موديلات وأنواع', 'Models & types') }}</th>
+                <th scope="col" class="text-start px-3 sm:px-4 py-3">{{ t('المنتجات', 'Products') }}</th>
               </tr>
             </thead>
             <tbody>
@@ -299,7 +299,7 @@
               </tr>
             </tbody>
           </table>
-          <p class="text-sm text-slate dark:text-gray-400 mt-3">{{ t('المصدر: أغلفة كتالوجات بيستوليكس BXC-02 إلى BXC-10 بإصداراتها الحالية، دون كتالوج الكيماويات BXC-11 المخصص للجهات المرخّصة. الكتالوجات تُحدَّث باستمرار.', 'Source: covers of Bestolex catalogues BXC-02 to BXC-10, current editions, excluding the BXC-11 process-chemicals catalogue for licensed buyers. Catalogues are updated continuously.') }}</p>
+          <p class="text-sm text-slate dark:text-gray-400 mt-3">{{ t('المصدر: أغلفة كتالوجات بيستوليكس لتعدين الذهب بإصداراتها الحالية (12 كتالوجاً؛ BXS-01 وBXS-02 في سطر واحد). كتالوج الكيماويات BXC-11 للجهات المرخّصة. الكتالوجات تُحدَّث باستمرار.', 'Source: covers of the Bestolex gold-mining catalogues, current editions (12 catalogues; BXS-01 and BXS-02 share one row). The BXC-11 process-chemicals catalogue is for licensed buyers. Catalogues are updated continuously.') }}</p>
         </div>
 
         <div class="grid lg:grid-cols-2 gap-8 mt-10">
@@ -519,9 +519,12 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { whatsappLink } from '~/utils/leads'
 import { SOURCING_SECTORS } from '~/utils/sourcing'
-import { MINING_CHAIN, MINING_TOTALS, fmtCount } from '~/utils/miningCounts'
+import { MINING_CATALOGUES, MINING_TOTALS, thousandsBelow, fmtCount } from '~/utils/miningCounts'
 
-const CHAIN = MINING_TOTALS.chain
+// Gold-mining counts, the same wording on every page (owner, 4 Dec 2026 12:20): "more than 3,000 products from
+// 12 catalogues", from utils/miningCounts.ts (all gold-mining catalogues: 12 / 177 / 3,206 on 4 Dec 2026).
+const ALL = MINING_TOTALS.all
+const MORE_THAN = fmtCount(thousandsBelow(ALL.models))
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
@@ -538,7 +541,7 @@ const catImage = id => ((navData.value || []).find(c => c.id === id) || {}).imag
 const heroFacts = [
   { lar: 'الوكالة', len: 'Agency', ar: 'الوكيل الحصري لساب تك في قطر', en: 'Exclusive SAB TECH agent in Qatar' },
   { lar: 'تعدين الذهب', len: 'Gold mining', ar: 'شريككم المتكامل لحلول تعدين الذهب في الشرق الأوسط وأفريقيا', en: 'Your integrated gold mining solutions partner in the Middle East & Africa' },
-  { lar: 'تعدين الذهب', len: 'Gold mining', ar: `${fmtCount(CHAIN.models)} موديلاً ونوعاً في ${CHAIN.catalogues} كتالوجات`, en: `${fmtCount(CHAIN.models)} models and types in ${CHAIN.catalogues} catalogues` },
+  { lar: 'تعدين الذهب', len: 'Gold mining', ar: `أكثر من ${MORE_THAN} منتج من ${ALL.catalogues} كتالوجاً`, en: `More than ${MORE_THAN} products from ${ALL.catalogues} catalogues` },
   { lar: 'الأسواق', len: 'Markets', ar: 'قطر، والشرق الأوسط وأفريقيا', en: 'Qatar, the Middle East and Africa' }
 ]
 
@@ -548,11 +551,11 @@ const keyFacts = [
   { ar: 'الوكيل الحصري في قطر لمنتجات ساب تك في أربعة خطوط: أنظمة التحميل والمستودعات، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية.', en: 'The exclusive agent in Qatar for SAB TECH products in four lines: loading and warehouse systems, waste and recycling, perimeter protection and industrial doors.' },
   { ar: 'بيستوليكس شريككم المتكامل لحلول تعدين الذهب في الشرق الأوسط وأفريقيا.', en: 'Bestolex is your integrated gold mining solutions partner in the Middle East & Africa.' },
   { ar: 'ثلاثة مجالات عمل: حلول المنشآت في قطر، وحلول الطاقة لقطر والشرق الأوسط وأفريقيا، وحلول تعدين الذهب للشرق الأوسط وأفريقيا.', en: 'Three business areas: facility solutions in Qatar, energy solutions for Qatar, the Middle East and Africa, and gold-mining solutions for the Middle East and Africa.' },
-  { ar: `تعدين الذهب: ${CHAIN.catalogues} كتالوجات، و${CHAIN.families} عائلة منتجات، و${fmtCount(CHAIN.models)} موديلاً ونوعاً، من التنقيب حتى صبّ السبائك.`, en: `Gold mining: ${CHAIN.catalogues} catalogues, ${CHAIN.families} product families and ${fmtCount(CHAIN.models)} models and types, from exploration to the gold bar.`, sar: 'المصدر: كتالوجات بيستوليكس BXC-02 إلى BXC-10، الإصدارات الحالية.', sen: 'Source: Bestolex catalogues BXC-02 to BXC-10, current editions.' },
+  { ar: `تعدين الذهب: أكثر من ${MORE_THAN} منتج من ${ALL.catalogues} كتالوجاً، في ${ALL.families} عائلة منتجات، من التنقيب حتى صبّ السبائك.`, en: `Gold mining: more than ${MORE_THAN} products from ${ALL.catalogues} catalogues, in ${ALL.families} product families, from exploration to the gold bar.`, sar: 'المصدر: كتالوجات بيستوليكس لتعدين الذهب BXC-02 إلى BXC-11 وBXS-01 وBXS-02، الإصدارات الحالية.', sen: 'Source: Bestolex gold-mining catalogues BXC-02 to BXC-11, BXS-01 and BXS-02, current editions.' },
   { ar: 'الطاقة: ألواح شمسية حتى 740 واط، ومولدات حتى 2,750 kVA، و8 فئات منتجات شمسية.', en: 'Energy: solar panels up to 740 W, generator sets up to 2,750 kVA, and 8 solar product categories.', sar: 'المصدر: كتالوجات بيستوليكس BXSC-01 وBXE-01 وسلسلة BXSC.', sen: 'Source: Bestolex catalogues BXSC-01, BXE-01 and the BXSC series.' },
   { ar: 'التوريد حسب الطلب: أي آلة أو معدّة ليست في أقسامنا، لأي نشاط، من مصانع حول العالم.', en: 'Sourcing on request: any machine or equipment outside our sections, for any activity, from manufacturers worldwide.' },
   { ar: 'خدمة من ثماني مراحل، من المعاينة إلى قطع الغيار، مع التركيب أو الإشراف الفني عليه حسب المنتج ونطاق العمل.', en: 'An eight-stage service from site survey to spare parts, with installation or technical supervision according to the product and scope.' },
-  { ar: 'طلبات تعدين الذهب: الرد خلال 3 أيام عمل، وفحص العقوبات قبل إرسال أي عرض.', en: 'Gold-mining requests: a reply within 3 working days, and sanctions screening before any quotation is sent.' },
+  { ar: 'طلبات تعدين الذهب: الرد خلال 3 أيام عمل.', en: 'Gold-mining requests: a reply within 3 working days.' },
   { ar: 'ساعات العمل: 7:00–18:00، الأحد إلى الخميس والسبت.', en: 'Working hours: 7:00–18:00, Sunday to Thursday and Saturday.', contact: true }
 ]
 
@@ -581,7 +584,7 @@ const companyData = [
 const glanceStats = [
   { n: '3', ar: 'مجالات عمل', en: 'business areas' },
   { n: '4', ar: 'خطوط ساب تك في قطر', en: 'SAB TECH lines in Qatar' },
-  { n: fmtCount(CHAIN.models), ar: 'موديلاً ونوعاً لتعدين الذهب', en: 'gold-mining models and types' },
+  { n: `+${MORE_THAN}`, ar: 'منتج لتعدين الذهب', en: 'gold-mining products' },
   { n: '2,750 kVA', ar: 'مولدات حتى', en: 'generator sets up to' }
 ]
 
@@ -616,15 +619,15 @@ const otherLines = [
   { link: '/sourcing', icons: SOURCING_SECTORS.slice(0, 8).map(x => x.icon), ar: 'التوريد حسب الطلب', en: 'Sourcing on request', dar: 'أي آلة أو معدّة ليست في أقسامنا، لأي نشاط: معدات البناء والسقالات، وقطع الغيار، والمضخات والضواغط، ومكائن الورش، ومعدات المطاعم والفنادق والمزارع، من مصانع حول العالم.', den: 'Any machine or equipment outside our sections, for any activity: construction equipment and scaffolding, spare parts, pumps and compressors, workshop machines, and equipment for restaurants, hotels and farms, from manufacturers worldwide.', car: 'التوريد حسب الطلب', cen: 'Sourcing on request' }
 ]
 
-// Gold-mining counts from the covers of the current catalogue editions (BXC-02 to BXC-10), read from
-// utils/miningCounts.ts like every other page; BXC-11 (licensed chemicals) and the safety catalogues excluded.
-const chain = MINING_CHAIN
-const chainTotals = CHAIN
+// Gold-mining counts from the covers of the current catalogue editions, all 12 catalogues (BXC-02 to BXC-11,
+// BXS-01 and BXS-02), read from utils/miningCounts.ts like every other page.
+const chain = MINING_CATALOGUES
+const chainTotals = ALL
 
 const goldStats = [
-  { n: String(chain.length), ar: 'كتالوجات', en: 'catalogues' },
-  { n: String(chainTotals.families), ar: 'عائلة منتجات', en: 'product families' },
-  { n: chainTotals.models.toLocaleString('en-US'), ar: 'موديلاً ونوعاً', en: 'models and types' }
+  { n: String(ALL.catalogues), ar: 'كتالوجاً', en: 'catalogues' },
+  { n: String(ALL.families), ar: 'عائلة منتجات', en: 'product families' },
+  { n: `+${MORE_THAN}`, ar: 'منتج', en: 'products' }
 ]
 
 // Numbered markers on /about/gold-mining-chain.webp (positions in % of the 1921 x 819 image).
@@ -641,8 +644,6 @@ const chainMarks = [
 const goldHandling = [
   { ar: 'الرد على طلبات العروض خلال 3 أيام عمل', en: 'Reply to quotation requests within 3 working days' },
   { ar: 'الرد خلال ساعات العمل بتوقيت الدوحة (GMT+3)', en: 'Replies during Doha business hours (GMT+3)' },
-  { ar: 'فحص العقوبات قبل إرسال أي عرض', en: 'Sanctions screening before any quotation is sent' },
-  { ar: 'شروط التصدير يُتفق عليها لكل طلب ولكل مشترٍ', en: 'Export terms agreed per request and per buyer' },
   { ar: 'الشحن إلى ميناء الوصول', en: 'Shipping to the destination port' }
 ]
 
@@ -678,7 +679,7 @@ const terms = [
   { ar: 'مدد التوريد', en: 'Lead times', dar: 'تقديرية لكل منتج، وتُؤكَّد في العرض.', den: 'Estimated for each product and confirmed in the quotation.' },
   { ar: 'التغذية الكهربائية', en: 'Power supply', dar: 'موديلات ساب تك المورَّدة في قطر: 240/415 فولت، 50 هرتز حسب شبكة قطر.', den: 'SAB TECH models supplied in Qatar: 240/415 V, 50 Hz, to the Qatar grid.' },
   { ar: 'ما بعد البيع', en: 'After-sales', dar: 'صيانة وقائية وتصحيحية وقطع غيار حسب المنتج واتفاقية الخدمة.', den: 'Preventive and corrective maintenance, and spare parts, according to the product and the service agreement.' },
-  { ar: 'التصدير', en: 'Export', dar: 'طلبات تعدين الذهب: الرد خلال 3 أيام عمل، وفحص العقوبات، وشروط لكل طلب.', den: 'Gold-mining requests: a reply within 3 working days, sanctions screening, and terms per request.' }
+  { ar: 'الشحن خارج قطر', en: 'Shipping outside Qatar', dar: 'طلبات تعدين الذهب: الرد خلال 3 أيام عمل، وتفاصيل الشحن والدفع في عرض السعر لكل طلب.', den: 'Gold-mining requests: a reply within 3 working days, with shipping and payment details in the quotation for each request.' }
 ]
 
 const stages = [
@@ -735,7 +736,7 @@ const faq = [
   { q: { ar: 'هل تتولى بيستوليكس التركيب؟', en: 'Does Bestolex install equipment?' }, a: { ar: 'نتولى التركيب أو الإشراف الفني على التركيب حسب المنتج ونطاق العمل، ثم الاختبار والتشغيل وتدريب المشغلين والصيانة.', en: 'We handle installation or technical supervision of installation according to the product and scope, followed by testing, commissioning, operator training and maintenance.' } },
   { q: { ar: 'هل تورّد بيستوليكس معدات غير موجودة في موقعها؟', en: 'Does Bestolex supply equipment that is not on its website?' }, a: { ar: 'نعم. خدمة التوريد حسب الطلب تغطي أي آلة أو معدّة لأي نشاط، من مصانع حول العالم، مع الشحن والتخليص الجمركي والتدريب.', en: 'Yes. The sourcing on request service covers any machine or equipment for any activity, from manufacturers worldwide, with shipping, customs clearance and training.' } },
   { q: { ar: 'هل تعمل بيستوليكس خارج قطر؟', en: 'Does Bestolex work outside Qatar?' }, a: { ar: 'السوق الأساسي قطر. وتورّد بيستوليكس معدات تعدين الذهب والطاقة إلى مشاريع الشرق الأوسط وأفريقيا.', en: 'Qatar is the main market. Bestolex also supplies gold-mining and energy equipment to projects in the Middle East and Africa.' } },
-  { q: { ar: 'ما الذي تغطيه بيستوليكس في تعدين الذهب؟', en: 'What does Bestolex cover in gold mining?' }, a: { ar: `السلسلة كاملة من مورّد واحد في ${CHAIN.catalogues} كتالوجات: التنقيب والحفر، ومستهلكات الحفر، والتكسير والطحن والغربلة، والغسيل وتركيز الذهب، ومعالجة الخام، والمضخات، والصهر والتنقية، والمختبر، ودعم الأسطول. والمجموع ${CHAIN.families} عائلة و${fmtCount(CHAIN.models)} موديلاً ونوعاً.`, en: `The whole chain from one supplier in ${CHAIN.catalogues} catalogues: exploration and drilling, drilling consumables, crushing, grinding and screening, washing and gold concentration, ore processing, pumps, smelting and refining, laboratory, and fleet support, with ${CHAIN.families} families and ${fmtCount(CHAIN.models)} models and types in total.` } },
+  { q: { ar: 'ما الذي تغطيه بيستوليكس في تعدين الذهب؟', en: 'What does Bestolex cover in gold mining?' }, a: { ar: `السلسلة كاملة من مورّد واحد في ${ALL.catalogues} كتالوجاً: التنقيب والحفر، ومستهلكات الحفر، والتكسير والطحن والغربلة، والغسيل وتركيز الذهب، ومعالجة الخام، والمضخات، والصهر والتنقية، والمختبر، ودعم الأسطول، وكيماويات المعالجة للجهات المرخّصة، والسلامة ومرافق الموقع. والمجموع أكثر من ${MORE_THAN} منتج في ${ALL.families} عائلة.`, en: `The whole chain from one supplier in ${ALL.catalogues} catalogues: exploration and drilling, drilling consumables, crushing, grinding and screening, washing and gold concentration, ore processing, pumps, smelting and refining, laboratory, fleet support, process chemicals for licensed buyers, and safety and site facilities, with more than ${MORE_THAN} products in ${ALL.families} families in total.` } },
   { q: { ar: 'كم يستغرق الرد على طلب عرض السعر؟', en: 'How fast do you reply to a quotation request?' }, a: { ar: 'طلبات تعدين الذهب: خلال 3 أيام عمل. وطلبات المنشآت في قطر: نعود إليك بعرض فني وتجاري بعد دراسة المتطلبات، وبعد المعاينة عند الحاجة.', en: 'Gold-mining requests: within 3 working days. Facility requests in Qatar: we return a technical and commercial proposal after studying your requirements and, where needed, a site survey.' } },
   { q: { ar: 'هل تنشر بيستوليكس أسعاراً؟', en: 'Does Bestolex publish prices?' }, a: { ar: 'لا. يُعدّ كل عرض من متطلبات العميل.', en: 'No. Each quotation is prepared from the customer\'s requirements.' } },
   { q: { ar: 'ما ضمان المنتجات؟', en: 'What warranty applies?' }, a: { ar: 'منتجات ساب تك: سنة ضد عيوب التصنيع من تاريخ فاتورة بيستوليكس. والمنتجات الأخرى حسب ضمان المصنّع.', en: "SAB TECH products: one year against manufacturing defects from the date of Bestolex's invoice. Other products: per the manufacturer's warranty." } },

@@ -183,15 +183,16 @@
       </div>
     </section>
 
-    <!-- Export and delivery, with the compliance text (owner's approval of the merged proposal, 4 Dec 2026).
-         Payment shares, warranty months and offer validity stay in each quotation, never on the page. -->
+    <!-- Shipping and support (owner's decision, 4 Dec 2026 12:20): no compliance text and no export terms on the
+         site (Incoterms, payment shares, warranty months, offer validity); they stay internal and in each quotation.
+         The payment notice and the mercury line stay (owner's approvals of 4 Dec 2026). -->
     <section class="ct-gold text-white" aria-labelledby="gm-export">
       <div class="max-w-[1200px] mx-auto px-6 py-16 md:py-[88px] flex flex-wrap gap-10 md:gap-14 items-start">
         <div class="flex-[1_1_360px] flex flex-col gap-[18px]">
-          <h2 id="gm-export" class="m-0 font-display font-bold text-[30px] md:text-[38px] leading-[1.25]">{{ isAr ? 'التصدير والتسليم' : 'Export and delivery' }}</h2>
+          <h2 id="gm-export" class="m-0 font-display font-bold text-[30px] md:text-[38px] leading-[1.25]">{{ isAr ? 'الشحن والدعم الفني' : 'Shipping and technical support' }}</h2>
           <p class="m-0 text-[17px] md:text-[18px] leading-[1.8] text-[#D4D5D5]">{{ isAr
-            ? 'نورّد المعدات من مصانع شركائنا إلى ميناء العميل أو موقع المشروع وفق قواعد Incoterms 2020، ونحدد قاعدة التسليم والعملة وطريقة الدفع ومدة التوريد في عرض السعر.'
-            : 'Equipment is supplied from our partner factories to the buyer\'s port or project site under Incoterms 2020. The delivery term, currency, payment method and lead time are set in each quotation.' }}</p>
+            ? 'نشحن المعدات من مصانع شركائنا إلى المشاريع في الشرق الأوسط وأفريقيا، ونذكر تفاصيل التسليم والدفع ومدة التوريد في عرض السعر لكل طلب.'
+            : 'We ship equipment from our partner factories to projects across the Middle East and Africa. Delivery, payment and lead-time details are set in the quotation for each request.' }}</p>
           <ul class="list-none m-0 p-0 flex flex-col gap-3">
             <li v-for="(c, i) in commitments" :key="i" class="flex gap-3 text-[16px] leading-[1.7]">
               <span aria-hidden="true" class="mt-2.5 w-2 h-2 rounded-full bg-[#E99E05] flex-none"></span>{{ c }}
@@ -282,35 +283,35 @@ const steps = computed(() => isAr.value
   ? ['أضف الموديلات التي تحتاجها من أي مرحلة إلى طلب العرض.', 'اكتب اسمك وهاتفك وبلد الموقع، وأرسل الطلب عبر واتساب أو البريد.', 'نرسل لك عرض السعر والتفاصيل الفنية للموديلات المطلوبة.']
   : ['Add the models you need, from any stage, to the quote request.', 'Enter your name, phone and site country, and send the request by WhatsApp or e-mail.', 'We send you the quotation and the technical details of the models.'])
 const terms = computed(() => isAr.value
-  ? ['نرد على طلبك خلال ساعات العمل بتوقيت الدوحة (GMT+3).', 'نرسل عرض السعر خلال 3 أيام عمل.', 'شروط التصدير والتسليم نتفق عليها حسب كل طلب وبلد الوجهة.', 'نراجع كل طلب وفق قواعد العقوبات والتصدير قبل إرسال عرض السعر.']
-  : ['We reply to your request during Doha business hours (GMT+3).', 'We send the quotation within 3 working days.', 'Export and delivery terms are agreed for each order and destination.', 'Every request is checked against the applicable sanctions and export rules before we quote.'])
+  ? ['نرد على طلبك خلال ساعات العمل بتوقيت الدوحة (GMT+3).', 'نرسل عرض السعر خلال 3 أيام عمل.']
+  : ['We reply to your request during Doha business hours (GMT+3).', 'We send the quotation within 3 working days.'])
 
-// Figures strip: catalogue totals, the models rounded down ("more than 3,000").
+// Figures strip: catalogue totals, the products rounded down ("more than 3,000 products from 12 catalogues",
+// the owner's wording for every page, 4 Dec 2026 12:20).
 const figures = computed(() => {
   const a = MINING_TOTALS.all
   return isAr.value
-    ? [{ n: fmtCount(a.catalogues), label: 'كتالوجاً' }, { n: fmtCount(a.families), label: 'عائلة' }, { pre: 'أكثر من', n: fmtCount(thousandsBelow(a.models)), label: 'موديل' }]
-    : [{ n: fmtCount(a.catalogues), label: 'catalogues' }, { n: fmtCount(a.families), label: 'families' }, { pre: 'more than', n: fmtCount(thousandsBelow(a.models)), label: 'models' }]
+    ? [{ n: fmtCount(a.catalogues), label: 'كتالوجاً' }, { n: fmtCount(a.families), label: 'عائلة' }, { pre: 'أكثر من', n: fmtCount(thousandsBelow(a.models)), label: 'منتج' }]
+    : [{ n: fmtCount(a.catalogues), label: 'catalogues' }, { n: fmtCount(a.families), label: 'families' }, { pre: 'more than', n: fmtCount(thousandsBelow(a.models)), label: 'products' }]
 })
 
-// Export and delivery (merged proposal, approved 4 Dec 2026): fixed commitments only.
+// Shipping and support: service commitments only. No export terms and no compliance text (owner, 4 Dec 2026 12:20);
+// the warranty is the manufacturer's, per product, in each quotation.
 const commitments = computed(() => isAr.value
-  ? ['الدفع حصراً إلى الحساب البنكي الرسمي باسم الشركة.', 'صور وفيديو اختبار المعدة في المصنع قبل الشحن.', 'قائمة قطع غيار موصى بها مع كل عرض.', 'إرشاد فني عن بُعد للتركيب والتشغيل.', 'إشراف ميداني على التركيب عند الطلب، على نفقة المشتري.']
-  : ['Payment only to the company\'s official bank account.', 'Photos and a video of the factory test before shipment.', 'A recommended spare-parts list with every quotation.', 'Remote technical guidance for installation and start-up.', 'On-site installation supervision on request, at the buyer\'s cost.'])
+  ? ['صور وفيديو اختبار المعدة في المصنع قبل الشحن.', 'قائمة قطع غيار موصى بها مع كل عرض.', 'إرشاد فني عن بُعد للتركيب والتشغيل.', 'إشراف ميداني على التركيب عند الطلب.']
+  : ['Photos and a video of the factory test before shipment.', 'A recommended spare-parts list with every quotation.', 'Remote technical guidance for installation and start-up.', 'On-site installation supervision on request.'])
 const exportFaq = computed(() => isAr.value
   ? [
-      { q: 'ما قواعد التسليم التي تعملون بها؟', a: 'نعمل وفق قواعد Incoterms 2020: التسليم إلى ميناء العميل (CIF أو CFR)، أو في بلد الشحن (FOB أو FCA) لمن لديه وكيل شحن، أو إلى موقع المشروع (DAP) عند الطلب. ونحدد القاعدة والعملة ومدة التوريد في عرض السعر.' },
-      { q: 'كيف يتم الدفع؟', a: 'بتحويل بنكي أو اعتماد مستندي، وحصراً إلى الحساب البنكي الرسمي باسم بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م). ونحدد الدفعات في عرض السعر. لا نطلب الدفع إلى أي حساب آخر، فإن وصلك طلب كهذا فتواصل معنا على +974 51505014 قبل أي تحويل.' },
-      { q: 'ما الضمان على المعدات؟', a: 'نذكر الضمان في عرض السعر لكل معدة، وهو مطابق لضمان المصنع. ولا يشمل الضمان قطع الاستهلاك مثل البطانات والمناخل والسيور والشفرات. ونرفق مع كل عرض قائمة بقطع الغيار الموصى بها.' },
-      { q: 'هل تشرفون على التركيب والتشغيل؟', a: 'نرسل لك صور وفيديو اختبار المعدة في المصنع قبل الشحن، ونقدّم إرشاداً فنياً عن بُعد للتركيب والتشغيل. ويمكن أن نرسل مشرفاً إلى الموقع عند الطلب، على نفقة المشتري.' },
-      { q: 'هل تراجعون الطلبات وفق قواعد التصدير؟', a: 'نعم. تلتزم بيستوليكس بالأنظمة المعمول بها في التجارة الدولية وضوابط التصدير والاستيراد. بعض المنتجات والمواد تخضع لمراجعة الامتثال والتراخيص اللازمة حسب نوع المنتج وبلد الوجهة والمستخدم النهائي والغرض، قبل تأكيد الطلب.' }
+      { q: 'هل تشحنون إلى بلدي؟', a: 'نشحن إلى المشاريع في الشرق الأوسط وأفريقيا، ونذكر في عرض السعر طريقة الشحن والتسليم ومدة التوريد لكل طلب.' },
+      { q: 'كيف يتم الدفع؟', a: 'حصراً إلى الحساب البنكي الرسمي باسم بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م)، ونذكر طريقة الدفع في عرض السعر. لا نطلب الدفع إلى أي حساب آخر، فإن وصلك طلب كهذا فتواصل معنا على +974 51505014 قبل أي تحويل.' },
+      { q: 'ما الضمان على المعدات؟', a: 'الضمان هو ضمان المصنع لكل منتج، ونذكره في عرض السعر لكل معدة. ونرفق مع كل عرض قائمة بقطع الغيار الموصى بها.' },
+      { q: 'هل تشرفون على التركيب والتشغيل؟', a: 'نرسل لك صور وفيديو اختبار المعدة في المصنع قبل الشحن، ونقدّم إرشاداً فنياً عن بُعد للتركيب والتشغيل. ويمكن أن نرسل مشرفاً إلى الموقع عند الطلب.' }
     ]
   : [
-      { q: 'Which delivery terms do you work under?', a: 'We work under Incoterms 2020: delivery to your port (CIF or CFR), in the country of shipment (FOB or FCA) if you have a freight forwarder, or to the project site (DAP) on request. The term, currency and lead time are set in the quotation.' },
-      { q: 'How is payment made?', a: 'By bank transfer or letter of credit, and only to the official bank account of Bestolex Trading of Heavy Equipment and Machinery W.L.L. The payment stages are set in the quotation. We never ask for payment to any other account; if you receive such a request, call us on +974 51505014 before you pay.' },
-      { q: 'What warranty do the machines carry?', a: 'The warranty is stated in the quotation for each machine and matches the manufacturer\'s warranty. Wear parts such as liners, screens, belts and blades are not covered. Every quotation comes with a list of recommended spare parts.' },
-      { q: 'Do you supervise installation and start-up?', a: 'We send photos and a video of the factory test before shipment, and give remote technical guidance for installation and start-up. A supervisor can be sent to the site on request, at the buyer\'s cost.' },
-      { q: 'Do you check requests against export rules?', a: 'Yes. Bestolex complies with applicable international trade, export and import regulations. Some products and materials are subject to compliance checks and licensing based on the product, destination, end user and intended use before an order is confirmed.' }
+      { q: 'Do you ship to my country?', a: 'We ship to projects across the Middle East and Africa, and the quotation sets the shipping and delivery method and the lead time for each request.' },
+      { q: 'How is payment made?', a: 'Only to the official bank account of Bestolex Trading of Heavy Equipment and Machinery W.L.L., and the payment method is set in the quotation. We never ask for payment to any other account; if you receive such a request, call us on +974 51505014 before you pay.' },
+      { q: 'What warranty do the machines carry?', a: 'The warranty is the manufacturer\'s warranty for each product, stated in the quotation for each machine. Every quotation comes with a list of recommended spare parts.' },
+      { q: 'Do you supervise installation and start-up?', a: 'We send photos and a video of the factory test before shipment, and give remote technical guidance for installation and start-up. A supervisor can be sent to the site on request.' }
     ])
 
 // Search: family names, model names and BX codes on the site.
