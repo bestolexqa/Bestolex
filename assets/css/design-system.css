@@ -114,11 +114,13 @@ summary:focus-visible {
 /* Gold-mining section: dark ground with the gold contour lines of the catalogue covers. */
 .ct-gold {
   background-color: #191919;
-  background-image: url('/gold-mining/contour.svg'), radial-gradient(ellipse 70% 60% at 40% 75%, rgba(233, 158, 5, 0.14), rgba(233, 158, 5, 0) 70%);
-  background-size: 1600px auto, 100% 100%;
-  background-position: center top, center;
-  background-repeat: repeat, no-repeat;
+  /* The contour lines are an inline SVG pattern (components/GmContour.vue), not a background image:
+     a 1600px background tile was the largest element on phones and delayed LCP. */
+  background-image: radial-gradient(ellipse 70% 60% at 40% 75%, rgba(233, 158, 5, 0.14), rgba(233, 158, 5, 0) 70%);
+  position: relative;
+  isolation: isolate;
 }
+.gm-contour { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 .gm-cut-64 { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 64px)); }
 .gm-cut-48 { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 48px)); }
 .gm-hero-copy { min-width: 0; max-width: 100%;

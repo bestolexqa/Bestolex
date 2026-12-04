@@ -2,6 +2,7 @@
   <div class="gm bg-white dark:bg-gray-900 text-[#191919] dark:text-white">
     <!-- Hero: approved board "2 · صفحة فرعية: التكسير والطحن والغربلة" -->
     <section class="ct-gold text-white gm-cut-48">
+      <GmContour />
       <div class="flex flex-wrap items-stretch min-h-[520px] lg:min-h-[560px]">
         <div class="gm-hero-copy flex-[1_1_520px] flex flex-col justify-center" style="padding-bottom: 104px">
           <div class="max-w-[600px] flex flex-col gap-6">

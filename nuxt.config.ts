@@ -16,6 +16,19 @@ export default defineNuxtConfig({
       }
     }
   },
+  hooks: {
+    // Mobile LCP (4 Dec 2026): every page carried 35 <link rel="modulepreload"> tags, 170 KB of
+    // JavaScript fetched at high priority alongside the stylesheet and fonts, which on a slow 4G
+    // phone pushed the first paint to 2.3 s and LCP to 3.0 s (Lighthouse, mining hub). Only the entry
+    // script keeps its preload; its imports are fetched as soon as it runs, after the first paint.
+    // Measured locally behind gzip: FCP 2.3 → 1.3 s, LCP 3.0 → 2.3 s.
+    'build:manifest' (manifest) {
+      for (const chunk of Object.values(manifest)) {
+        if (!chunk.isEntry) chunk.preload = false
+        chunk.prefetch = false
+      }
+    }
+  },
   routeRules: {
     // The asset migration downloads from sabtech.com.sa and uploads to Bunny in
     // series, and a certificate is 2.2 MB, so this route needs more than the
