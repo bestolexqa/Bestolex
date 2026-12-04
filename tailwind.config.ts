@@ -21,9 +21,11 @@ export default {
         line: '#E1E3E3',      // حدود البطاقات والجداول
         surface: '#F4F5F5',   // أرضية فصل الأقسام
       },
+      // The AR*/LA* families are system fonts resized to the width of Tajawal/Changa
+      // (assets/css/fonts.css), shown only until the web fonts arrive.
       fontFamily: {
-        sans: ['Tajawal', 'sans-serif'],
-        display: ['Changa', 'Tajawal', 'sans-serif'],
+        sans: ['Tajawal', 'Tajawal AR1', 'Tajawal AR2', 'Tajawal AR3', 'Tajawal LA1', 'Tajawal LA2', 'Tajawal LA3', 'sans-serif'],
+        display: ['Changa', 'Changa AR1', 'Changa AR2', 'Changa AR3', 'Changa LA1', 'Changa LA2', 'Changa LA3', 'Tajawal', 'sans-serif'],
       }
     },
   },
