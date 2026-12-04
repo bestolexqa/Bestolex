@@ -602,7 +602,7 @@ const orgDepartments = [
 
 const orgPartners = [
   { ar: 'ساب تك', en: 'SAB TECH', dar: 'الشريك المصنّع، ووكالة حصرية في قطر', den: 'Manufacturing partner, exclusive agency in Qatar' },
-  { ar: 'المصانع العالمية', en: 'International manufacturers', dar: 'وكالات وتوزيع معتمد', den: 'Agency and authorised distribution' },
+  { ar: 'المصانع العالمية', en: 'International manufacturers', dar: 'شبكة دولية من المصنّعين المتخصصين', den: 'An international network of specialized manufacturers' },
   { ar: 'شريك فني', en: 'Technical partner', dar: 'الخدمات الهيدروليكية عند الطلب', den: 'Hydraulic services on request' }
 ]
 
