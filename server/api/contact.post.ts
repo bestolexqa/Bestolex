@@ -1,5 +1,6 @@
 import { useServerSupabase } from '~~/server/utils/supabase'
 import { isMailConfigured, leadRecipients, sendLeadMail } from '~~/server/utils/leadMailer'
+import { leadMailHtml, type LeadMailRow } from '~~/server/utils/leadMailHtml'
 import { REQUEST_TYPES, REQUEST_ID_RE, requestNumber, requestTypeLabel } from '~~/utils/leads'
 import { ATTRIBUTION_KEYS } from '~~/utils/attribution'
 
@@ -168,14 +169,14 @@ export default defineEventHandler(async (event) => {
     ? `طلب ${typeAr || 'عرض سعر'}: ${productName} - من ${lead.name}`
     : `رسالة جديدة من الموقع${typeAr ? ` (${typeAr})` : ''}: ${lead.name}`) + ` [${requestId}]`
 
-  const rows: [string, string][] = [
-    ['رقم الطلب', requestId],
+  const rows: LeadMailRow[] = [
+    ['رقم الطلب', requestId, 'ltr'],
     ...(stored ? [] : [['حفظ الطلب', '⚠ لم يُحفظ في قاعدة البيانات، أضِفه إلى السجل يدوياً'] as [string, string]]),
     ['الاسم', lead.name],
     ['الشركة', lead.company || na],
     ['المسمى الوظيفي', lead.jobTitle || na],
-    ['رقم الهاتف', lead.phone || na],
-    ['البريد الإلكتروني', lead.email || na],
+    ['رقم الهاتف', lead.phone || na, 'ltr'],
+    ['البريد الإلكتروني', lead.email || na, 'ltr'],
     ['نوع الطلب', typeAr || na],
     ['موقع المشروع', lead.location || na],
     ['الدولة', lead.country || na],
@@ -183,8 +184,8 @@ export default defineEventHandler(async (event) => {
     ['القسم', lead.categoryTitle || na],
     ['القناة', channel === 'whatsapp' ? 'واتساب' : channel === 'email' ? 'نموذج الطلب (إرسال)' : 'نموذج'],
     ['مصدر الزيارة', sourceLabel(attribution)],
-    ['صفحة الدخول', attribution.landing_page || na],
-    ['أُرسل من', attribution.submit_page || na]
+    ['صفحة الدخول', attribution.landing_page || na, 'page'],
+    ['أُرسل من', attribution.submit_page || na, 'page']
   ]
 
   const plainText = [
@@ -198,34 +199,15 @@ export default defineEventHandler(async (event) => {
     lead.message || 'لا توجد رسالة'
   ].join('\n')
 
-  const htmlRows = rows.map(([k, v], i) => `
-            <tr${i ? ' style="border-top: 1px solid #f5f5f5;"' : ''}>
-              <td style="padding: 10px 0; color: #777; width: 140px; font-weight: bold;">${esc(k)}:</td>
-              <td style="padding: 10px 0; color: #111; font-weight: 600;">${esc(v)}</td>
-            </tr>`).join('')
-
-  const htmlContent = `
-    <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl; text-align: right; background-color: #f4f6f9; padding: 30px; color: #333;">
-      <div style="max-width: 650px; margin: 0 auto; background: #ffffff; border-radius: 16px; overflow: hidden; border: 1px solid #e1e8ed;">
-        <div style="background: #191919; padding: 25px 30px; text-align: center; border-bottom: 4px solid #E99E05;">
-          <h1 style="color: #ffffff; margin: 0; font-size: 22px; font-weight: bold;">${esc(isQuote ? `طلب ${typeAr || 'عرض سعر'}` : 'رسالة من صفحة تواصل معنا')}</h1>
-          <p style="color: #E99E05; margin: 8px 0 0 0; font-size: 14px; font-weight: 600;">موقع بيستوليكس</p>
-        </div>
-        <div style="padding: 30px;">
-          ${lead.productName ? `<div style="background-color: #fff9ed; border: 2px solid #fce3b5; border-radius: 12px; padding: 20px; margin-bottom: 25px;">
-            <div style="font-size: 13px; color: #b87500; font-weight: bold; margin-bottom: 6px;">المنتج المطلوب:</div>
-            <div style="font-size: 20px; color: #191919; font-weight: 800;">${esc(lead.productName)}</div>
-            ${lead.productUrl ? `<div style="font-size: 13px; margin-top: 8px;"><a href="${esc(lead.productUrl)}" style="color: #E99E05; font-weight: bold;">فتح صفحة المنتج</a></div>` : ''}
-          </div>` : ''}
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 25px; font-size: 15px;">${htmlRows}
-          </table>
-          <h3 style="color: #191919; border-bottom: 2px solid #f0f0f0; padding-bottom: 8px;">الرسالة:</h3>
-          <div style="background: #f9fbfd; border-radius: 8px; padding: 15px; border-right: 4px solid #191919; font-size: 14px; line-height: 1.6; color: #444;">
-            ${lead.message ? esc(lead.message).replace(/\n/g, '<br>') : '<em style="color: #999;">لا توجد رسالة</em>'}
-          </div>
-        </div>
-      </div>
-    </div>`
+  // Layout and the reason for it: server/utils/leadMailHtml.ts (the table ran off the phone screen, 4 Dec 2026).
+  const htmlContent = leadMailHtml({
+    title: isQuote ? `طلب ${typeAr || 'عرض سعر'}` : 'رسالة من صفحة تواصل معنا',
+    productName: lead.productName,
+    productUrl: lead.productUrl,
+    rows,
+    message: lead.message,
+    emptyValue: na
+  })
 
   console.log('=== WEBSITE REQUEST ===')
   console.log('Subject:', subject)
