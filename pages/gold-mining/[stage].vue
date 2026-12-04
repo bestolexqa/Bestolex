@@ -196,17 +196,21 @@ const trackDownload = (code) => {
 }
 
 const SITE = 'https://www.bestolex.com'
-// Titles drop the brand when they would pass 70 characters; descriptions keep the supply line and
-// end the lead on its last whole list item so the meta description stays within 170 characters.
+// Titles drop the brand when they would pass 60 characters; descriptions keep the supply line and
+// end the lead on its last whole list item so the meta description stays within 160 characters.
 const title = computed(() => {
   const name = isAr.value ? `${stage.value.title.ar}: معدات تعدين الذهب` : `${stage.value.title.en}: Gold Mining Equipment`
   const full = `${name} | ${isAr.value ? 'بيستوليكس' : 'Bestolex'}`
-  return full.length <= 70 ? full : name
+  // Titles stay within 60 characters (mining-campaign request, 3 Dec 2026)
+  if (full.length <= 60) return full
+  if (name.length <= 60) return name
+  return isAr.value ? `${stage.value.title.ar} – تعدين الذهب` : `${stage.value.title.en} – Gold Mining`
 })
 const desc = computed(() => {
   const supply = isAr.value ? 'التوريد للشرق الأوسط وأفريقيا.' : 'Supply to the Middle East and Africa.'
-  return `${clampDescription(t(stage.value.lead), 169 - supply.length)} ${supply}`
+  return `${clampDescription(t(stage.value.lead), 159 - supply.length)} ${supply}`
 })
+useMiningOgLocale()
 useSeoMeta({
   title, description: desc, ogTitle: title, ogDescription: desc, ogType: 'website', twitterCard: 'summary_large_image',
   ogImage: () => (stage.value.cover ? `${SITE}${stage.value.cover}` : `${SITE}/gold-mining/og.jpg`),

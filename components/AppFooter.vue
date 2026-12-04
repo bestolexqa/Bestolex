@@ -6,7 +6,7 @@
         <div class="mb-4">
           <NuxtImg src="/logo-dark-transparent.png" alt="Bestolex Logo" class="h-12 object-contain" format="webp" loading="lazy" />
         </div>
-        <p class="text-sm text-gray-400 leading-relaxed">{{ t.about }}</p>
+        <p class="text-sm text-gray-400 leading-relaxed">{{ isMiningPage ? t.aboutMining : t.about }}</p>
         <div class="space-y-3 mt-6 text-sm">
           <!-- 1. Commercial Registration & Trade License (Ministry of Commerce) -->
           <div class="flex items-center justify-between gap-3 bg-gray-800/80 px-3.5 py-2.5 rounded-xl border border-gray-700/70 shadow-sm hover:border-gray-600 transition">
@@ -229,7 +229,10 @@ const TEXT = {
     contact: 'تواصل معنا',
     address: 'المنتزه، المنطقة 24، شارع 830، مبنى 16، الطابق 7، مكتب 714، الدوحة، قطر',
     whatsapp: 'واتساب',
-    hours: 'الأحد إلى الخميس والسبت، من 7:00 إلى 18:00',
+    hours: 'الأحد إلى الخميس والسبت، من 7:00 إلى 18:00 بتوقيت الدوحة (GMT+3)',
+    // Gold-mining pages (mining-campaign request, 3 Dec 2026): the owner's positioning line (4 Dec 2026) and how
+    // the equipment is delivered, instead of the Qatar-only SAB TECH text.
+    aboutMining: 'شريككم المتكامل لحلول تعدين الذهب في الشرق الأوسط وأفريقيا. نورّد المعدات من مصانع شركائنا إلى ميناء العميل أو موقع المشروع وفق قواعد Incoterms 2020، ونحن الوكيل الحصري لمنتجات ساب تك في قطر.',
     follow: 'تابعنا',
     privacy: 'سياسة الخصوصية',
     terms: 'شروط الاستخدام',
@@ -245,7 +248,8 @@ const TEXT = {
     contact: 'Contact Us',
     address: 'Al Muntazah, Zone 24, Street 830, Building 16, Floor 7, Office 714, Doha, Qatar',
     whatsapp: 'WhatsApp',
-    hours: 'Sun–Thu & Sat, 7:00 – 18:00',
+    hours: 'Sun–Thu & Sat, 7:00 – 18:00 Doha time (GMT+3)',
+    aboutMining: 'Your integrated gold mining solutions partner in the Middle East & Africa. Equipment is supplied from our partner factories to the buyer\'s port or project site under Incoterms 2020, and we are the exclusive SAB TECH agent in Qatar.',
     follow: 'Follow Us',
     privacy: 'Privacy Policy',
     terms: 'Terms of Use',
@@ -253,6 +257,7 @@ const TEXT = {
   }
 }
 const t = computed(() => TEXT[locale.value] || TEXT.ar)
+const isMiningPage = useIsMiningPage()
 
 const companyLinks = computed(() => locale.value === 'ar'
   ? [

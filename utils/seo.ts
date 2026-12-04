@@ -85,12 +85,12 @@ export function seoDescription(text: string, max = DESC_MAX): string {
   return `${cut}.`
 }
 
-const DESC_HARD_MAX = 170
+const DESC_HARD_MAX = 160
 // Words a list must not end on once it is cut ("…, tongs and." reads as broken).
 const DANGLING = /[\s،,؛;:\-–]+(and|or|with|for|of|the|to|in|from|plus|مع|من|في|إلى|أو|على|حتى)$/i
 
 /**
- * Keeps a hand-written description as written when it fits in `max` (170) characters; otherwise ends it
+ * Keeps a hand-written description as written when it fits in `max` (160) characters; otherwise ends it
  * on the last complete sentence, or the last complete list item, that fits. Never adds an ellipsis.
  */
 export function clampDescription(text: string, max = DESC_HARD_MAX): string {

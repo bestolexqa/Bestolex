@@ -2,6 +2,12 @@ import productCategories from '~~/data/products.json'
 import { getCachedArticles } from '~~/server/utils/blogStorage'
 import { withRepoArticles } from '~~/server/utils/repoArticles'
 import { STAGES, stageView } from '~~/server/utils/goldMining'
+import lastmodFile from '~~/data/lastmod.json'
+
+// Product, category and gold-mining pages: the day their content last changed (tools/seo/lastmod.py).
+// Articles carry their own date; the static pages get none (no single date is true for them).
+const LASTMOD: Record<string, { date: string }> = (lastmodFile as any).pages || {}
+const lastmodOf = (path: string) => LASTMOD[path]?.date
 
 const BASE = 'https://www.bestolex.com'
 
@@ -22,6 +28,8 @@ const enUrl = (p: string) => `${BASE}/en${p === '/' ? '' : p}`
 function entry(path: string, lastmod?: string, enPath?: string): string {
   const en = enPath || path
   const alternates = [
+    // "ar" and "ar-QA" both point to the Arabic page, as in the pages' own <link rel="alternate"> tags.
+    `<xhtml:link rel="alternate" hreflang="ar" href="${xmlEscape(arUrl(path))}"/>`,
     `<xhtml:link rel="alternate" hreflang="ar-QA" href="${xmlEscape(arUrl(path))}"/>`,
     `<xhtml:link rel="alternate" hreflang="en" href="${xmlEscape(enUrl(en))}"/>`,
     `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(arUrl(path))}"/>`
@@ -36,20 +44,24 @@ export default defineEventHandler(async (event) => {
   const paths: Array<{ path: string, lastmod?: string, enPath?: string }> = STATIC_PATHS.map(path => ({ path }))
 
   // Gold mining: its section page and the stage pages that already list families (the others are noindex).
-  paths.push({ path: '/gold-mining' })
+  paths.push({ path: '/gold-mining', lastmod: lastmodOf('/gold-mining') })
   for (const st of STAGES) {
-    if ((stageView(st.id)?.cards.length || 0) > 0) paths.push({ path: `/gold-mining/${st.id}` })
+    const path = `/gold-mining/${st.id}`
+    if ((stageView(st.id)?.cards.length || 0) > 0) paths.push({ path, lastmod: lastmodOf(path) })
   }
 
   for (const category of productCategories as any[]) {
     // The old gold-mining category URL redirects to /gold-mining.
-    if (category.id !== 'gold-mining') paths.push({ path: `/products/category/${category.id}` })
+    if (category.id !== 'gold-mining') {
+      const path = `/products/category/${category.id}`
+      paths.push({ path, lastmod: lastmodOf(path) })
+    }
     const products = [
       ...(category.products || []),
       ...((category.subcategories || []).flatMap((sub: any) => sub.products || []))
     ]
     for (const product of products) {
-      if (product?.id) paths.push({ path: `/products/${product.id}` })
+      if (product?.id) paths.push({ path: `/products/${product.id}`, lastmod: lastmodOf(`/products/${product.id}`) })
     }
   }
 

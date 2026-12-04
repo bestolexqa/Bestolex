@@ -38,7 +38,7 @@
             </ul>
             <form role="search" class="flex flex-col gap-2.5 mt-2" @submit.prevent="runSearch">
               <label for="hub-search" class="text-[15px] text-[#D4D5D5]">
-                {{ isAr ? `ابحث بين ${fmt(hub?.published?.models)} موديلاً منشوراً على الموقع في ${fmt(hub?.published?.families)} عائلة` : `Search ${fmt(hub?.published?.models)} models published on the site, in ${fmt(hub?.published?.families)} families` }}
+                {{ isAr ? 'ابحث في عائلات وموديلات التعدين المنشورة على الموقع' : 'Search the gold-mining families and models on the site' }}
               </label>
               <div class="flex">
                 <input id="hub-search" v-model="q" type="search" autocomplete="off" :placeholder="isAr ? 'اسم الآلة أو كود BX، مثل: كسارة فكية' : 'Machine name or BX code, e.g. jaw crusher'"
@@ -197,6 +197,7 @@
               <span aria-hidden="true" class="mt-2.5 w-2 h-2 rounded-full bg-[#E99E05] flex-none"></span>{{ c }}
             </li>
           </ul>
+          <MiningPaymentNotice dark />
         </div>
         <div class="flex-[1_1_480px] flex flex-col">
           <h3 class="m-0 mb-2 font-display font-bold text-[22px]">{{ isAr ? 'أسئلة شائعة' : 'Common questions' }}</h3>
@@ -327,7 +328,8 @@ const SITE = 'https://www.bestolex.com'
 const title = computed(() => isAr.value ? 'معدات تعدين الذهب من التنقيب حتى السبيكة | بيستوليكس' : 'Gold Mining Equipment from Exploration to Bullion | Bestolex')
 const desc = computed(() => isAr.value
   ? 'معدات تعدين الذهب لكل مرحلة: التنقيب والحفر، والتكسير والطحن، والغسيل والتركيز، والمعالجة والصهر، مع المختبر والمضخات والسلامة. التوريد للشرق الأوسط وأفريقيا.'
-  : 'Gold mining equipment for every stage, from exploration and drilling to crushing, gold concentration, processing and smelting. Supply to the Middle East and Africa.')
+  : 'Gold mining equipment for every stage: exploration and drilling, crushing, gold concentration, processing and smelting. Supply to the Middle East and Africa.')
+useMiningOgLocale()
 useSeoMeta({ title, description: desc, ogTitle: title, ogDescription: desc, ogImage: `${SITE}/gold-mining/og.jpg`, ogType: 'website', twitterCard: 'summary_large_image' })
 useHead(() => ({
   // The hero is the largest element on phones: fetch it with the HTML (batch 2, LCP).

@@ -825,6 +825,7 @@ const categoryInfo = computed(() => {
   return cat ? { id: cat.id, title: cat.title?.[locale.value] || cat.title?.ar } : null
 })
 
+useMiningOgLocale(() => view.value?.category?.id === 'gold-mining')
 useSeoMeta({
   title: pageTitle,
   description: pageDesc,

@@ -127,7 +127,7 @@
               </NuxtLink>
             </div>
 
-            <div class="mt-4 pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs bg-gray-50 dark:bg-gray-900/50 p-3 rounded-xl">
+            <div v-if="!isMiningPage" class="mt-4 pt-3 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between text-xs bg-gray-50 dark:bg-gray-900/50 p-3 rounded-xl">
               <span class="text-gray-500 font-medium">
                 {{ locale === 'ar' ? 'هل تحتاج إلى استشارة هندسية في موقعك؟' : 'Need an on-site engineering consultation?' }}
               </span>
@@ -243,7 +243,12 @@
           {{ locale === 'ar' ? 'طلب العرض' : 'Quote' }}
           <span class="min-w-[22px] h-[22px] px-1.5 rounded-full bg-primary text-[#191919] inline-flex items-center justify-center font-display text-xs font-bold">{{ quoteCount }}</span>
         </NuxtLink>
-        <button @click="isBookingModalOpen = true" class="group flex items-center gap-2 bg-gradient-to-r from-primary to-orange-500 hover:from-orange-500 hover:to-orange-600 text-white font-bold py-2 px-5 rounded-xl transition-all duration-300 shadow-lg shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-0.5">
+        <!-- Gold-mining pages: export buyers get WhatsApp, not an on-site appointment in Qatar -->
+        <a v-if="isMiningPage" :href="miningWa" target="_blank" rel="noopener" data-wa="header" class="flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5b] text-[#0b2e17] font-bold py-2 px-5 rounded-xl transition">
+          <svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 12.05 0Zm0 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 5.45 0 9.884 4.434 9.881 9.892-.003 5.45-4.437 9.884-9.885 9.884Z" /></svg>
+          <span>{{ locale === 'ar' ? 'واتساب' : 'WhatsApp' }}</span>
+        </a>
+        <button v-else @click="isBookingModalOpen = true" class="group flex items-center gap-2 bg-gradient-to-r from-primary to-orange-500 hover:from-orange-500 hover:to-orange-600 text-white font-bold py-2 px-5 rounded-xl transition-all duration-300 shadow-lg shadow-primary/30 hover:shadow-primary/50 hover:-translate-y-0.5">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:scale-110 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
           </svg>
@@ -414,7 +419,11 @@
 
       <!-- Mobile Actions (Language & Theme) -->
       <div class="flex flex-col gap-4 mt-auto">
-        <button @click="openBookingModalMobile" class="group w-full flex items-center justify-center gap-2 bg-gradient-to-r from-primary to-orange-500 hover:from-orange-500 hover:to-orange-600 text-white py-3 rounded-xl font-bold transition-all duration-300 shadow-lg shadow-primary/30 hover:shadow-primary/50">
+        <a v-if="isMiningPage" :href="miningWa" target="_blank" rel="noopener" data-wa="header" class="w-full flex items-center justify-center gap-2 bg-[#25D366] text-[#0b2e17] py-3 rounded-xl font-bold">
+          <svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 12.05 0Zm0 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 5.45 0 9.884 4.434 9.881 9.892-.003 5.45-4.437 9.884-9.885 9.884Z" /></svg>
+          <span>{{ locale === 'ar' ? 'تواصل عبر واتساب' : 'Contact us on WhatsApp' }}</span>
+        </a>
+        <button v-else @click="openBookingModalMobile" class="group w-full flex items-center justify-center gap-2 bg-gradient-to-r from-primary to-orange-500 hover:from-orange-500 hover:to-orange-600 text-white py-3 rounded-xl font-bold transition-all duration-300 shadow-lg shadow-primary/30 hover:shadow-primary/50">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:scale-110 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
           </svg>
@@ -451,7 +460,8 @@
     </div>
 
     <!-- Booking Modal -->
-    <BookAppointmentModal :is-open="isBookingModalOpen" @close="isBookingModalOpen = false" />
+    <!-- Loaded only when opened: the form's code is not part of every page load -->
+    <LazyBookAppointmentModal v-if="isBookingModalOpen" :is-open="isBookingModalOpen" @close="isBookingModalOpen = false" />
   </header>
 </template>
 
@@ -463,6 +473,7 @@ import { useDark, useToggle } from '@vueuse/core'
 import mockArticles from '@/data/articles.json'
 import mockCategories from '@/data/categories.json'
 import { BLOG_CATEGORIES } from '~~/server/utils/blogCategories'
+import { whatsappLink } from '~/utils/leads'
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
@@ -581,6 +592,12 @@ const isMobileServicesOpen = ref(false)
 const isMobileBlogOpen = ref(false)
 const expandedMobileCategoryId = ref(null)
 const expandedMobileBlogCat = ref(null)
+
+// Gold-mining pages: WhatsApp instead of "Book Appointment" (mining-campaign request, 3 Dec 2026)
+const isMiningPage = useIsMiningPage()
+const miningWa = computed(() => whatsappLink(locale.value === 'ar'
+  ? 'السلام عليكم، أريد الاستفسار عن معدات تعدين الذهب.'
+  : 'Hello, I would like to ask about gold mining equipment.'))
 
 // Booking Modal State
 const isBookingModalOpen = ref(false)
