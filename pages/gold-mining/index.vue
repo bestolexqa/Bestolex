@@ -55,10 +55,10 @@
             </form>
           </div>
         </div>
-        <!-- Hero (owner chose A, 4 Dec 2026): eight real catalogue photos cut out and lined up in two rows on a
-             transparent 4:3 picture, so the section's own background shows behind them; mb-16 keeps it above the 64px cut -->
-        <div class="relative flex-[1_1_560px] aspect-[4/3] md:aspect-auto md:min-h-[440px] mb-16">
-          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="1200" :alt="isAr ? 'آلات من خط إنتاج الذهب: حفارة استكشاف، ومجارٍ حلزونية، ومركّز طارد مركزي، ومحطة غسيل متنقلة، وكسارة فكية، وطاحونة رطبة، وطاحونة كروية، وفرن صهر بالحث' : 'Machines from the gold production line: an exploration drill rig, spiral concentrators, a centrifugal concentrator, a mobile washing plant, a jaw crusher, a wet pan mill, a ball mill and an induction melting furnace'"
+        <!-- Hero (owner's picture, 4 Dec 2026 06:05): its edges fade into the section in the file itself (alpha),
+             with a strip of background added at each side so no machine is faded; mb-16 keeps it above the 64px cut -->
+        <div class="relative flex-[1_1_560px] aspect-[1855/941] md:aspect-auto md:min-h-[440px] mb-16">
+          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="812" :alt="isAr ? 'معدات معالجة خام الذهب: مجارٍ حلزونية، وغربال أسطواني على منصته، وطاحونة كروية، وغربال اهتزازي، ووحدة معالجة بخزان ومضخة' : 'Gold ore processing equipment: spiral concentrators, a trommel screen on its platform, a ball mill, a vibrating screen and a tank-and-pump processing unit'"
             class="absolute inset-0 w-full h-full object-contain" fetchpriority="high">
         </div>
       </div>
