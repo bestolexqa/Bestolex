@@ -24,7 +24,8 @@
           <span v-if="ctx.badge" class="self-start text-sm font-bold border border-[#191919] dark:border-gray-300 rounded-md px-2.5 py-1">{{ t(ctx.badge) }}</span>
           <div class="flex flex-col gap-1.5">
             <h1 class="m-0 font-display font-extrabold leading-[1.15] text-[clamp(32px,4.4vw,56px)]">{{ t(product.name) }}</h1>
-            <span :lang="isAr ? 'en' : 'ar'" class="text-[17px] text-[#5E5F5F] dark:text-gray-400">{{ isAr ? product.name.en : product.name.ar }}</span>
+            <!-- The English name under the Arabic title; English pages show no Arabic (Google Ads "Unsupported language", 4 Dec 2026) -->
+            <span v-if="isAr" lang="en" class="text-[17px] text-[#5E5F5F] dark:text-gray-400">{{ product.name.en }}</span>
           </div>
           <p class="m-0 text-[17px] md:text-[18px] leading-[1.8] text-[#333434] dark:text-gray-300">{{ intro }}</p>
           <!-- Optional family note (wet pan mills: gravity recovery after grinding) -->
@@ -80,7 +81,7 @@
               <button type="button" class="md:hidden flex items-center justify-between gap-3 text-start bg-white dark:bg-gray-900 border border-[#E1E3E3] dark:border-gray-700 rounded-xl px-4 py-3.5 min-h-[56px]" :aria-expanded="isOpen(tp.id) ? 'true' : 'false'" @click="toggleOpen(tp.id)">
                 <span class="flex flex-col">
                   <span class="font-display font-semibold text-[17px]">{{ t(tp.label) }}</span>
-                  <span class="text-[13px] text-[#5E5F5F] dark:text-gray-400"><template v-if="tp.code"><bdi>{{ tp.code }}</bdi>، </template>{{ countLabel(tp) }}</span>
+                  <span class="text-[13px] text-[#5E5F5F] dark:text-gray-400"><template v-if="tp.code"><bdi>{{ tp.code }}</bdi>{{ isAr ? '، ' : ', ' }}</template>{{ countLabel(tp) }}</span>
                 </span>
                 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path :d="isOpen(tp.id) ? 'M6 15l6-6 6 6' : 'M6 9l6 6 6-6'" /></svg>
               </button>

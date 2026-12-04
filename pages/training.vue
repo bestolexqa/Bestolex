@@ -156,7 +156,7 @@
 
             <div class="px-6 pb-6 md:px-8 md:pb-8 pt-0">
               <button 
-                @click="selectProgram(locale === 'ar' ? 'أساسيات الأنظمة الهيدروليكية' : 'Hydraulic Fundamentals')"
+                @click="selectProgram('Hydraulic Fundamentals')"
                 class="w-full py-3.5 bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary text-gray-800 dark:text-gray-200 font-bold rounded-xl transition duration-300 text-sm flex items-center justify-center gap-2"
               >
                 <span>{{ locale === 'ar' ? 'طلب هذا البرنامج' : 'Select This Program' }}</span>
@@ -207,7 +207,7 @@
 
             <div class="px-6 pb-6 md:px-8 md:pb-8 pt-0">
               <button 
-                @click="selectProgram(locale === 'ar' ? 'الأنظمة الهيدروليكية الصناعية' : 'Industrial Hydraulic Systems')"
+                @click="selectProgram('Industrial Hydraulic Systems')"
                 class="w-full py-3.5 bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary text-gray-800 dark:text-gray-200 font-bold rounded-xl transition duration-300 text-sm flex items-center justify-center gap-2"
               >
                 <span>{{ locale === 'ar' ? 'طلب هذا البرنامج' : 'Select This Program' }}</span>
@@ -258,7 +258,7 @@
 
             <div class="px-6 pb-6 md:px-8 md:pb-8 pt-0">
               <button 
-                @click="selectProgram(locale === 'ar' ? 'هيدروليك المعدات المتحركة' : 'Mobile Hydraulics')"
+                @click="selectProgram('Mobile Hydraulics')"
                 class="w-full py-3.5 bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary text-gray-800 dark:text-gray-200 font-bold rounded-xl transition duration-300 text-sm flex items-center justify-center gap-2"
               >
                 <span>{{ locale === 'ar' ? 'طلب هذا البرنامج' : 'Select This Program' }}</span>
@@ -309,7 +309,7 @@
 
             <div class="px-6 pb-6 md:px-8 md:pb-8 pt-0">
               <button 
-                @click="selectProgram(locale === 'ar' ? 'صيانة وتشخيص أعطال الأنظمة الهيدروليكية' : 'Hydraulic Maintenance & Troubleshooting')"
+                @click="selectProgram('Hydraulic Maintenance & Troubleshooting')"
                 class="w-full py-3.5 bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary text-gray-800 dark:text-gray-200 font-bold rounded-xl transition duration-300 text-sm flex items-center justify-center gap-2"
               >
                 <span>{{ locale === 'ar' ? 'طلب هذا البرنامج' : 'Select This Program' }}</span>
@@ -822,11 +822,11 @@
                   v-model="form.program"
                   class="w-full bg-[#1b273b] border border-white/20 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#E99E05] focus:ring-1 focus:ring-[#E99E05]"
                 >
-                  <option value="أساسيات الأنظمة الهيدروليكية">{{ locale === 'ar' ? '01 — أساسيات الأنظمة الهيدروليكية' : '01 — Hydraulic Fundamentals' }}</option>
-                  <option value="الأنظمة الهيدروليكية الصناعية">{{ locale === 'ar' ? '02 — الأنظمة الهيدروليكية الصناعية' : '02 — Industrial Hydraulic Systems' }}</option>
-                  <option value="هيدروليك المعدات المتحركة">{{ locale === 'ar' ? '03 — هيدروليك المعدات المتحركة' : '03 — Mobile Hydraulics' }}</option>
-                  <option value="صيانة وتشخيص أعطال الأنظمة الهيدروليكية">{{ locale === 'ar' ? '04 — صيانة وتشخيص أعطال الأنظمة الهيدروليكية' : '04 — Hydraulic Maintenance & Troubleshooting' }}</option>
-                  <option value="برنامج مخصص لشركتنا">{{ locale === 'ar' ? 'برنامج مخصص لشركتنا (Corporate Custom)' : 'Custom Corporate Training Program' }}</option>
+                  <option value="Hydraulic Fundamentals">{{ locale === 'ar' ? '01 — أساسيات الأنظمة الهيدروليكية' : '01 — Hydraulic Fundamentals' }}</option>
+                  <option value="Industrial Hydraulic Systems">{{ locale === 'ar' ? '02 — الأنظمة الهيدروليكية الصناعية' : '02 — Industrial Hydraulic Systems' }}</option>
+                  <option value="Mobile Hydraulics">{{ locale === 'ar' ? '03 — هيدروليك المعدات المتحركة' : '03 — Mobile Hydraulics' }}</option>
+                  <option value="Hydraulic Maintenance &amp; Troubleshooting">{{ locale === 'ar' ? '04 — صيانة وتشخيص أعطال الأنظمة الهيدروليكية' : '04 — Hydraulic Maintenance & Troubleshooting' }}</option>
+                  <option value="Custom Corporate Training Program">{{ locale === 'ar' ? 'برنامج مخصص لشركتنا (Corporate Custom)' : 'Custom Corporate Training Program' }}</option>
                 </select>
               </div>
             </div>
@@ -984,13 +984,23 @@ const form = ref({
   jobTitle: '',
   phone: '',
   email: '',
-  program: 'أساسيات الأنظمة الهيدروليكية',
+  program: 'Hydraulic Fundamentals',
   participants: '',
   notes: ''
 })
 
 const isSubmitting = ref(false)
 const submitStatus = ref({ success: false, message: '' })
+
+// The select holds the English name (no Arabic in the English page's HTML); the sales e-mail gets the Arabic name.
+const PROGRAMS_AR = {
+  'Hydraulic Fundamentals': 'أساسيات الأنظمة الهيدروليكية',
+  'Industrial Hydraulic Systems': 'الأنظمة الهيدروليكية الصناعية',
+  'Mobile Hydraulics': 'هيدروليك المعدات المتحركة',
+  'Hydraulic Maintenance & Troubleshooting': 'صيانة وتشخيص أعطال الأنظمة الهيدروليكية',
+  'Custom Corporate Training Program': 'برنامج مخصص لشركتنا'
+}
+const programAr = (v) => PROGRAMS_AR[v] || v
 
 const selectProgram = (progName) => {
   form.value.program = progName
@@ -1019,9 +1029,9 @@ const submitTrainingForm = async () => {
         phone: form.value.phone,
         email: form.value.email,
         isQuoteRequest: true,
-        productName: `طلب تسجيل دورة تدريبية: ${form.value.program}`,
+        productName: `طلب تسجيل دورة تدريبية: ${programAr(form.value.program)}`,
         categoryTitle: 'الدورات التدريبية الهيدروليكية',
-        message: `اسم الشركة: ${form.value.company}\nالمسمى الوظيفي: ${form.value.jobTitle}\nالبرنامج المطلوب: ${form.value.program}\nعدد المتدربين: ${form.value.participants || 'غير محدد'}\nمتطلبات وتفاصيل التدريب:\n${form.value.notes || 'لا توجد ملاحظات إضافية'}`
+        message: `اسم الشركة: ${form.value.company}\nالمسمى الوظيفي: ${form.value.jobTitle}\nالبرنامج المطلوب: ${programAr(form.value.program)}\nعدد المتدربين: ${form.value.participants || 'غير محدد'}\nمتطلبات وتفاصيل التدريب:\n${form.value.notes || 'لا توجد ملاحظات إضافية'}`
       }
     })
 
@@ -1038,7 +1048,7 @@ const submitTrainingForm = async () => {
       jobTitle: '',
       phone: '',
       email: '',
-      program: 'أساسيات الأنظمة الهيدروليكية',
+      program: 'Hydraulic Fundamentals',
       participants: '',
       notes: ''
     }

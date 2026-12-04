@@ -831,7 +831,7 @@ useSeoMeta({
   title: pageTitle,
   description: pageDesc,
   // Open Graph for WhatsApp, Facebook, LinkedIn
-  ogSiteName: 'Bestolex Qatar | بيستوليكس قطر',
+  ogSiteName: () => (locale.value === 'ar' ? 'Bestolex Qatar | بيستوليكس قطر' : 'Bestolex Qatar'),
   ogType: 'website',
   ogTitle: pageTitle,
   ogDescription: pageDesc,

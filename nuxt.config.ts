@@ -165,11 +165,9 @@ export default defineNuxtConfig({
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
-        { name: 'author', content: 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) | Bestolex Trading of Heavy Equipment and Machinery W.L.L.' },
         { name: 'theme-color', content: '#E99E05' },
         { name: 'geo.region', content: 'QA' },
         { name: 'geo.placename', content: 'Doha, Qatar' },
-        { property: 'og:site_name', content: 'Bestolex Qatar | بيستوليكس قطر' },
         { property: 'og:type', content: 'website' },
         { name: 'twitter:card', content: 'summary_large_image' }
       ],
