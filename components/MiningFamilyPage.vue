@@ -171,7 +171,7 @@
               <span class="text-sm text-[#C4C5C5] whitespace-nowrap">{{ isAr ? (it.qty === 1 ? '1 وحدة' : `${it.qty} وحدات`) : `${it.qty} ${it.qty === 1 ? 'unit' : 'units'}` }}</span>
             </li>
           </ul>
-          <NuxtLink :to="localePath('/quote')" class="flex items-center justify-center min-h-[52px] rounded-[10px] bg-[#E99E05] text-[#191919] text-[17px] font-extrabold">{{ isAr ? 'مراجعة الطلب وإرساله' : 'Review and send' }}</NuxtLink>
+          <NuxtLink :to="localePath('/gold-mining/quote')" class="flex items-center justify-center min-h-[52px] rounded-[10px] bg-[#E99E05] text-[#191919] text-[17px] font-extrabold">{{ isAr ? 'مراجعة الطلب وإرساله' : 'Review and send' }}</NuxtLink>
           <a :href="waAsk" target="_blank" rel="noopener" data-wa="question" class="text-[15px] text-white text-center underline">{{ isAr ? 'أو اسأل عبر واتساب' : 'or ask on WhatsApp' }} <span dir="ltr">+974 5150 5014</span></a>
         </aside>
       </div>

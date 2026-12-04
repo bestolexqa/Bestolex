@@ -31,7 +31,7 @@
               <div class="flex items-baseline gap-1.5"><span class="text-[15px] text-[#B9BABA]">{{ isAr ? `في كتالوج ${stage.code}` : `in catalogue ${stage.code}` }}</span></div>
             </div>
             <div class="flex flex-wrap gap-3">
-              <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</NuxtLink>
+              <NuxtLink :to="localePath('/gold-mining/quote')" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</NuxtLink>
               <template v-if="stage.catalogues?.length">
                 <a v-for="c in stage.catalogues" :key="c.code" :href="c.file" download :data-catalogue="c.code" class="gm-btn-ghost" @click="trackDownload(c.code)">{{ isAr ? `تنزيل كتالوج ${c.code} (PDF)` : `Download ${c.code} (PDF)` }}</a>
               </template>
@@ -110,7 +110,7 @@
         <div class="flex-[1_1_300px] flex flex-wrap gap-3">
           <a v-if="stage.catalogue" :href="stage.catalogue" download :data-catalogue="stage.code" class="gm-btn-line" @click="trackDownload">{{ isAr ? `تنزيل كتالوج ${stage.code} (PDF)` : `Download ${stage.code} (PDF)` }}</a>
           <a v-else :href="waCatalogue" target="_blank" rel="noopener" data-wa="catalogue" class="gm-btn-line">{{ isAr ? `اطلب كتالوج ${stage.code}` : `Request ${stage.code}` }}</a>
-          <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</NuxtLink>
+          <NuxtLink :to="localePath('/gold-mining/quote')" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</NuxtLink>
         </div>
       </div>
     </section>

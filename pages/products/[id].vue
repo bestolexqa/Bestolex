@@ -694,7 +694,8 @@ const submitQuote = async () => {
       }
     })
     
-    trackLead({ formName: 'product_quote', requestType: form.value.requestType, productId: product.value?.id })
+    // section = the catalogue section id with underscores (docking_systems, energy_solutions…), as on /quote
+    trackLead({ formName: 'product_quote', requestType: form.value.requestType, productId: product.value?.id, section: (view.value?.category?.id || '').replace(/-/g, '_') })
     statusType.value = 'success'
     const refNo = response?.requestId ? (locale.value === 'ar' ? ` رقم الطلب: ${response.requestId}.` : ` Request number: ${response.requestId}.`) : ''
     statusMessage.value = (locale.value === 'ar' ? 'تم إرسال طلب عرض السعر بنجاح.' : 'Your quote request has been sent successfully.') + refNo + (locale.value === 'ar' ? ' سنتواصل معك قريباً.' : ' We will contact you soon.')

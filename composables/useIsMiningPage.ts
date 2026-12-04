@@ -1,4 +1,4 @@
-// True on the gold-mining pages: /gold-mining and its stages, /quote, and the product pages of gold-mining
+// True on the gold-mining pages: /gold-mining, its stages and /gold-mining/quote, and the product pages of gold-mining
 // families (known from the shared catalogue menu data, so the header renders right on the server too).
 // Used by the header and footer, which speak to export buyers there instead of Qatar customers.
 export function useIsMiningPage () {
@@ -11,7 +11,7 @@ export function useIsMiningPage () {
   })
   return computed(() => {
     const path = route.path.replace(/^\/en(?=\/|$)/, '') || '/'
-    if (/^\/(gold-mining|quote)(\/|$)/.test(path)) return true
+    if (/^\/gold-mining(\/|$)/.test(path)) return true
     const m = path.match(/^\/products\/([^/]+)\/?$/)
     return !!m && families.value.has(decodeURIComponent(m[1]))
   })

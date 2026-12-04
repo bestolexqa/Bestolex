@@ -11,8 +11,8 @@ const clip = (v: unknown, max = 500) => (typeof v === 'string' ? v.trim().slice(
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-// Channels: "form" (a form sent from the page), "email" (/quote "send the request"),
-// "whatsapp" (/quote saves the request, then opens WhatsApp with the same request number).
+// Channels: "form" (a form sent from the page), "email" ("send the request" on /quote and /gold-mining/quote),
+// "whatsapp" (the same two pages save the request, then open WhatsApp with the same request number).
 const CHANNELS = ['form', 'email', 'whatsapp'] as const
 const ATTR_EXTRA = ['landing_page', 'referrer', 'first_seen', 'returning', 'visit_landing_page', 'submit_page'] as const
 
@@ -88,7 +88,7 @@ export default defineEventHandler(async (event) => {
     categoryTitle: clip(body.categoryTitle, 160),
     productUrl: clip(body.productUrl, 500),
     message: clip(body.message, 5000),
-    // Gold-mining project request (/quote with an empty list, and the family quick form)
+    // Gold-mining project request (/gold-mining/quote with an empty list, and the family quick form)
     equipment: clip(body.equipment, 500),
     capacity: clip(body.capacity, 120),
     oreType: clip(body.oreType, 80),
