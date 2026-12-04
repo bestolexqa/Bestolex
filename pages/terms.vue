@@ -800,7 +800,7 @@
               Original content owned by Bestolex, including text, designs, graphic elements, marketing materials, images the Company has the right to use, and the arrangement and presentation of Website content, is protected under the intellectual property, copyright and trademark laws applicable in the State of Qatar.
             </p>
             <p>
-              The name <strong class="text-gray-900 dark:text-white">Bestolex / بيستوليكس</strong> and the Company logo belong to the Company and may not be used without permission, or in a way that suggests a relationship, endorsement or representation that does not exist.
+              The name <strong class="text-gray-900 dark:text-white">Bestolex</strong> and the Company logo belong to the Company and may not be used without permission, or in a way that suggests a relationship, endorsement or representation that does not exist.
             </p>
             <p>
               The Website also contains trade names, trademarks, logos, product images, catalogues, drawings and technical specifications belonging to manufacturers, suppliers and partners, including SAB TECH. The appearance of such marks on the Website <strong class="text-gray-900 dark:text-white">does not mean Bestolex owns them</strong>; their rights remain with their respective owners, and they are used to identify products within legitimate business relationships.
@@ -1014,9 +1014,6 @@
                 <h3 class="text-xl sm:text-2xl font-black text-gray-900 dark:text-white">
                   Bestolex Trading of Heavy Equipment and Machinery W.L.L.
                 </h3>
-                <p class="text-gray-500 dark:text-gray-400 font-medium">
-                  بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م)
-                </p>
               </div>
 
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm sm:text-base">

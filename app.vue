@@ -73,7 +73,12 @@ useHead(() => ({
     // The body font and the heading font of the page's language, fetched before the CSS asks for them.
     ...fontPreloads.value
   ],
-  meta: [...(i18nHead.value.meta || [])],
+  meta: [
+    ...(i18nHead.value.meta || []),
+    // By language: English pages carry no Arabic text (Google Ads "Unsupported language", 4 Dec 2026)
+    { name: 'author', key: 'author', content: locale.value === 'ar' ? 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) | Bestolex Trading of Heavy Equipment and Machinery W.L.L.' : 'Bestolex Trading of Heavy Equipment and Machinery W.L.L.' },
+    { property: 'og:site_name', key: 'og:site_name', content: locale.value === 'ar' ? 'Bestolex Qatar | بيستوليكس قطر' : 'Bestolex Qatar' }
+  ],
   script: [{ type: 'application/ld+json', key: 'ld-site', innerHTML: siteGraph }]
 }))
 </script>

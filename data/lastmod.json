@@ -3,47 +3,47 @@
  "pages": {
   "/gold-mining": {
    "date": "2026-12-04",
-   "hash": "d1607531059e"
+   "hash": "1627ede89d94"
   },
   "/gold-mining/crushing-grinding-screening": {
    "date": "2026-12-04",
-   "hash": "17c29a21a160"
+   "hash": "a525e7c0d41c"
   },
   "/gold-mining/drilling-consumables": {
    "date": "2026-12-04",
-   "hash": "1a6f155a1d01"
+   "hash": "8dc112d1a653"
   },
   "/gold-mining/exploration-drilling": {
    "date": "2026-12-04",
-   "hash": "9100af731147"
+   "hash": "afb99aedf5f0"
   },
   "/gold-mining/fleet-support": {
    "date": "2026-12-04",
-   "hash": "cb83e7f0c75c"
+   "hash": "817a2fdb1fc7"
   },
   "/gold-mining/laboratory-assay": {
    "date": "2026-12-04",
-   "hash": "4f10e153ca54"
+   "hash": "97891717813b"
   },
   "/gold-mining/ore-processing-plants": {
    "date": "2026-12-04",
-   "hash": "e2a165bdfbca"
+   "hash": "afc5057b5b8d"
   },
   "/gold-mining/pumps-slurry-handling": {
    "date": "2026-12-04",
-   "hash": "095e439e82a5"
+   "hash": "6a52feaa4e7c"
   },
   "/gold-mining/safety-site-facilities": {
    "date": "2026-12-04",
-   "hash": "1ba4c253c041"
+   "hash": "d5a0a60b5043"
   },
   "/gold-mining/smelting-refining": {
    "date": "2026-12-04",
-   "hash": "d9b72fcc4309"
+   "hash": "aa92f44d1c35"
   },
   "/gold-mining/washing-gold-concentration": {
    "date": "2026-12-04",
-   "hash": "572ba1a35e20"
+   "hash": "26996423848e"
   },
   "/products/above-ground-tyre-killer": {
    "date": "2026-12-01",

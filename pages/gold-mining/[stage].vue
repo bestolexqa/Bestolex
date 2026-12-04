@@ -83,7 +83,7 @@
               </div>
               <div class="flex flex-col gap-0.5">
                 <h3 class="m-0 font-display font-semibold text-[21px] leading-[1.35]">{{ t(c.name) }}</h3>
-                <span :lang="isAr ? 'en' : 'ar'" class="text-sm text-[#6F7070] dark:text-gray-400">{{ isAr ? c.name.en : c.name.ar }}</span>
+                <span v-if="isAr" lang="en" class="text-sm text-[#6F7070] dark:text-gray-400">{{ c.name.en }}</span>
               </div>
               <dl class="m-0 grid grid-cols-3 border-t border-[#E6E7E7] dark:border-gray-700 pt-3">
                 <div v-for="(st, k) in c.stats" :key="k" class="flex flex-col gap-0.5 min-w-0" :class="k ? 'border-s border-[#E6E7E7] dark:border-gray-700 ps-2.5' : ''">

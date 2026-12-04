@@ -1055,9 +1055,6 @@
                 <h3 class="text-xl sm:text-2xl font-black text-gray-900 dark:text-white">
                   Bestolex Trading of Heavy Equipment and Machinery W.L.L.
                 </h3>
-                <p class="text-gray-500 dark:text-gray-400 font-medium">
-                  بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م)
-                </p>
               </div>
 
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm sm:text-base">
