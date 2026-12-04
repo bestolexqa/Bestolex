@@ -244,7 +244,9 @@ export default defineEventHandler(async (event) => {
         replyTo: lead.email || undefined
       })
       console.log(`[lead] delivered to ${leadRecipients()} (${messageId})`)
-      return { success: true, requestId, messageId, stored }
+      // The customer's confirmation is a courtesy: a failure is logged and the request still counts as sent.
+      const confirmed = lead.email ? await sendCustomerConfirmation(lead.email, requestId, isEnglishPage(attribution)) : false
+      return { success: true, requestId, messageId, stored, confirmed }
     } catch (error) {
       mailError = error
       console.error('[lead] SMTP delivery failed:', error)
@@ -279,3 +281,56 @@ export default defineEventHandler(async (event) => {
     }
   })
 })
+
+// The visitor's language: the page the form was sent from (/en/... is English).
+function isEnglishPage (a: Record<string, any>): boolean {
+  return /^\/en(\/|\?|$)/.test(String(a.submit_page || a.landing_page || ''))
+}
+
+// Customer confirmation with the request number (merged proposal, approved by the owner on 4 Dec 2026).
+// It carries the request number and fixed text only: nothing the visitor typed is echoed back, so the form
+// cannot be used to send someone else a message through the company's mailbox.
+async function sendCustomerConfirmation (to: string, requestId: string, en: boolean): Promise<boolean> {
+  const phone = '+974 51505014'
+  const subject = en ? `We received your request ${requestId} - Bestolex` : `استلمنا طلبك ${requestId} - بيستوليكس`
+  const lines = en
+    ? [
+        'Hello,',
+        `Thank you for contacting Bestolex Trading of Heavy Equipment and Machinery W.L.L. We have received your request. Its number is ${requestId}; please quote it whenever you contact us.`,
+        'We reply during Doha business hours (GMT+3): 7:00 to 18:00, Sunday to Thursday and Saturday.',
+        `Phone and WhatsApp: ${phone} · info@bestolex.com`,
+        `We only ever ask for payment to the company's official bank account. If you receive a request to pay any other account, contact us on ${phone} before you pay.`,
+        'Bestolex Team'
+      ]
+    : [
+        'مرحباً،',
+        `شكراً لتواصلك مع بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م). استلمنا طلبك ورقمه ${requestId}، فاذكره في أي تواصل معنا.`,
+        'نرد عليك خلال ساعات العمل بتوقيت الدوحة (GMT+3): من 7:00 إلى 18:00، الأحد إلى الخميس والسبت.',
+        `الهاتف وواتساب: ${phone} · info@bestolex.com`,
+        `لا نطلب الدفع إلا إلى الحساب البنكي الرسمي باسم الشركة. إن وصلك طلب دفع إلى حساب آخر، فتواصل معنا على ${phone} قبل أي تحويل.`,
+        'فريق بيستوليكس'
+      ]
+  const html = `<div dir="${en ? 'ltr' : 'rtl'}" style="font-family: ${en ? 'Arial' : 'Tahoma, Arial'}, sans-serif; background: #f4f5f5; padding: 24px; color: #191919;">
+  <div style="max-width: 560px; margin: 0 auto; background: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e1e3e3;">
+    <div style="background: #191919; padding: 18px 24px; border-bottom: 4px solid #E99E05;">
+      <div style="color: #ffffff; font-size: 18px; font-weight: bold;">${en ? 'Bestolex' : 'بيستوليكس'}</div>
+    </div>
+    <div style="padding: 24px; font-size: 15px; line-height: 1.8;">
+      <p style="margin: 0 0 12px;">${esc(lines[0])}</p>
+      <p style="margin: 0 0 12px;">${esc(lines[1])}</p>
+      <p style="margin: 0 0 16px; font-size: 20px; font-weight: bold; color: #191919;" dir="ltr">${esc(requestId)}</p>
+      <p style="margin: 0 0 12px;">${esc(lines[2])}</p>
+      <p style="margin: 0 0 12px;">${esc(lines[3])}</p>
+      <p style="margin: 0 0 16px; padding: 12px; background: #fff6e3; border-radius: 8px; font-size: 14px;">${esc(lines[4])}</p>
+      <p style="margin: 0;">${esc(lines[5])}</p>
+    </div>
+  </div>
+</div>`
+  try {
+    await sendLeadMail({ to, subject, text: lines.join('\n\n'), html, fromName: 'Bestolex' })
+    return true
+  } catch (err) {
+    console.warn(`[lead] customer confirmation for ${requestId} failed:`, err)
+    return false
+  }
+}

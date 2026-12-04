@@ -146,7 +146,7 @@
           <button type="button" class="min-h-[52px] rounded-[10px] bg-[#E99E05] text-[#191919] text-[17px] font-extrabold disabled:opacity-60" :disabled="busy" @click="sendWhatsapp">{{ isAr ? 'إرسال الطلب عبر واتساب' : 'Send by WhatsApp' }}</button>
           <button type="submit" class="min-h-[52px] rounded-[10px] border border-[#191919] dark:border-gray-300 text-[17px] font-bold disabled:opacity-60" :disabled="busy">{{ busy ? (isAr ? 'جارٍ الإرسال…' : 'Sending…') : (isAr ? 'أرسل الطلب' : 'Send the request') }}</button>
           <p v-if="error" class="m-0 text-[15px] text-[#B42318]" role="alert">{{ error }}</p>
-          <p class="m-0 text-sm leading-[1.7] text-[#444545] dark:text-gray-300">{{ isAr ? 'نراجع الطلب ونرسل لك عرض السعر والتفاصيل الفنية. ونراجع كل طلب وفق قواعد العقوبات والتصدير قبل إرسال عرض السعر.' : 'We review the request and send you the quotation and technical details. Every request is checked against the applicable sanctions and export rules before we quote.' }}</p>
+          <p class="m-0 text-sm leading-[1.7] text-[#444545] dark:text-gray-300">{{ isAr ? 'نراجع الطلب ونرسل لك عرض السعر والتفاصيل الفنية. وتلتزم بيستوليكس بالأنظمة المعمول بها في التجارة الدولية وضوابط التصدير والاستيراد، فبعض المنتجات والمواد تخضع لمراجعة الامتثال والتراخيص اللازمة حسب نوع المنتج وبلد الوجهة والمستخدم النهائي والغرض، قبل تأكيد الطلب.' : 'We review the request and send you the quotation and technical details. Bestolex complies with applicable international trade, export and import regulations: some products and materials are subject to compliance checks and licensing based on the product, destination, end user and intended use before an order is confirmed.' }}</p>
         </form>
       </template>
     </div>

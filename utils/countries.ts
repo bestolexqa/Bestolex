@@ -1,7 +1,8 @@
 // Countries for the gold-mining request forms (/quote and the quick form on family pages):
 // every African country and the Middle East (owner request, 3 Dec 2026), then "Other" with a
 // free-text field. `dial` fills the phone prefix when the country is chosen.
-// Egypt is listed once, under Africa. Israel is not listed (no trade relations with Qatar).
+// Egypt is listed once, under Africa. Israel is not listed (no trade relations with Qatar), and Iran was
+// removed on the owner's decision (4 Dec 2026, sanctions screening).
 export interface LeadCountry { id: string, ar: string, en: string, dial: string, region: 'africa' | 'middle-east' }
 
 const AF = 'africa' as const
@@ -63,10 +64,9 @@ export const LEAD_COUNTRIES: LeadCountry[] = [
   { id: 'UG', ar: 'أوغندا', en: 'Uganda', dial: '+256', region: AF },
   { id: 'ZM', ar: 'زامبيا', en: 'Zambia', dial: '+260', region: AF },
   { id: 'ZW', ar: 'زيمبابوي', en: 'Zimbabwe', dial: '+263', region: AF },
-  // Middle East (15)
+  // Middle East (14)
   { id: 'BH', ar: 'البحرين', en: 'Bahrain', dial: '+973', region: ME },
   { id: 'CY', ar: 'قبرص', en: 'Cyprus', dial: '+357', region: ME },
-  { id: 'IR', ar: 'إيران', en: 'Iran', dial: '+98', region: ME },
   { id: 'IQ', ar: 'العراق', en: 'Iraq', dial: '+964', region: ME },
   { id: 'JO', ar: 'الأردن', en: 'Jordan', dial: '+962', region: ME },
   { id: 'KW', ar: 'الكويت', en: 'Kuwait', dial: '+965', region: ME },

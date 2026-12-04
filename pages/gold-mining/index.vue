@@ -12,14 +12,15 @@
                 <li aria-current="page" class="text-white font-bold">{{ isAr ? 'تعدين الذهب' : 'Gold Mining' }}</li>
               </ol>
             </nav>
+            <p class="m-0 -mb-3 font-display font-bold text-[15px] md:text-[17px] leading-[1.6] text-[#E99E05]">{{ isAr ? 'شريككم المتكامل لحلول تعدين الذهب في الشرق الأوسط وأفريقيا' : 'Your Integrated Gold Mining Solutions Partner in the Middle East & Africa' }}</p>
             <h1 class="m-0 font-display font-extrabold leading-[1.15] text-[clamp(38px,5vw,64px)]">
               <template v-if="isAr">معدات تعدين الذهب<br>من التنقيب حتى السبيكة</template>
               <template v-else>Gold mining equipment<br>from exploration to bullion</template>
             </h1>
             <p class="m-0 text-[17px] md:text-[19px] leading-[1.8] text-[#D4D5D5] max-w-[520px]">
               {{ isAr
-                ? 'آلات وقطع غيار ومستهلكات لكل مرحلة في خط إنتاج الذهب، للمعدّنين وشركات التعدين في الشرق الأوسط وأفريقيا. بيستوليكس وكيل وموزّع لكثير من المصانع العالمية في الشرق الأوسط وأفريقيا.'
-                : 'Machines, spare parts and consumables for every stage of the gold production line, for miners and mining companies in the Middle East and Africa. Bestolex is an agent and distributor for many international manufacturers in the Middle East and Africa.' }}
+                ? 'آلات وقطع غيار ومستهلكات لكل مرحلة في خط إنتاج الذهب، للمعدّنين وشركات التعدين في الشرق الأوسط وأفريقيا. نعمل مع شبكة دولية من المصانع المتخصصة، ونحن موزّع معتمد لعدد منها بخطابات تفويض مكتوبة نرسلها عند الطلب.'
+                : 'Machines, spare parts and consumables for every stage of the gold production line, for miners and mining companies in the Middle East and Africa. We work with an international network of specialised manufacturers and are an authorised distributor for several of them, under written authorisation letters available on request.' }}
             </p>
             <div class="flex flex-wrap gap-3">
               <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'ابدأ طلب عرض سعر' : 'Start a quote request' }}</NuxtLink>
@@ -27,9 +28,17 @@
                 {{ isAr ? 'واتساب' : 'WhatsApp' }} <span dir="ltr">+974 5150 5014</span>
               </a>
             </div>
+            <!-- Figures strip: catalogue totals from utils/miningCounts.ts (one source for every page) -->
+            <ul class="list-none m-0 p-0 flex flex-wrap gap-x-7 gap-y-2" :aria-label="isAr ? 'أرقام كتالوجات القسم' : 'Section catalogue figures'">
+              <li v-for="f in figures" :key="f.label" class="flex items-baseline gap-1.5">
+                <span v-if="f.pre" class="text-[15px] text-[#D4D5D5]">{{ f.pre }}</span>
+                <span class="font-display font-extrabold text-[26px] md:text-[30px] leading-none text-[#E99E05]">{{ f.n }}</span>
+                <span class="text-[15px] text-[#D4D5D5]">{{ f.label }}</span>
+              </li>
+            </ul>
             <form role="search" class="flex flex-col gap-2.5 mt-2" @submit.prevent="runSearch">
               <label for="hub-search" class="text-[15px] text-[#D4D5D5]">
-                {{ isAr ? `ابحث بين ${fmt(hub?.published?.models)} موديلاً في ${fmt(hub?.published?.families)} عائلة` : `Search ${fmt(hub?.published?.models)} models in ${fmt(hub?.published?.families)} families` }}
+                {{ isAr ? `ابحث بين ${fmt(hub?.published?.models)} موديلاً منشوراً على الموقع في ${fmt(hub?.published?.families)} عائلة` : `Search ${fmt(hub?.published?.models)} models published on the site, in ${fmt(hub?.published?.families)} families` }}
               </label>
               <div class="flex">
                 <input id="hub-search" v-model="q" type="search" autocomplete="off" :placeholder="isAr ? 'اسم الآلة أو كود BX، مثل: كسارة فكية' : 'Machine name or BX code, e.g. jaw crusher'"
@@ -174,6 +183,34 @@
       </div>
     </section>
 
+    <!-- Export and delivery, with the compliance text (owner's approval of the merged proposal, 4 Dec 2026).
+         Payment shares, warranty months and offer validity stay in each quotation, never on the page. -->
+    <section class="ct-gold text-white" aria-labelledby="gm-export">
+      <div class="max-w-[1200px] mx-auto px-6 py-16 md:py-[88px] flex flex-wrap gap-10 md:gap-14 items-start">
+        <div class="flex-[1_1_360px] flex flex-col gap-[18px]">
+          <h2 id="gm-export" class="m-0 font-display font-bold text-[30px] md:text-[38px] leading-[1.25]">{{ isAr ? 'التصدير والتسليم' : 'Export and delivery' }}</h2>
+          <p class="m-0 text-[17px] md:text-[18px] leading-[1.8] text-[#D4D5D5]">{{ isAr
+            ? 'نورّد المعدات من مصانع شركائنا إلى ميناء العميل أو موقع المشروع وفق قواعد Incoterms 2020، ونحدد قاعدة التسليم والعملة وطريقة الدفع ومدة التوريد في عرض السعر.'
+            : 'Equipment is supplied from our partner factories to the buyer\'s port or project site under Incoterms 2020. The delivery term, currency, payment method and lead time are set in each quotation.' }}</p>
+          <ul class="list-none m-0 p-0 flex flex-col gap-3">
+            <li v-for="(c, i) in commitments" :key="i" class="flex gap-3 text-[16px] leading-[1.7]">
+              <span aria-hidden="true" class="mt-2.5 w-2 h-2 rounded-full bg-[#E99E05] flex-none"></span>{{ c }}
+            </li>
+          </ul>
+        </div>
+        <div class="flex-[1_1_480px] flex flex-col">
+          <h3 class="m-0 mb-2 font-display font-bold text-[22px]">{{ isAr ? 'أسئلة شائعة' : 'Common questions' }}</h3>
+          <details v-for="(f, i) in exportFaq" :key="i" class="group border-b border-white/15">
+            <summary class="flex items-center justify-between gap-4 min-h-[56px] py-3 cursor-pointer list-none font-display font-bold text-[17px] md:text-[18px] leading-[1.5]">
+              <span>{{ f.q }}</span>
+              <span aria-hidden="true" class="flex-none text-[#E99E05] text-[26px] leading-none transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <p class="m-0 pb-5 text-[16px] leading-[1.8] text-[#D4D5D5]">{{ f.a }}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- Catalogues -->
     <section class="bg-[#F4F5F5] dark:bg-gray-800">
       <div class="max-w-[1200px] mx-auto px-6 py-16 md:py-20 flex flex-col gap-7">
@@ -210,6 +247,7 @@ import { sourceTag } from '~/utils/attribution'
 import { SITE_URL } from '~/utils/seo'
 import { rowId } from '~/utils/miningUi'
 import { goldSrcset, goldSmall } from '~/utils/img'
+import { MINING_TOTALS, thousandsBelow, fmtCount } from '~/utils/miningCounts'
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
@@ -246,6 +284,34 @@ const terms = computed(() => isAr.value
   ? ['نرد على طلبك خلال ساعات العمل بتوقيت الدوحة (GMT+3).', 'نرسل عرض السعر خلال 3 أيام عمل.', 'شروط التصدير والتسليم نتفق عليها حسب كل طلب وبلد الوجهة.', 'نراجع كل طلب وفق قواعد العقوبات والتصدير قبل إرسال عرض السعر.']
   : ['We reply to your request during Doha business hours (GMT+3).', 'We send the quotation within 3 working days.', 'Export and delivery terms are agreed for each order and destination.', 'Every request is checked against the applicable sanctions and export rules before we quote.'])
 
+// Figures strip: catalogue totals, the models rounded down ("more than 3,000").
+const figures = computed(() => {
+  const a = MINING_TOTALS.all
+  return isAr.value
+    ? [{ n: fmtCount(a.catalogues), label: 'كتالوجاً' }, { n: fmtCount(a.families), label: 'عائلة' }, { pre: 'أكثر من', n: fmtCount(thousandsBelow(a.models)), label: 'موديل' }]
+    : [{ n: fmtCount(a.catalogues), label: 'catalogues' }, { n: fmtCount(a.families), label: 'families' }, { pre: 'more than', n: fmtCount(thousandsBelow(a.models)), label: 'models' }]
+})
+
+// Export and delivery (merged proposal, approved 4 Dec 2026): fixed commitments only.
+const commitments = computed(() => isAr.value
+  ? ['الدفع حصراً إلى الحساب البنكي الرسمي باسم الشركة.', 'صور وفيديو اختبار المعدة في المصنع قبل الشحن.', 'قائمة قطع غيار موصى بها مع كل عرض.', 'إرشاد فني عن بُعد للتركيب والتشغيل.', 'إشراف ميداني على التركيب عند الطلب، على نفقة المشتري.']
+  : ['Payment only to the company\'s official bank account.', 'Photos and a video of the factory test before shipment.', 'A recommended spare-parts list with every quotation.', 'Remote technical guidance for installation and start-up.', 'On-site installation supervision on request, at the buyer\'s cost.'])
+const exportFaq = computed(() => isAr.value
+  ? [
+      { q: 'ما قواعد التسليم التي تعملون بها؟', a: 'نعمل وفق قواعد Incoterms 2020: التسليم إلى ميناء العميل (CIF أو CFR)، أو في بلد الشحن (FOB أو FCA) لمن لديه وكيل شحن، أو إلى موقع المشروع (DAP) عند الطلب. ونحدد القاعدة والعملة ومدة التوريد في عرض السعر.' },
+      { q: 'كيف يتم الدفع؟', a: 'بتحويل بنكي أو اعتماد مستندي، وحصراً إلى الحساب البنكي الرسمي باسم بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م). ونحدد الدفعات في عرض السعر. لا نطلب الدفع إلى أي حساب آخر، فإن وصلك طلب كهذا فتواصل معنا على +974 51505014 قبل أي تحويل.' },
+      { q: 'ما الضمان على المعدات؟', a: 'نذكر الضمان في عرض السعر لكل معدة، وهو مطابق لضمان المصنع. ولا يشمل الضمان قطع الاستهلاك مثل البطانات والمناخل والسيور والشفرات. ونرفق مع كل عرض قائمة بقطع الغيار الموصى بها.' },
+      { q: 'هل تشرفون على التركيب والتشغيل؟', a: 'نرسل لك صور وفيديو اختبار المعدة في المصنع قبل الشحن، ونقدّم إرشاداً فنياً عن بُعد للتركيب والتشغيل. ويمكن أن نرسل مشرفاً إلى الموقع عند الطلب، على نفقة المشتري.' },
+      { q: 'هل تراجعون الطلبات وفق قواعد التصدير؟', a: 'نعم. تلتزم بيستوليكس بالأنظمة المعمول بها في التجارة الدولية وضوابط التصدير والاستيراد. بعض المنتجات والمواد تخضع لمراجعة الامتثال والتراخيص اللازمة حسب نوع المنتج وبلد الوجهة والمستخدم النهائي والغرض، قبل تأكيد الطلب.' }
+    ]
+  : [
+      { q: 'Which delivery terms do you work under?', a: 'We work under Incoterms 2020: delivery to your port (CIF or CFR), in the country of shipment (FOB or FCA) if you have a freight forwarder, or to the project site (DAP) on request. The term, currency and lead time are set in the quotation.' },
+      { q: 'How is payment made?', a: 'By bank transfer or letter of credit, and only to the official bank account of Bestolex Trading of Heavy Equipment and Machinery W.L.L. The payment stages are set in the quotation. We never ask for payment to any other account; if you receive such a request, call us on +974 51505014 before you pay.' },
+      { q: 'What warranty do the machines carry?', a: 'The warranty is stated in the quotation for each machine and matches the manufacturer\'s warranty. Wear parts such as liners, screens, belts and blades are not covered. Every quotation comes with a list of recommended spare parts.' },
+      { q: 'Do you supervise installation and start-up?', a: 'We send photos and a video of the factory test before shipment, and give remote technical guidance for installation and start-up. A supervisor can be sent to the site on request, at the buyer\'s cost.' },
+      { q: 'Do you check requests against export rules?', a: 'Yes. Bestolex complies with applicable international trade, export and import regulations. Some products and materials are subject to compliance checks and licensing based on the product, destination, end user and intended use before an order is confirmed.' }
+    ])
+
 // Search: family names, model names and BX codes on the site.
 const q = ref('')
 const hits = ref([])
@@ -276,6 +342,7 @@ useHead(() => ({
           { '@type': 'ListItem', position: 1, name: isAr.value ? 'الرئيسية' : 'Home', item: `${SITE}${localePath('/')}` },
           { '@type': 'ListItem', position: 2, name: isAr.value ? 'تعدين الذهب' : 'Gold Mining', item: `${SITE}${localePath('/gold-mining')}` }
         ] },
+        { '@type': 'FAQPage', mainEntity: exportFaq.value.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
         { '@type': 'ItemList', itemListElement: line.value.filter(s => !s.licensed).map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: t(s.title), url: `${SITE}${localePath(`/gold-mining/${s.id}`)}` })) }
       ]
     })

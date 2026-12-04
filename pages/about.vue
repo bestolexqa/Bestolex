@@ -27,8 +27,8 @@
             {{ t('قوة تدفع أعمالكم... ثقة تدوم', 'Power that drives your business. Trust that lasts.') }}
           </p>
           <p class="text-lg md:text-xl text-gray-200 leading-relaxed max-w-[65ch] mb-8">
-            {{ t('شركة قطرية مقرها الدوحة. نحن الوكيل الحصري لساب تك في قطر، ووكلاء وموزّعون معتمدون لدى العديد من المصانع العالمية. نقدّم التوريد، والتركيب أو الإشراف الفني على التركيب، والصيانة، لأنظمة التحميل والمستودعات، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية. ونوفّر حلول الطاقة، ومعدات تعدين الذهب للشرق الأوسط وأفريقيا، وأي آلة حسب الطلب.',
-                 'A Qatari company based in Doha. We are the exclusive SAB TECH agent in Qatar, and agents and authorised distributors for many international manufacturers. We provide supply, installation or technical supervision of installation, and maintenance for loading and warehouse systems, waste and recycling, perimeter protection and industrial doors. We also supply energy solutions, gold-mining equipment for the Middle East and Africa, and any machine on request.') }}
+            {{ t('شركة قطرية مقرها الدوحة. نحن الوكيل الحصري لساب تك في قطر، وموزّع معتمد لعدد من المصانع العالمية بخطابات تفويض مكتوبة. نقدّم التوريد، والتركيب أو الإشراف الفني على التركيب، والصيانة، لأنظمة التحميل والمستودعات، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية. ونوفّر حلول الطاقة، ومعدات تعدين الذهب للشرق الأوسط وأفريقيا، وأي آلة حسب الطلب.',
+                 'A Qatari company based in Doha. We are the exclusive SAB TECH agent in Qatar, and an authorised distributor for several international manufacturers under written authorisation letters. We provide supply, installation or technical supervision of installation, and maintenance for loading and warehouse systems, waste and recycling, perimeter protection and industrial doors. We also supply energy solutions, gold-mining equipment for the Middle East and Africa, and any machine on request.') }}
           </p>
           <div class="flex flex-wrap gap-3">
             <NuxtLink :to="localePath('/contact')" class="w-full sm:w-auto text-center bg-primary text-[#191919] font-bold px-7 py-3.5 rounded-lg hover:bg-[#f2b02a] transition">
@@ -219,10 +219,10 @@
         <div class="grid md:grid-cols-12 border border-line dark:border-gray-700 rounded-2xl overflow-hidden bg-white dark:bg-gray-800">
           <NuxtImg src="/about/gold-mining-site.webp" :alt="t('منجم ذهب مفتوح مع حفارة وشاحنة تعدين ومحطة معالجة الخام', 'Open-pit gold mine with an excavator, a mining truck and an ore-processing plant')" class="md:col-span-5 w-full h-full min-h-[220px] max-h-[360px] object-cover" width="1200" height="900" format="webp" loading="lazy" />
           <div class="md:col-span-7 p-6 md:p-8">
-            <h4 class="font-display text-xl md:text-2xl font-bold mb-3">{{ t('وكلاء وموزّعون معتمدون لدى العديد من المصانع العالمية', 'Agents and authorised distributors for many international manufacturers') }}</h4>
+            <h4 class="font-display text-xl md:text-2xl font-bold mb-3">{{ t('شريككم المتكامل لحلول تعدين الذهب في الشرق الأوسط وأفريقيا', 'Your Integrated Gold Mining Solutions Partner in the Middle East & Africa') }}</h4>
             <p class="text-[15px] md:text-base text-slate dark:text-gray-300 leading-relaxed mb-5">
-              {{ t('موقع تعدين الذهب يحتاج عادةً عدة مورّدين: للحفر، والتكسير، والغسيل، والمعالجة، والصهر، والمختبر. وبصفتنا وكلاء وموزّعين معتمدين لدى العديد من المصانع العالمية في الشرق الأوسط وأفريقيا، نجمعها لكم في مورّد واحد، من التنقيب حتى صبّ السبائك، مع قطع الغيار والمستهلكات.',
-                   'A gold-mining site usually needs several suppliers: for drilling, crushing, washing, processing, smelting and the laboratory. As agents and authorised distributors for many international manufacturers in the Middle East and Africa, we bring them together as one supplier, from exploration to the gold bar, with spare parts and consumables.') }}
+              {{ t('موقع تعدين الذهب يحتاج عادةً عدة مورّدين: للحفر، والتكسير، والغسيل، والمعالجة، والصهر، والمختبر. ونحن نعمل مع شبكة دولية من المصانع المتخصصة، وموزّع معتمد لعدد منها بخطابات تفويض مكتوبة، فنجمعها لكم في مورّد واحد للشرق الأوسط وأفريقيا، من التنقيب حتى صبّ السبائك، مع قطع الغيار والمستهلكات.',
+                   'A gold-mining site usually needs several suppliers: for drilling, crushing, washing, processing, smelting and the laboratory. We work with an international network of specialised manufacturers and are an authorised distributor for several of them under written authorisation letters, so we bring them together as one supplier for the Middle East and Africa, from exploration to the gold bar, with spare parts and consumables.') }}
             </p>
             <dl class="grid grid-cols-3 gap-3 mb-6 max-w-xl">
               <div v-for="g in goldStats" :key="g.en" class="bg-[#191919] text-white rounded-xl px-3 py-3 text-center">
@@ -519,6 +519,9 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { whatsappLink } from '~/utils/leads'
 import { SOURCING_SECTORS } from '~/utils/sourcing'
+import { MINING_CHAIN, MINING_TOTALS, fmtCount } from '~/utils/miningCounts'
+
+const CHAIN = MINING_TOTALS.chain
 
 const { locale } = useI18n()
 const localePath = useLocalePath()
@@ -534,8 +537,8 @@ const catImage = id => ((navData.value || []).find(c => c.id === id) || {}).imag
 
 const heroFacts = [
   { lar: 'الوكالة', len: 'Agency', ar: 'الوكيل الحصري لساب تك في قطر', en: 'Exclusive SAB TECH agent in Qatar' },
-  { lar: 'التوزيع', len: 'Distribution', ar: 'وكلاء وموزّعون معتمدون لمصانع عالمية', en: 'Agents and authorised distributors for international manufacturers' },
-  { lar: 'تعدين الذهب', len: 'Gold mining', ar: '2,899 موديلاً ونوعاً في 9 كتالوجات', en: '2,899 models and types in 9 catalogues' },
+  { lar: 'التوزيع', len: 'Distribution', ar: 'موزّع معتمد لعدد من المصانع العالمية', en: 'Authorised distributor for several international manufacturers' },
+  { lar: 'تعدين الذهب', len: 'Gold mining', ar: `${fmtCount(CHAIN.models)} موديلاً ونوعاً في ${CHAIN.catalogues} كتالوجات`, en: `${fmtCount(CHAIN.models)} models and types in ${CHAIN.catalogues} catalogues` },
   { lar: 'الأسواق', len: 'Markets', ar: 'قطر، والشرق الأوسط وأفريقيا', en: 'Qatar, the Middle East and Africa' }
 ]
 
@@ -543,9 +546,9 @@ const heroFacts = [
 const keyFacts = [
   { ar: 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) شركة قطرية ذات مسؤولية محدودة، مقرها المنتزه، الدوحة. سجل تجاري 248416، وعضو غرفة قطر.', en: 'Bestolex Trading of Heavy Equipment and Machinery W.L.L. is a Qatari limited liability company based in Al Muntazah, Doha. C.R. 248416, member of Qatar Chamber.' },
   { ar: 'الوكيل الحصري في قطر لمنتجات ساب تك في أربعة خطوط: أنظمة التحميل والمستودعات، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية.', en: 'The exclusive agent in Qatar for SAB TECH products in four lines: loading and warehouse systems, waste and recycling, perimeter protection and industrial doors.' },
-  { ar: 'وكيل وموزّع معتمد لدى العديد من المصانع العالمية، بخطابات تفويض مكتوبة.', en: 'An agent and authorised distributor for many international manufacturers, under written authorisation letters.' },
+  { ar: 'موزّع معتمد لعدد من المصانع العالمية، بخطابات تفويض مكتوبة.', en: 'An authorised distributor for several international manufacturers, under written authorisation letters.' },
   { ar: 'ثلاثة مجالات عمل: حلول المنشآت في قطر، وحلول الطاقة لقطر والشرق الأوسط وأفريقيا، وحلول تعدين الذهب للشرق الأوسط وأفريقيا.', en: 'Three business areas: facility solutions in Qatar, energy solutions for Qatar, the Middle East and Africa, and gold-mining solutions for the Middle East and Africa.' },
-  { ar: 'تعدين الذهب: 9 كتالوجات، و158 عائلة منتجات، و2,899 موديلاً ونوعاً، من التنقيب حتى صبّ السبائك.', en: 'Gold mining: 9 catalogues, 158 product families and 2,899 models and types, from exploration to the gold bar.', sar: 'المصدر: كتالوجات بيستوليكس BXC-02 إلى BXC-10، الإصدارات الحالية.', sen: 'Source: Bestolex catalogues BXC-02 to BXC-10, current editions.' },
+  { ar: `تعدين الذهب: ${CHAIN.catalogues} كتالوجات، و${CHAIN.families} عائلة منتجات، و${fmtCount(CHAIN.models)} موديلاً ونوعاً، من التنقيب حتى صبّ السبائك.`, en: `Gold mining: ${CHAIN.catalogues} catalogues, ${CHAIN.families} product families and ${fmtCount(CHAIN.models)} models and types, from exploration to the gold bar.`, sar: 'المصدر: كتالوجات بيستوليكس BXC-02 إلى BXC-10، الإصدارات الحالية.', sen: 'Source: Bestolex catalogues BXC-02 to BXC-10, current editions.' },
   { ar: 'الطاقة: ألواح شمسية حتى 740 واط، ومولدات حتى 2,750 kVA، و8 فئات منتجات شمسية.', en: 'Energy: solar panels up to 740 W, generator sets up to 2,750 kVA, and 8 solar product categories.', sar: 'المصدر: كتالوجات بيستوليكس BXSC-01 وBXE-01 وسلسلة BXSC.', sen: 'Source: Bestolex catalogues BXSC-01, BXE-01 and the BXSC series.' },
   { ar: 'التوريد حسب الطلب: أي آلة أو معدّة ليست في أقسامنا، لأي نشاط، من مصانع حول العالم.', en: 'Sourcing on request: any machine or equipment outside our sections, for any activity, from manufacturers worldwide.' },
   { ar: 'خدمة من ثماني مراحل، من المعاينة إلى قطع الغيار، مع التركيب أو الإشراف الفني عليه حسب المنتج ونطاق العمل.', en: 'An eight-stage service from site survey to spare parts, with installation or technical supervision according to the product and scope.' },
@@ -555,7 +558,7 @@ const keyFacts = [
 
 const founderMessage = [
   { ar: 'حين أسّسنا بيستوليكس في الدوحة، أردنا أن نقدّم للمنشآت في قطر وللمشاريع في المنطقة شريكاً واحداً يُعتمد عليه: شركة ترشّح المعدّة المناسبة، وتورّدها في موعدها، وتبقى معها طوال عمرها التشغيلي.', en: 'When we founded Bestolex in Doha, we set out to give facilities in Qatar and projects across the region one partner they can rely on: a company that recommends the right equipment, supplies it on time, and stays with it for its whole working life.' },
-  { ar: 'ونعمل اليوم في ثلاثة مجالات. في قطر نحن الوكيل الحصري لساب تك، ونورّد أنظمة التحميل والنفايات وإعادة التدوير والحماية المحيطية والأبواب الصناعية. وفي الطاقة نورّد الأنظمة الشمسية والمولدات والمحركات. وفي تعدين الذهب بالشرق الأوسط وأفريقيا، نحن وكلاء وموزّعون معتمدون لدى العديد من المصانع العالمية، ونغطي السلسلة كاملة من التنقيب حتى صبّ السبائك.', en: 'Today we work in three areas. In Qatar, we are the exclusive agent for SAB TECH and supply loading, waste and recycling, perimeter protection and industrial door systems. In energy, we supply solar systems, generators and engines. In gold mining across the Middle East and Africa, we are agents and authorised distributors for many international manufacturers, covering the whole chain from exploration to the gold bar.' },
+  { ar: 'ونعمل اليوم في ثلاثة مجالات. في قطر نحن الوكيل الحصري لساب تك، ونورّد أنظمة التحميل والنفايات وإعادة التدوير والحماية المحيطية والأبواب الصناعية. وفي الطاقة نورّد الأنظمة الشمسية والمولدات والمحركات. وفي تعدين الذهب بالشرق الأوسط وأفريقيا، نعمل مع شبكة دولية من المصانع المتخصصة ونحن موزّعون معتمدون لعدد منها، ونغطي السلسلة كاملة من التنقيب حتى صبّ السبائك.', en: 'Today we work in three areas. In Qatar, we are the exclusive agent for SAB TECH and supply loading, waste and recycling, perimeter protection and industrial door systems. In energy, we supply solar systems, generators and engines. In gold mining across the Middle East and Africa, we work with an international network of specialised manufacturers and are an authorised distributor for several of them, covering the whole chain from exploration to the gold bar.' },
   { ar: 'وخلف كل عرض سعر فريق من المهندسين وخبراء المشتريات. ندرس موقعكم، ونقارن الخيارات مع المصانع، ونقول لكم بصراحة متى يكفيكم حل أصغر. وما لا تشمله أقسامنا نوفّره لكم من المصانع حول العالم.', en: 'Behind every quotation is a team of engineers and procurement specialists. We study your site, compare options with manufacturers, and tell you plainly when a smaller solution will do. When a machine is not in our sections, we source it for you from manufacturers worldwide.' },
   { ar: 'ووعدنا بسيط: مواصفات قابلة للتحقق، والتزامات واضحة في الرد والتوريد، ودعم بعد التسليم. شكراً لاهتمامكم ببيستوليكس، ونتطلع إلى العمل معكم.', en: 'Our promise is simple: specifications you can check, clear commitments on response and delivery, and support after handover. Thank you for considering Bestolex. We look forward to working with you.' }
 ]
@@ -563,7 +566,7 @@ const founderMessage = [
 const whoWeAre = [
   { lar: 'في قطر: وكالة حصرية', len: 'In Qatar: an exclusive agency', ar: 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) شركة قطرية مقرها الدوحة، تخدم المنشآت الصناعية واللوجستية والتجارية والحكومية. ونحن الوكيل الحصري في قطر لشركة ساب تك، شريكنا الاستراتيجي المصنِّع، في خطوطها الأربعة: أنظمة التحميل والمستودعات، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية.', en: 'Bestolex Trading of Heavy Equipment and Machinery W.L.L. is a Qatari company based in Doha that serves industrial, logistics, commercial and government facilities. We are the exclusive agent in Qatar for SAB TECH, our strategic manufacturing partner, across its four lines: loading and warehouse systems, waste and recycling, perimeter protection and industrial doors.' },
   { lar: 'وما بعد الوكالة', len: 'Beyond the agency', ar: 'نقدّم حلول الطاقة من أنظمة شمسية ومولدات ديزل وغاز ومحركات وحلول هجينة، ونورّد المعدات الثقيلة عند الطلب. وما لا تشمله أقسامنا نوفّره لأي نشاط، من المقاولات والمصانع والورش إلى المطاعم والفنادق والمزارع: يدرس مهندسونا الخيارات مع الجهات المصنِّعة ويرشّحون الأنسب، ثم نتولّى الشراء والشحن، والتركيب أو الإشراف عليه، والتدريب والصيانة.', en: 'We supply energy solutions (solar systems, diesel and gas generators, engines and hybrid systems) and heavy equipment on request. Anything outside our sections we source for any activity, from contracting, factories and workshops to restaurants, hotels and farms: our engineers study the options with the manufacturers and recommend the best fit, then we handle purchasing, shipping, installation or its supervision, training and maintenance.' },
-  { lar: 'خارج قطر', len: 'Beyond Qatar', ar: 'بيستوليكس وكيل وموزّع معتمد لدى العديد من المصانع العالمية، ولها شراكات تجارية قوية مع شركات ومصانع عالمية كبرى في تعدين الذهب وحلول الطاقة. وتورّد معدات تعدين الذهب والطاقة إلى مشاريع الشرق الأوسط وأفريقيا، وتغطي سلسلة تعدين الذهب كاملة من مورّد واحد، من التنقيب والحفر إلى الصهر والمختبر.', en: 'Bestolex is an agent and authorised distributor for many international manufacturers, with strong commercial partnerships with major international companies and manufacturers in gold mining and energy. It supplies gold-mining and energy equipment to projects in the Middle East and Africa, covering the whole gold-mining chain from one supplier, from exploration and drilling to smelting and the laboratory.' }
+  { lar: 'خارج قطر', len: 'Beyond Qatar', ar: 'بيستوليكس موزّع معتمد لعدد من المصانع العالمية بخطابات تفويض مكتوبة، ولها شراكات تجارية قوية مع شركات ومصانع عالمية كبرى في تعدين الذهب وحلول الطاقة. وتورّد معدات تعدين الذهب والطاقة إلى مشاريع الشرق الأوسط وأفريقيا، وتغطي سلسلة تعدين الذهب كاملة من مورّد واحد، من التنقيب والحفر إلى الصهر والمختبر.', en: 'Bestolex is an authorised distributor for several international manufacturers under written authorisation letters, with strong commercial partnerships with major international companies and manufacturers in gold mining and energy. It supplies gold-mining and energy equipment to projects in the Middle East and Africa, covering the whole gold-mining chain from one supplier, from exploration and drilling to smelting and the laboratory.' }
 ]
 
 const companyData = [
@@ -578,7 +581,7 @@ const companyData = [
 const glanceStats = [
   { n: '3', ar: 'مجالات عمل', en: 'business areas' },
   { n: '4', ar: 'خطوط ساب تك في قطر', en: 'SAB TECH lines in Qatar' },
-  { n: '2,899', ar: 'موديلاً ونوعاً لتعدين الذهب', en: 'gold-mining models and types' },
+  { n: fmtCount(CHAIN.models), ar: 'موديلاً ونوعاً لتعدين الذهب', en: 'gold-mining models and types' },
   { n: '2,750 kVA', ar: 'مولدات حتى', en: 'generator sets up to' }
 ]
 
@@ -613,23 +616,10 @@ const otherLines = [
   { link: '/sourcing', icons: SOURCING_SECTORS.slice(0, 8).map(x => x.icon), ar: 'التوريد حسب الطلب', en: 'Sourcing on request', dar: 'أي آلة أو معدّة ليست في أقسامنا، لأي نشاط: معدات البناء والسقالات، وقطع الغيار، والمضخات والضواغط، ومكائن الورش، ومعدات المطاعم والفنادق والمزارع، من مصانع حول العالم.', den: 'Any machine or equipment outside our sections, for any activity: construction equipment and scaffolding, spare parts, pumps and compressors, workshop machines, and equipment for restaurants, hotels and farms, from manufacturers worldwide.', car: 'التوريد حسب الطلب', cen: 'Sourcing on request' }
 ]
 
-// Gold-mining counts from the covers of the current catalogue editions (BXC-02 to BXC-10), the same
-// figures as server/utils/goldMining.ts and company profile BXP-00 Ed3; BXC-11 (licensed chemicals) excluded.
-const chain = [
-  { code: 'BXC-02', ar: 'التنقيب والحفر', en: 'Exploration & drilling', families: 15, models: 163 },
-  { code: 'BXC-03', ar: 'مستهلكات الحفر', en: 'Drilling consumables', families: 13, models: 270 },
-  { code: 'BXC-04', ar: 'التكسير والطحن والغربلة', en: 'Crushing, grinding & screening', families: 51, models: 1128 },
-  { code: 'BXC-05', ar: 'الغسيل وتركيز الذهب', en: 'Washing & gold concentration', families: 16, models: 200 },
-  { code: 'BXC-06', ar: 'معالجة الخام ومحطاتها', en: 'Ore processing & plants', families: 12, models: 325 },
-  { code: 'BXC-07', ar: 'المضخات ونقل اللب', en: 'Pumps & slurry handling', families: 17, models: 174 },
-  { code: 'BXC-08', ar: 'الصهر والتنقية', en: 'Smelting & refining', families: 6, models: 144 },
-  { code: 'BXC-09', ar: 'المختبر والتحليل', en: 'Laboratory & assay', families: 16, models: 294 },
-  { code: 'BXC-10', ar: 'دعم الأسطول', en: 'Fleet support', families: 12, models: 201 }
-]
-const chainTotals = {
-  families: chain.reduce((s, c) => s + c.families, 0),
-  models: chain.reduce((s, c) => s + c.models, 0)
-}
+// Gold-mining counts from the covers of the current catalogue editions (BXC-02 to BXC-10), read from
+// utils/miningCounts.ts like every other page; BXC-11 (licensed chemicals) and the safety catalogues excluded.
+const chain = MINING_CHAIN
+const chainTotals = CHAIN
 
 const goldStats = [
   { n: String(chain.length), ar: 'كتالوجات', en: 'catalogues' },
@@ -732,7 +722,7 @@ const values = [
 
 const whyUs = [
   { ar: 'حضور محلي في الدوحة', en: 'Local presence in Doha', dar: 'فهم مباشر لمتطلبات السوق القطري والمنشآت والمشاريع، وفريق هندسي وفني يصل إلى موقعك.', den: "A direct understanding of Qatar's market, facilities and projects, and an engineering and technical team that comes to your site." },
-  { ar: 'وكالة حصرية وتوزيع معتمد', en: 'Exclusive agency and authorised distribution', dar: 'الوكيل الحصري لساب تك في قطر، ووكيل وموزّع معتمد للعديد من المصانع العالمية بخطابات تفويض مكتوبة.', den: 'The exclusive SAB TECH agent in Qatar, and an agent and authorised distributor for many international manufacturers under written authorisation letters.' },
+  { ar: 'وكالة حصرية وتوزيع معتمد', en: 'Exclusive agency and authorised distribution', dar: 'الوكيل الحصري لساب تك في قطر، وموزّع معتمد لعدد من المصانع العالمية بخطابات تفويض مكتوبة.', den: 'The exclusive SAB TECH agent in Qatar, and an authorised distributor for several international manufacturers under written authorisation letters.' },
   { ar: 'جهة واحدة لاحتياجات متعددة', en: 'One company for many needs', dar: 'الخطوط الأربعة وحلول الطاقة والمعدات الثقيلة والتوريد حسب الطلب، في عرض واحد ومتابعة واحدة.', den: 'The four lines, energy solutions, heavy equipment and sourcing on request, in one proposal with one point of follow-up.' },
   { ar: 'ترشيح على قدر حاجتك', en: 'Recommendations sized to your need', dar: 'نرشّح ما يناسب تشغيلك وميزانيتك، ونقول لك صراحة متى يكفيك حل أصغر.', den: 'We recommend what suits your operation and budget, and tell you plainly when a smaller solution will do.' },
   { ar: 'مواصفات قابلة للتحقق', en: 'Specifications you can check', dar: 'جداول مواصفات لكل موديل، وتغذية كهربائية حسب شبكة قطر، وتصنيفات اختبار التصادم للموديلات الحاصلة على شهادة فقط.', den: 'Specification tables for every model, power supply stated for the Qatar grid, and crash-test ratings only for models that hold a test certificate.' },
@@ -740,12 +730,12 @@ const whyUs = [
 ]
 
 const faq = [
-  { q: { ar: 'ما هي بيستوليكس؟', en: 'What is Bestolex?' }, a: { ar: 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) شركة قطرية في الدوحة، وهي الوكيل الحصري لساب تك في قطر، ووكيل وموزّع معتمد لدى العديد من المصانع العالمية. تعمل في حلول المنشآت والطاقة وتعدين الذهب، والتوريد حسب الطلب.', en: 'Bestolex Trading of Heavy Equipment and Machinery W.L.L. is a Qatari company in Doha. It is the exclusive SAB TECH agent in Qatar and an agent and authorised distributor for many international manufacturers, working in facility, energy and gold-mining solutions and sourcing on request.' } },
+  { q: { ar: 'ما هي بيستوليكس؟', en: 'What is Bestolex?' }, a: { ar: 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) شركة قطرية في الدوحة، وهي الوكيل الحصري لساب تك في قطر، وموزّع معتمد لعدد من المصانع العالمية بخطابات تفويض مكتوبة. تعمل في حلول المنشآت والطاقة وتعدين الذهب، والتوريد حسب الطلب.', en: 'Bestolex Trading of Heavy Equipment and Machinery W.L.L. is a Qatari company in Doha. It is the exclusive SAB TECH agent in Qatar and an authorised distributor for several international manufacturers under written authorisation letters, working in facility, energy and gold-mining solutions and sourcing on request.' } },
   { q: { ar: 'ما علاقة بيستوليكس بساب تك؟', en: 'How is Bestolex related to SAB TECH?' }, a: { ar: 'ساب تك (شركة أساس السعودية لأعمال التقنية المحدودة) هي الشريك الاستراتيجي المصنِّع، وبيستوليكس وكيلها الحصري في قطر لخطوطها الأربعة. والخبرة التي تتجاوز 25 عاماً وشهادة ISO 9001:2015 وعلامة CE تخص ساب تك ومنتجاتها.', en: 'SAB TECH (Saudi Basis for Technical Works Ltd.) is the strategic manufacturing partner, and Bestolex is its exclusive agent in Qatar for its four lines. The 25+ years of experience, ISO 9001:2015 certification and CE marking belong to SAB TECH and its products.' } },
   { q: { ar: 'هل تتولى بيستوليكس التركيب؟', en: 'Does Bestolex install equipment?' }, a: { ar: 'نتولى التركيب أو الإشراف الفني على التركيب حسب المنتج ونطاق العمل، ثم الاختبار والتشغيل وتدريب المشغلين والصيانة.', en: 'We handle installation or technical supervision of installation according to the product and scope, followed by testing, commissioning, operator training and maintenance.' } },
   { q: { ar: 'هل تورّد بيستوليكس معدات غير موجودة في موقعها؟', en: 'Does Bestolex supply equipment that is not on its website?' }, a: { ar: 'نعم. خدمة التوريد حسب الطلب تغطي أي آلة أو معدّة لأي نشاط، من مصانع حول العالم، مع الشحن والتخليص الجمركي والتدريب.', en: 'Yes. The sourcing on request service covers any machine or equipment for any activity, from manufacturers worldwide, with shipping, customs clearance and training.' } },
   { q: { ar: 'هل تعمل بيستوليكس خارج قطر؟', en: 'Does Bestolex work outside Qatar?' }, a: { ar: 'السوق الأساسي قطر. وتورّد بيستوليكس معدات تعدين الذهب والطاقة إلى مشاريع الشرق الأوسط وأفريقيا.', en: 'Qatar is the main market. Bestolex also supplies gold-mining and energy equipment to projects in the Middle East and Africa.' } },
-  { q: { ar: 'ما الذي تغطيه بيستوليكس في تعدين الذهب؟', en: 'What does Bestolex cover in gold mining?' }, a: { ar: 'السلسلة كاملة من مورّد واحد في 9 كتالوجات: التنقيب والحفر، ومستهلكات الحفر، والتكسير والطحن والغربلة، والغسيل وتركيز الذهب، ومعالجة الخام، والمضخات، والصهر والتنقية، والمختبر، ودعم الأسطول. والمجموع 158 عائلة و2,899 موديلاً ونوعاً.', en: 'The whole chain from one supplier in 9 catalogues: exploration and drilling, drilling consumables, crushing, grinding and screening, washing and gold concentration, ore processing, pumps, smelting and refining, laboratory, and fleet support, with 158 families and 2,899 models and types in total.' } },
+  { q: { ar: 'ما الذي تغطيه بيستوليكس في تعدين الذهب؟', en: 'What does Bestolex cover in gold mining?' }, a: { ar: `السلسلة كاملة من مورّد واحد في ${CHAIN.catalogues} كتالوجات: التنقيب والحفر، ومستهلكات الحفر، والتكسير والطحن والغربلة، والغسيل وتركيز الذهب، ومعالجة الخام، والمضخات، والصهر والتنقية، والمختبر، ودعم الأسطول. والمجموع ${CHAIN.families} عائلة و${fmtCount(CHAIN.models)} موديلاً ونوعاً.`, en: `The whole chain from one supplier in ${CHAIN.catalogues} catalogues: exploration and drilling, drilling consumables, crushing, grinding and screening, washing and gold concentration, ore processing, pumps, smelting and refining, laboratory, and fleet support, with ${CHAIN.families} families and ${fmtCount(CHAIN.models)} models and types in total.` } },
   { q: { ar: 'كم يستغرق الرد على طلب عرض السعر؟', en: 'How fast do you reply to a quotation request?' }, a: { ar: 'طلبات تعدين الذهب: خلال 3 أيام عمل. وطلبات المنشآت في قطر: نعود إليك بعرض فني وتجاري بعد دراسة المتطلبات، وبعد المعاينة عند الحاجة.', en: 'Gold-mining requests: within 3 working days. Facility requests in Qatar: we return a technical and commercial proposal after studying your requirements and, where needed, a site survey.' } },
   { q: { ar: 'هل تنشر بيستوليكس أسعاراً؟', en: 'Does Bestolex publish prices?' }, a: { ar: 'لا. يُعدّ كل عرض من متطلبات العميل.', en: 'No. Each quotation is prepared from the customer\'s requirements.' } },
   { q: { ar: 'ما ضمان المنتجات؟', en: 'What warranty applies?' }, a: { ar: 'منتجات ساب تك: سنة ضد عيوب التصنيع من تاريخ فاتورة بيستوليكس. والمنتجات الأخرى حسب ضمان المصنّع.', en: "SAB TECH products: one year against manufacturing defects from the date of Bestolex's invoice. Other products: per the manufacturer's warranty." } },
@@ -754,7 +744,7 @@ const faq = [
 
 const pageTitle = computed(() => t('من نحن | بيستوليكس، وكيل ساب تك الحصري في قطر', 'About Bestolex | Exclusive SAB TECH Agent in Qatar'))
 const pageDesc = computed(() => t(
-  'بيستوليكس شركة قطرية، الوكيل الحصري لساب تك في قطر، ووكيل وموزّع معتمد لمصانع عالمية: حلول المنشآت والطاقة وتعدين الذهب، والتوريد حسب الطلب.',
+  'بيستوليكس شركة قطرية، الوكيل الحصري لساب تك في قطر، وموزّع معتمد لمصانع عالمية: حلول المنشآت والطاقة وتعدين الذهب، والتوريد حسب الطلب.',
   'Qatari company, exclusive SAB TECH agent in Qatar and authorised distributor for global manufacturers: facility, energy and gold-mining solutions.'
 ))
 

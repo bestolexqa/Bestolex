@@ -45,3 +45,23 @@ export function requestNumber (): string {
     .replace(/[^a-z0-9]/gi, '').slice(-6).toUpperCase()
   return `BX-${d}-${rnd.padStart(6, '0')}`
 }
+
+// Quote-request statuses on the dashboard (merged proposal, approved 4 Dec 2026). "completed" is the old
+// last step, kept so a row saved with it still shows a label.
+export const LEAD_STATUSES = [
+  { id: 'new', ar: 'جديد', cls: 'bg-orange-100 text-orange-700 dark:bg-orange-950 dark:text-orange-300' },
+  { id: 'contacted', ar: 'تم التواصل', cls: 'bg-blue-100 text-blue-700 dark:bg-blue-950 dark:text-blue-300' },
+  { id: 'qualified', ar: 'مؤهَّل', cls: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300' },
+  { id: 'quoted', ar: 'أُرسل العرض', cls: 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300' },
+  { id: 'won', ar: 'رُبح', cls: 'bg-green-100 text-green-700 dark:bg-green-950 dark:text-green-300' },
+  { id: 'lost', ar: 'خُسر', cls: 'bg-gray-200 text-gray-700 dark:bg-gray-700 dark:text-gray-200' }
+] as const
+const LEGACY_STATUSES: Record<string, string> = { completed: 'مكتمل' }
+
+export function leadStatus (id: string | undefined): { id: string, ar: string, cls: string } {
+  const s = LEAD_STATUSES.find(x => x.id === id)
+  if (s) return s
+  return { id: id || 'new', ar: LEGACY_STATUSES[id || ''] || id || 'جديد', cls: 'bg-gray-100 text-gray-600' }
+}
+
+export const isLeadStatus = (id: unknown): boolean => LEAD_STATUSES.some(x => x.id === id)
