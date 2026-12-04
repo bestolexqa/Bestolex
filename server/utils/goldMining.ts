@@ -4,6 +4,7 @@
 // stage and family pages. Family and model counts in the line come from the catalogue covers; the search box
 // counts what is published on the site.
 import { catalog } from './catalog'
+import { coverCounts } from '~~/utils/miningCounts'
 
 type L = { ar: string, en: string }
 const L = (ar: string, en: string): L => ({ ar, en })
@@ -41,7 +42,7 @@ export const STAGES: Stage[] = [
     short: L('أجهزة المسح وكشف المعادن، وحفارات الاستكشاف واللب، والمثاقب الصخرية والفلق.', 'Survey instruments and metal detectors, exploration and core rigs, rock drills and rock splitting.'),
     lead: L('أجهزة المسح والكشف، وحفارات الاستكشاف اللبّية والدوران العكسي وDTH، والمثاقب الصخرية والضواغط، وأدوات الفلق والقطع والتهوية، من البحث عن الخام إلى استخراجه.',
       'Survey instruments and detectors, core, RC and DTH exploration rigs, rock drills and compressors, and splitting, cutting and ventilation equipment, from finding the ore to extracting it.'),
-    families: 15, models: 163,
+    ...coverCounts('BXC-02'),
     image: '/gold-mining/stages/exploration-drilling-photo.webp', cover: '/gold-mining/covers/bxc-02.webp',
     cta: { title: L('لا تعرف أي حفارة تناسب موقعك؟', 'Not sure which rig fits your site?'),
       text: L('أرسل العمق المطلوب، وقطر الثقب، ونوع الصخر، ومصدر الطاقة في الموقع، ونقترح عليك الموديل.', 'Send us the depth and hole diameter you need, the rock type and the power available on site, and we suggest the model.') },
@@ -65,7 +66,7 @@ export const STAGES: Stage[] = [
     short: L('مطارق ولقم DTH، وأدوات الدوران العكسي، ولقم ثلاثية الأقماع وPDC.', 'DTH hammers and bits, reverse-circulation tools, tricone and PDC bits.'),
     lead: L('مطارق ولقم DTH للضغط العالي والمنخفض، وأدوات الدوران العكسي، وأنظمة التغليف، ولقم ثلاثية المخاريط وPDC، وأدوات المطرقة العلوية وماكينات التجليخ.',
       'High- and low-pressure DTH hammers and bits, reverse-circulation tools, casing systems, tricone and PDC bits, top-hammer tools and bit grinders.'),
-    families: 13, models: 270,
+    ...coverCounts('BXC-03'),
     image: '/gold-mining/stages/drilling-consumables-photo.webp', cover: '/gold-mining/covers/bxc-03.webp',
     cta: { title: L('لا تعرف أي لقمة أو مطرقة تناسب حفارتك؟', 'Not sure which bit or hammer fits your rig?'),
       text: L('أرسل موديل الحفارة أو المطرقة، وقطر الثقب، وضغط الضاغط، ونقترح عليك الأدوات.', 'Send us the rig or hammer model, the hole diameter and the compressor pressure, and we suggest the tools.') },
@@ -89,7 +90,7 @@ export const STAGES: Stage[] = [
     short: L('الكسارات والطواحين والمصنّفات والمغذيات والغرابيل والسيور وقطع التآكل.', 'Crushers, mills, classifiers, feeders, screens, conveyors and wear parts.'),
     lead: L('الكسارات والطواحين والمصنّفات والمغذيات والغرابيل والسيور، وفواصل الحديد الشارد وقطع التآكل، لتحويل الخام إلى لب جاهز للتركيز أو المعالجة.',
       'Crushers, mills, classifiers, feeders, screens and conveyors, tramp-iron separators and wear parts, to turn ore into a slurry ready for concentration or processing.'),
-    families: 51, models: 1128,
+    ...coverCounts('BXC-04'),
     image: '/gold-mining/stages/crushing-grinding-screening-photo.webp', cover: '/gold-mining/covers/bxc-04.webp',
     cta: { title: L('لا تعرف أي كسارة تناسب موقعك؟', 'Not sure which crusher fits your site?'),
       text: L('أرسل نوع الخام، والطاقة المطلوبة بالطن في الساعة، وأكبر حجم للحجر، ونقترح عليك الموديل.', 'Send us the ore type, the capacity you need in tonnes per hour and the largest rock size, and we suggest the model.') },
@@ -131,7 +132,7 @@ export const STAGES: Stage[] = [
     short: L('غسالات الخام وأجهزة الجيج والمركّزات الطاردة المركزية والمجاري الحلزونية والطاولات الهزّازة والكراكات.', 'Ore washers, jigs, centrifugal concentrators, spirals, shaking tables and dredgers.'),
     lead: L('غسالات الخام وأجهزة الجيج والمركّزات الطاردة المركزية والمجاري الحلزونية والطاولات الهزّازة والكراكات، لفصل الذهب الحر وتركيزه.',
       'Ore washers, jigs, centrifugal concentrators, spirals, shaking tables and dredgers, to recover and concentrate free gold.'),
-    families: 16, models: 200,
+    ...coverCounts('BXC-05'),
     image: '/gold-mining/stages/washing-gold-concentration-photo.webp', cover: '/gold-mining/covers/bxc-05.webp',
     cta: { title: L('لا تعرف أي معدة تناسب خامك؟', 'Not sure which equipment fits your ore?'),
       text: L('أرسل نوع الرواسب (غريني أو طيني أو خام مطحون)، وحجم الذهب، والطاقة المطلوبة، ومصدر الماء في الموقع، ونقترح عليك خط الغسيل والتركيز.', 'Send us the deposit type (alluvial, clay-bound or ground ore), the gold particle size, the capacity you need and the water on site, and we suggest the washing and concentration line.') },
@@ -155,7 +156,7 @@ export const STAGES: Stage[] = [
     short: L('مصانع معالجة متكاملة، والتعويم، وأحواض الإذابة، واسترجاع الذهب، والمكثّفات والمكابس.', 'Complete processing plants, flotation, leaching tanks, gold recovery, thickeners and filter presses.'),
     lead: L('مصانع ذهب متكاملة بالجاذبية أو CIL / CIP أو التعويم، وآلات التعويم وأحواض التقليب والإذابة، ووحدات الاستخلاص والتحليل الكهربائي، والمجففات والأفران الدوّارة، والمكثّفات ومكابس الترشيح، من الطاحونة إلى الكعكة الجافة.',
       'Complete gravity, CIL / CIP or flotation gold plants, flotation machines, agitation and leaching tanks, elution and electrowinning units, rotary dryers and kilns, thickeners and filter presses, from the mill to the dry cake.'),
-    families: 12, models: 325,
+    ...coverCounts('BXC-06'),
     image: '/gold-mining/stages/ore-processing-plants-photo.webp', cover: '/gold-mining/covers/bxc-06.webp',
     cta: { title: L('تخطط لمصنع ذهب؟', 'Planning a gold plant?'),
       text: L('أرسل نوع الخام ورتبته، والطاقة المطلوبة بالطن في اليوم، ونتائج اختبار الخام إن وُجدت، ونقترح عليك المخطط والمعدات.', 'Send us the ore type and grade, the throughput in t/d and any ore test results, and we suggest the flowsheet and equipment.') },
@@ -178,7 +179,7 @@ export const STAGES: Stage[] = [
     title: L('كيماويات المعالجة', 'Process Chemicals'),
     short: L('مواد التلبيد والتخثير، وكواشف المعالجة، والكربون المنشط.', 'Flocculants and coagulants, processing reagents and activated carbon.'),
     lead: L('مواد التلبيد والتخثير، وكواشف المعالجة، والكربون المنشط.', 'Flocculants and coagulants, processing reagents and activated carbon.'),
-    families: 2, models: 80,
+    ...coverCounts('BXC-11'),
     image: '/gold-mining/stages/process-chemicals-photo.webp', cover: '', cta: CTA_DEFAULT
   },
   {
@@ -187,7 +188,7 @@ export const STAGES: Stage[] = [
     short: L('أفران صهر الذهب بالحث، والبوتقات، والطوب الحراري، والعوازل.', 'Induction gold-melting furnaces, crucibles, refractory bricks and insulation.'),
     lead: L('أفران صهر الذهب بالحث من 1 إلى 500 كجم، وبوتقات الكوارتز وكربيد السيليكون، والطوب والخرسانات الحرارية، والألياف الخزفية لعزل الأفران، من الصهرة الأولى إلى السبيكة.',
       'Induction gold-melting furnaces from 1 to 500 kg, quartz and silicon-carbide crucibles, firebricks and castables, and ceramic fibre to insulate the furnace, from the first melt to the bar.'),
-    families: 6, models: 144,
+    ...coverCounts('BXC-08'),
     image: '/gold-mining/stages/smelting-refining-photo.webp', cover: '/gold-mining/covers/bxc-08.webp',
     cta: { title: L('لا تعرف أي فرن يناسب إنتاجك؟', 'Not sure which furnace fits your output?'),
       text: L('أرسل كمية الذهب في كل صهرة، وعدد الصهرات في اليوم، ومصدر الكهرباء في الموقع، ونقترح عليك الفرن والبوتقة.', 'Send us the gold per melt, the melts per day and the power on site, and we suggest the furnace and crucible.') },
@@ -209,7 +210,7 @@ export const STAGES: Stage[] = [
     short: L('مضخات اللب والحصى والنزح، والصمامات والأنابيب والخراطيم.', 'Slurry, gravel and dewatering pumps, valves, pipes and hoses.'),
     lead: L('مضخات اللب والحصى والكراكات والأحواض، ومضخات النزح والآبار والمياه، وقطع التآكل، والأنابيب والخراطيم، والصمامات السكينية وصمامات المياه، من الطاحونة إلى بركة المخلفات.',
       'Slurry, gravel, dredge and sump pumps, dewatering, borehole and water pumps, wear parts, pipes and hoses, and knife gate and water-line valves, from the mill to the tailings pond.'),
-    families: 17, models: 174,
+    ...coverCounts('BXC-07'),
     image: '/gold-mining/support/pumps-slurry-handling.webp', cover: '/gold-mining/covers/bxc-07.webp',
     cta: { title: L('لا تعرف أي مضخة تناسب خطك؟', 'Not sure which pump fits your line?'),
       text: L('أرسل التدفق والرفع الكلي، وكثافة اللب وأكبر حبيبة فيه، ومصدر الكهرباء في الموقع، ونقترح عليك المضخة والصمامات والخراطيم.', 'Send us the flow and total head, the slurry density and largest particle, and the power on site, and we suggest the pump, valves and hoses.') },
@@ -231,7 +232,7 @@ export const STAGES: Stage[] = [
     title: L('المختبر والتحليل', 'Laboratory & Assay'),
     short: L('تحضير العينات، والتحليل بالنار، والموازين، وأجهزة XRF وAAS.', 'Sample preparation, fire assay, balances, and XRF and AAS instruments.'),
     lead: L('تحضير العينات، والتحليل بالنار، والموازين، وأجهزة XRF وAAS.', 'Sample preparation, fire assay, balances, and XRF and AAS instruments.'),
-    families: 16, models: 294,
+    ...coverCounts('BXC-09'),
     image: '/gold-mining/support/laboratory-assay.webp', cover: '/gold-mining/covers/bxc-09.webp',
     cta: { title: L('تجهّز مختبر تحليل لموقعك؟', 'Setting up an assay lab for your site?'),
       text: L('أرسل عدد العينات في اليوم، وطريقة التحليل (بالنار أو AAS أو XRF)، والكهرباء المتاحة، ونقترح عليك قائمة المعدات أو مختبراً في حاوية.', 'Send us the samples per day, the assay method (fire assay, AAS or XRF) and the power available, and we suggest the equipment list or a containerised lab.') },
@@ -255,7 +256,7 @@ export const STAGES: Stage[] = [
     short: L('إطارات الشاحنات واللوادر، وخدمة الإطارات، والورشة وقطع الغيار، وموازين الشاحنات، وأبراج الإنارة.', 'Truck and loader tyres, tyre service, workshop and spares, weighbridges and lighting towers.'),
     lead: L('إطارات الشاحنات والقلابات واللوادر والجريدرات والمناجم تحت الأرض، وصمامات الإطارات وأدوات إصلاحها، ومحامل الكسارات وقطع المطاحن، وعدد الورشة ومقاعد المشغلين، وخراطيم الهيدروليك، وموازين الشاحنات والمحاور، وأبراج الإنارة للعمل الليلي.',
       'Tyres for trucks, dump trucks, loaders, graders and underground mines, tyre valves and repair tools, crusher bearings and mill spares, workshop tools and operator seats, hydraulic hoses, weighbridges and axle scales, and light towers for night work.'),
-    families: 12, models: 201,
+    ...coverCounts('BXC-10'),
     image: '/gold-mining/support/fleet-support.webp', cover: '/gold-mining/covers/bxc-10.webp',
     cta: { title: L('تجهّز أسطول موقعك؟', 'Equipping your site fleet?'),
       text: L('أرسل قائمة المعدات (النوع والموديل ومقاس الإطار)، وطبيعة الأرض، وساعات العمل الليلي، ونقترح عليك الإطارات وقطع الغيار والإنارة.', 'Send us your machine list (type, model and tyre size), the ground conditions and the night-shift hours, and we suggest the tyres, spares and lighting.') },
@@ -280,7 +281,7 @@ export const STAGES: Stage[] = [
     short: L('معدات الوقاية، وكشف الغاز، والحريق، والكرفانات والأسوار.', 'Protective equipment, gas detection, fire safety, cabins and fencing.'),
     lead: L('معدات الوقاية الشخصية من الخوذة إلى الحذاء، وأجهزة التنفس وكشف الغاز وغسيل العين، والطفايات وشبكات مياه الحريق، وأدوات تنظيم المرور، وبيوت الحاويات والمرافق والأسوار لمخيم الموقع.',
       'PPE from helmet to boots, breathing apparatus, gas detection and eyewash, extinguishers and fire-water networks, traffic control, and container houses, facilities and fencing for the site camp.'),
-    families: 17, models: 227,
+    ...coverCounts('BXS-01 · BXS-02'),
     image: '/gold-mining/support/safety-site-facilities.webp', cover: '/gold-mining/covers/bxs-01.webp',
     cta: { title: L('تجهّز موقعاً أو مخيماً جديداً؟', 'Equipping a new site or camp?'),
       text: L('أرسل عدد العمال وطبيعة العمل (حفر، أو مصنع، أو صهر، أو كيماويات) ومرافق المخيم المطلوبة، ونقترح عليك قائمة السلامة والمرافق.', 'Send us the headcount, the type of work (drilling, plant, smelting or chemicals) and the camp facilities you need, and we suggest the safety and facilities list.') },

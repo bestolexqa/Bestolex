@@ -88,15 +88,11 @@
                     v-model="quote.status" 
                     @change="updateStatus(quote.id, quote.status, 'quote')"
                     class="text-xs font-bold px-3 py-1.5 rounded-full border-0 outline-none cursor-pointer"
-                    :class="{
-                      'bg-orange-100 text-orange-600 dark:bg-orange-950 dark:text-orange-400': quote.status === 'new',
-                      'bg-blue-100 text-blue-600 dark:bg-blue-950 dark:text-blue-400': quote.status === 'contacted',
-                      'bg-green-100 text-green-600 dark:bg-green-950 dark:text-green-400': quote.status === 'completed'
-                    }"
+                    :class="leadStatus(quote.status).cls"
+                    :aria-label="'حالة طلب ' + (quote.company_name || '')"
                   >
-                    <option value="new">جديد ⏳</option>
-                    <option value="contacted">تم التواصل 📞</option>
-                    <option value="completed">مكتمل ✅</option>
+                    <option v-for="st in LEAD_STATUSES" :key="st.id" :value="st.id">{{ st.ar }}</option>
+                    <option v-if="quote.status && !isLeadStatus(quote.status)" :value="quote.status">{{ leadStatus(quote.status).ar }}</option>
                   </select>
                 </td>
                 <td class="p-4 text-center">
@@ -204,6 +200,7 @@
 </template>
 
 <script setup>
+import { LEAD_STATUSES, leadStatus, isLeadStatus } from '~/utils/leads'
 import { ref, onMounted } from 'vue'
 
 definePageMeta({

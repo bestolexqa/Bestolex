@@ -1,4 +1,5 @@
 import { useSupabaseAdmin } from '~~/server/utils/supabase'
+import { isLeadStatus } from '~~/utils/leads'
 
 // Admin-only. Updating a status needs the service-role client for the same
 // reason reading does: RLS hides the row from the anon key, so the UPDATE
@@ -10,6 +11,10 @@ export default defineEventHandler(async (event) => {
 
   if (!id) throw createError({ statusCode: 400, statusMessage: 'Missing id' })
   if (!body.status) throw createError({ statusCode: 400, statusMessage: 'Missing status' })
+  // Quote requests take the six dashboard statuses only (utils/leads.ts); appointments keep their own.
+  if (body.type !== 'appointment' && !isLeadStatus(body.status)) {
+    throw createError({ statusCode: 400, statusMessage: 'Unknown status' })
+  }
   if (!supabase) {
     throw createError({
       statusCode: 503,

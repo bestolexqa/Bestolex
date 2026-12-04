@@ -86,8 +86,8 @@
                   <h4 class="font-bold text-gray-900 dark:text-white text-sm">{{ q.company_name }}</h4>
                   <p class="text-xs text-gray-500 mt-0.5">{{ q.product_name || 'طلب عام' }} • {{ q.phone }}</p>
                 </div>
-                <span class="text-xs font-bold px-3 py-1 rounded-full" :class="q.status === 'new' ? 'bg-orange-100 text-orange-600 dark:bg-orange-950 dark:text-orange-400' : 'bg-green-100 text-green-600'">
-                  {{ q.status === 'new' ? 'جديد' : 'تم التواصل' }}
+                <span class="text-xs font-bold px-3 py-1 rounded-full" :class="leadStatus(q.status).cls">
+                  {{ leadStatus(q.status).ar }}
                 </span>
               </div>
             </div>
@@ -131,6 +131,7 @@
 </template>
 
 <script setup>
+import { leadStatus } from '~/utils/leads'
 import { ref, onMounted } from 'vue'
 
 definePageMeta({
