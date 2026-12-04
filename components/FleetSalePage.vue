@@ -722,7 +722,7 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  font-family: 'Changa', 'Tajawal', sans-serif;
+  font-family: 'Changa', 'Changa AR1', 'Changa AR2', 'Changa AR3', 'Changa LA1', 'Changa LA2', 'Changa LA3', 'Tajawal', sans-serif;
   font-variant-numeric: tabular-nums;
 }
 .fl-drum {
@@ -815,7 +815,7 @@ const WA_ICON = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 .fl-table thead th { background: var(--fl-bg); border-bottom: 1px solid var(--fl-strong); padding-top: 18px; }
 .fl-table tbody tr:last-child th, .fl-table tbody tr:last-child td { border-bottom: 0; }
 .fl-table tbody:last-of-type tr:last-child th, .fl-table tbody:last-of-type tr:last-child td { border-bottom: 0; }
-.fl-group th { background: var(--fl-group); color: var(--fl-ink); font-family: 'Changa', 'Tajawal', sans-serif; font-weight: 700; font-size: 15px; padding-top: 14px; padding-bottom: 10px; }
+.fl-group th { background: var(--fl-group); color: var(--fl-ink); font-family: 'Changa', 'Changa AR1', 'Changa AR2', 'Changa AR3', 'Changa LA1', 'Changa LA2', 'Changa LA3', 'Tajawal', sans-serif; font-weight: 700; font-size: 15px; padding-top: 14px; padding-bottom: 10px; }
 .fl-sticky { position: sticky; inset-inline-start: 0; z-index: 1; background: var(--fl-bg); }
 .fl-table td.is-best { background: var(--fl-best); color: var(--fl-ink); font-weight: 700; }
 .fl-table td.is-nr, .fl-specs td.is-nr { color: var(--fl-faint); font-style: italic; }
