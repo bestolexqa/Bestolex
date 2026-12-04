@@ -26,7 +26,7 @@
         <p class="m-0 text-base leading-[1.8] text-[#333434] dark:text-gray-300">{{ isAr ? 'نتواصل معك خلال ساعات العمل (7:00–18:00، الأحد إلى الخميس والسبت) لتأكيد التفاصيل وإرسال عرض السعر.' : 'We contact you during business hours (7:00–18:00, Sunday to Thursday and Saturday) to confirm the details and send the quotation.' }}</p>
         <p v-if="sent.channel === 'whatsapp'" class="m-0 text-[15px] leading-[1.7] text-[#444545] dark:text-gray-300">
           {{ isAr ? 'حفظنا الطلب وفتحنا واتساب برسالة الطلب نفسها. إن لم يُفتح واتساب:' : 'We saved the request and opened WhatsApp with the same message. If WhatsApp did not open:' }}
-          <a :href="sent.wa" target="_blank" rel="noopener" data-wa="quote" class="gm-link">{{ isAr ? 'افتح واتساب' : 'Open WhatsApp' }}</a>
+          <a :href="sent.wa" target="_blank" rel="noopener" data-wa="quote" data-no-click-log class="gm-link">{{ isAr ? 'افتح واتساب' : 'Open WhatsApp' }}</a>
         </p>
         <NuxtLink :to="localePath('/products')" class="gm-link self-start">{{ isAr ? 'العودة إلى المنتجات' : 'Back to products' }}</NuxtLink>
       </div>

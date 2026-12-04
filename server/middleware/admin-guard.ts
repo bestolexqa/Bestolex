@@ -3,7 +3,7 @@ import { isAdminRequest } from '~~/server/utils/adminAuth'
 /**
  * Server-side protection for every admin API.
  * Public endpoints: reading the blog, the catalogue (nav, category, product) and the product-family model tables, submitting the contact / quote / appointment forms,
- * analytics event tracking, and the login/session endpoints themselves.
+ * analytics event tracking, WhatsApp/phone click logging, the Google Ads upload file (its own check), and the login/session endpoints themselves.
  */
 const PUBLIC_RULES: Array<{ method: string, test: (path: string) => boolean }> = [
   { method: 'GET', test: p => p === '/api/blog' || p.startsWith('/api/blog/') },
@@ -12,6 +12,9 @@ const PUBLIC_RULES: Array<{ method: string, test: (path: string) => boolean }> =
   { method: 'POST', test: p => p === '/api/contact' },
   { method: 'POST', test: p => p === '/api/book-appointment' },
   { method: 'POST', test: p => p === '/api/analytics/track' },
+  // WhatsApp and phone clicks; the Google Ads upload file checks its own access (dashboard session or HTTP Basic).
+  { method: 'POST', test: p => p === '/api/contact-click' },
+  { method: 'GET', test: p => p === '/api/ads/offline-conversions.csv' },
   { method: 'POST', test: p => p === '/api/auth/login' },
   { method: 'POST', test: p => p === '/api/auth/logout' },
   { method: 'GET', test: p => p === '/api/auth/session' }

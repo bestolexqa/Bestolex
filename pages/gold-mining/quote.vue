@@ -18,7 +18,7 @@
         <p class="m-0 text-base leading-[1.8] text-[#333434] dark:text-gray-300">{{ isAr ? 'نرد عليك خلال ساعات العمل بتوقيت الدوحة (GMT+3)، ونرسل عرض السعر خلال 3 أيام عمل.' : 'We reply during Doha business hours (GMT+3), and we send the quotation within 3 working days.' }}</p>
         <p v-if="sent.channel === 'whatsapp'" class="m-0 text-[15px] leading-[1.7] text-[#444545] dark:text-gray-300">
           {{ isAr ? 'حفظنا الطلب وفتحنا واتساب برسالة الطلب نفسها. إن لم يُفتح واتساب:' : 'We saved the request and opened WhatsApp with the same message. If WhatsApp did not open:' }}
-          <a :href="sent.wa" target="_blank" rel="noopener" data-wa="quote" class="gm-link">{{ isAr ? 'افتح واتساب' : 'Open WhatsApp' }}</a>
+          <a :href="sent.wa" target="_blank" rel="noopener" data-wa="quote" data-no-click-log class="gm-link">{{ isAr ? 'افتح واتساب' : 'Open WhatsApp' }}</a>
         </p>
         <NuxtLink :to="localePath('/gold-mining')" class="gm-link self-start">{{ isAr ? 'العودة إلى تعدين الذهب' : 'Back to gold mining' }}</NuxtLink>
       </div>

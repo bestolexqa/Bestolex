@@ -2,7 +2,7 @@ import { useServerSupabase } from '~~/server/utils/supabase'
 import { isMailConfigured, leadRecipients, sendLeadMail } from '~~/server/utils/leadMailer'
 import { leadMailHtml, type LeadMailRow } from '~~/server/utils/leadMailHtml'
 import { REQUEST_TYPES, REQUEST_ID_RE, requestNumber, requestTypeLabel } from '~~/utils/leads'
-import { ATTRIBUTION_KEYS } from '~~/utils/attribution'
+import { cleanAttribution } from '~~/server/utils/leadAttribution'
 
 // Receives the product quote form and the contact form.
 // Required: a name, plus a phone number or an email (item 21: fewer required fields).
@@ -15,18 +15,6 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 // Channels: "form" (a form sent from the page), "email" ("send the request" on /quote and /gold-mining/quote),
 // "whatsapp" (the same two pages save the request, then open WhatsApp with the same request number).
 const CHANNELS = ['form', 'email', 'whatsapp'] as const
-const ATTR_EXTRA = ['landing_page', 'referrer', 'first_seen', 'returning', 'visit_landing_page', 'submit_page'] as const
-
-// Only known keys, short strings: the browser sends this, so it is never trusted further.
-function cleanAttribution (raw: unknown): Record<string, string> {
-  const out: Record<string, string> = {}
-  if (!raw || typeof raw !== 'object') return out
-  for (const k of [...ATTRIBUTION_KEYS, ...ATTR_EXTRA]) {
-    const v = clip((raw as Record<string, unknown>)[k], 500)
-    if (v) out[k] = v
-  }
-  return out
-}
 
 // "google / cpc / mining-ar" or "Google Ads (gclid)" or the referring site, for the sales mail.
 function sourceLabel (a: Record<string, string>): string {

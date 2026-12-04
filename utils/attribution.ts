@@ -28,7 +28,8 @@ const read = (store: Storage, key: string): Attribution | null => {
 const write = (store: Storage, key: string, v: unknown) => {
   try { store.setItem(key, JSON.stringify(v)) } catch { /* private mode or full storage */ }
 }
-const marketingAllowed = () => {
+// True when the visitor accepted marketing cookies (also stored with a contact click).
+export const marketingAllowed = () => {
   try { return !!JSON.parse(localStorage.getItem('bestolex_cookie_consent') || 'null')?.marketing } catch { return false }
 }
 
