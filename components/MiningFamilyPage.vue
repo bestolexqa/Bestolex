@@ -27,6 +27,8 @@
             <span :lang="isAr ? 'en' : 'ar'" class="text-[17px] text-[#5E5F5F] dark:text-gray-400">{{ isAr ? product.name.en : product.name.ar }}</span>
           </div>
           <p class="m-0 text-[17px] md:text-[18px] leading-[1.8] text-[#333434] dark:text-gray-300">{{ intro }}</p>
+          <!-- Optional family note (wet pan mills: gravity recovery and the mercury policy approved by the owner, 4 Dec 2026) -->
+          <p v-if="note" class="m-0 text-[16px] leading-[1.8] text-[#333434] dark:text-gray-300 border-s-4 border-[#E99E05] ps-4">{{ note }}</p>
           <div class="flex flex-wrap gap-y-3.5 border-y border-[#E1E3E3] dark:border-gray-700 py-4">
             <div v-for="(st, k) in heroStats" :key="k" class="flex flex-col gap-0.5 px-[18px] first:ps-0" :class="k ? 'border-s border-[#E1E3E3] dark:border-gray-700' : ''">
               <span class="font-display font-bold text-[22px] md:text-[26px] leading-tight"><bdi>{{ st.value }}</bdi></span>
@@ -52,7 +54,7 @@
           </div>
           <div v-if="images.length > 1" class="flex gap-2">
             <button v-for="(im, i) in images" :key="im" type="button" class="w-16 h-16 rounded-lg bg-[#EEF0F0] overflow-hidden border-2" :class="i === shot ? 'border-[#191919] dark:border-[#E99E05]' : 'border-transparent'" :aria-label="(isAr ? 'الصورة ' : 'Image ') + (i + 1)" @click="shot = i">
-              <img :src="im" alt="" loading="lazy" decoding="async" class="w-full h-full object-contain mix-blend-multiply">
+              <img :src="im" :alt="`${t(product.name)} – ${isAr ? 'الصورة' : 'image'} ${i + 1} ${isAr ? 'من' : 'of'} ${images.length}`" loading="lazy" decoding="async" class="w-full h-full object-contain mix-blend-multiply">
             </button>
           </div>
           <figcaption class="text-sm text-[#5E5F5F] dark:text-gray-400">{{ isAr ? `الصورة من كتالوج ${ctx.stage.code}، الإصدار ${ctx.stage.edition}` : `Image from catalogue ${ctx.stage.code}, edition ${ctx.stage.edition}` }}</figcaption>
@@ -178,7 +180,8 @@
     <!-- Phones: quote and WhatsApp bar; it becomes «review the request» once the cart has models -->
     <MiningMobileBar :wa-href="waQuote" anchor="#quick-quote" :locale="locale" />
 
-    <MiningQuickForm :product="product" :stage-code="ctx.stage.code || ''" :series-code="familyCode" :locale="locale" />
+    <!-- Server-rendered at once, but its code loads and runs only when it scrolls into view (blocking time) -->
+    <LazyMiningQuickForm hydrate-on-visible :product="product" :stage-code="ctx.stage.code || ''" :series-code="familyCode" :locale="locale" />
 
     <!-- How to choose, features, FAQ, related families -->
     <section class="bg-white dark:bg-gray-900">
@@ -244,6 +247,7 @@ const t = (v) => (v && typeof v === 'object' ? (v[props.locale] || v.ar || '') :
 const plain = (s) => String(s || '').replace(/[⁦-⁩⁠]/g, '')
 
 const intro = computed(() => t(props.product.description).split('\n')[0])
+const note = computed(() => (props.product.note ? t(props.product.note) : ''))
 const images = computed(() => (props.product.images?.length ? props.product.images : [props.product.image]).filter(Boolean))
 const shot = ref(0)
 // The first product photo is the largest element on phones: fetch it with the HTML (batch 2, LCP).

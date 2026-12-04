@@ -39,7 +39,9 @@ export default defineEventHandler(async (event) => {
   lines.push('')
   for (const c of productCategories as any[]) {
     const desc = clean(c.seo?.description?.en || c.description?.en || '')
-    lines.push(`- [${c.title?.en}](${SITE_URL}/en/products/category/${c.id}): ${desc}`)
+    // The old gold-mining category URL redirects to /gold-mining, so link the section page itself.
+    const url = c.id === 'gold-mining' ? `${SITE_URL}/en/gold-mining` : `${SITE_URL}/en/products/category/${c.id}`
+    lines.push(`- [${c.title?.en}](${url}): ${desc}`)
   }
   lines.push('')
 

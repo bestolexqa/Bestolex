@@ -88,7 +88,7 @@ export const STAGES: Stage[] = [
     id: 'crushing-grinding-screening', n: 3, kind: 'line', code: 'BXC-04', edition: '6', sub: 'crushing-grinding-screening',
     title: L('التكسير والطحن والغربلة', 'Crushing, Grinding & Screening'),
     short: L('الكسارات والطواحين والمصنّفات والمغذيات والغرابيل والسيور وقطع التآكل.', 'Crushers, mills, classifiers, feeders, screens, conveyors and wear parts.'),
-    lead: L('الكسارات والطواحين والمصنّفات والمغذيات والغرابيل والسيور، وفواصل الحديد الشارد وقطع التآكل، لتحويل الخام إلى لب جاهز للتركيز أو المعالجة.',
+    lead: L('الكسارات والطواحين (الطواحين الكروية «البول ميل» والطواحين الرطبة الدائرية) والمصنّفات والمغذيات والغرابيل والسيور، وفواصل الحديد الشارد وقطع التآكل، لتحويل الخام إلى لب جاهز للتركيز أو المعالجة.',
       'Crushers, mills, classifiers, feeders, screens and conveyors, tramp-iron separators and wear parts, to turn ore into a slurry ready for concentration or processing.'),
     ...coverCounts('BXC-04'),
     image: '/gold-mining/stages/crushing-grinding-screening-photo.webp', cover: '/gold-mining/covers/bxc-04.webp',
@@ -130,7 +130,7 @@ export const STAGES: Stage[] = [
     id: 'washing-gold-concentration', n: 4, kind: 'line', code: 'BXC-05', edition: '4', sub: 'washing-gold-concentration',
     title: L('الغسيل وتركيز الذهب', 'Washing & Gold Concentration'),
     short: L('غسالات الخام وأجهزة الجيج والمركّزات الطاردة المركزية والمجاري الحلزونية والطاولات الهزّازة والكراكات.', 'Ore washers, jigs, centrifugal concentrators, spirals, shaking tables and dredgers.'),
-    lead: L('غسالات الخام وأجهزة الجيج والمركّزات الطاردة المركزية والمجاري الحلزونية والطاولات الهزّازة والكراكات، لفصل الذهب الحر وتركيزه.',
+    lead: L('غسالات الخام وأجهزة الجيج والمركّزات الطاردة المركزية (السنتر فيوج) والمجاري الحلزونية والطاولات الهزّازة (الهزاز) والكراكات، لفصل الذهب الحر وتركيزه.',
       'Ore washers, jigs, centrifugal concentrators, spirals, shaking tables and dredgers, to recover and concentrate free gold.'),
     ...coverCounts('BXC-05'),
     image: '/gold-mining/stages/washing-gold-concentration-photo.webp', cover: '/gold-mining/covers/bxc-05.webp',
@@ -145,7 +145,7 @@ export const STAGES: Stage[] = [
     ],
     how: [
       { title: L('نوع الرواسب', 'Deposit type'), text: L('الرواسب الطينية تحتاج غسالة أسطوانية أو غسالة طين أولاً، والرمل النظيف يذهب مباشرة إلى الغربلة والتركيز.', 'Clay-bound deposits need a scrubber or log washer first; clean sand goes straight to screening and concentration.') },
-      { title: L('حجم الذهب', 'Gold particle size'), text: L('الذهب الخشن والرقائقي للجيج ومجاري الغسيل، والناعم للمركّزات الطاردة والطاولات الهزّازة.', 'Coarse and flaky gold suits jigs and sluices; fine gold suits centrifugal concentrators and shaking tables.') },
+      { title: L('حجم الذهب', 'Gold particle size'), text: L('الذهب الخشن والرقائقي للجيج ومجاري الغسيل، والناعم للمركّزات الطاردة (السنتر فيوج) والطاولات الهزّازة (الهزاز).', 'Coarse and flaky gold suits jigs and sluices; fine gold suits centrifugal concentrators and shaking tables.') },
       { title: L('الطاقة المطلوبة', 'Capacity'), text: L('قارنها بعمود الطاقة في الجدول، واختر كل معدة في الخط بالطاقة نفسها.', 'Compare it with the capacity column, and size every machine in the line to the same throughput.') },
       { title: L('الماء في الموقع', 'Water on site'), text: L('حيث الماء قليل اختر أجهزة جيج JT الموفرة والمركّزات الحلزونية التي لا تحتاج كهرباء.', 'Where water is scarce, choose water-saving JT jigs and spirals that need no power.') }
     ]
