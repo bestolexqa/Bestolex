@@ -232,7 +232,7 @@ const TEXT = {
     hours: 'الأحد إلى الخميس والسبت، من 7:00 إلى 18:00 بتوقيت الدوحة (GMT+3)',
     // Gold-mining pages (mining-campaign request, 3 Dec 2026): the owner's positioning line (4 Dec 2026) and how
     // the equipment is delivered, instead of the Qatar-only SAB TECH text.
-    aboutMining: 'شريككم المتكامل لحلول تعدين الذهب في الشرق الأوسط وأفريقيا. نورّد المعدات من مصانع شركائنا إلى ميناء العميل أو موقع المشروع وفق قواعد Incoterms 2020، ونحن الوكيل الحصري لمنتجات ساب تك في قطر.',
+    aboutMining: 'شريككم المتكامل لحلول تعدين الذهب في الشرق الأوسط وأفريقيا. نورّد المعدات من مصانع شركائنا إلى ميناء العميل أو موقع المشروع، ونحن الوكيل الحصري لمنتجات ساب تك في قطر.',
     follow: 'تابعنا',
     privacy: 'سياسة الخصوصية',
     terms: 'شروط الاستخدام',
@@ -249,7 +249,7 @@ const TEXT = {
     address: 'Al Muntazah, Zone 24, Street 830, Building 16, Floor 7, Office 714, Doha, Qatar',
     whatsapp: 'WhatsApp',
     hours: 'Sun–Thu & Sat, 7:00 – 18:00 Doha time (GMT+3)',
-    aboutMining: 'Your integrated gold mining solutions partner in the Middle East & Africa. Equipment is supplied from our partner factories to the buyer\'s port or project site under Incoterms 2020, and we are the exclusive SAB TECH agent in Qatar.',
+    aboutMining: 'Your integrated gold mining solutions partner in the Middle East & Africa. Equipment is supplied from our partner factories to the buyer\'s port or project site, and we are the exclusive SAB TECH agent in Qatar.',
     follow: 'Follow Us',
     privacy: 'Privacy Policy',
     terms: 'Terms of Use',

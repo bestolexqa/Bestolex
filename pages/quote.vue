@@ -147,9 +147,7 @@
           <button type="submit" class="min-h-[52px] rounded-[10px] border border-[#191919] dark:border-gray-300 text-[17px] font-bold disabled:opacity-60" :disabled="busy">{{ busy ? (isAr ? 'جارٍ الإرسال…' : 'Sending…') : (isAr ? 'أرسل الطلب' : 'Send the request') }}</button>
           <p v-if="error" class="m-0 text-[15px] text-[#B42318]" role="alert">{{ error }}</p>
           <MiningPaymentNotice />
-          <p class="m-0 text-sm leading-[1.7] text-[#444545] dark:text-gray-300">{{ isAr ? 'نراجع الطلب ونرسل لك عرض السعر والتفاصيل الفنية. وتلتزم بيستوليكس بالأنظمة المعمول بها في التجارة الدولية وضوابط التصدير والاستيراد، فبعض المنتجات والمواد تخضع لمراجعة الامتثال والتراخيص اللازمة حسب نوع المنتج وبلد الوجهة والمستخدم النهائي والغرض، قبل تأكيد الطلب.' : 'We review the request and send you the quotation and technical details. Bestolex complies with applicable international trade, export and import regulations: some products and materials are subject to compliance checks and licensing based on the product, destination, end user and intended use before an order is confirmed.' }}</p>
-          <!-- Mercury policy, approved by the owner on 4 Dec 2026 -->
-          <p class="m-0 text-sm leading-[1.7] text-[#444545] dark:text-gray-300">{{ isAr ? 'لا نورّد أي طلب يذكر الزئبق أو الملغمة، ونوصي بالاستخلاص بالجاذبية (الطرد المركزي والطاولة الهزازة).' : 'We do not supply any request that mentions mercury or amalgamation; we recommend gravity recovery (centrifugal concentrators and shaking tables).' }}</p>
+          <p class="m-0 text-sm leading-[1.7] text-[#444545] dark:text-gray-300">{{ isAr ? 'نراجع الطلب ونرسل لك عرض السعر والتفاصيل الفنية.' : 'We review the request and send you the quotation and technical details.' }}</p>
         </form>
       </template>
     </div>

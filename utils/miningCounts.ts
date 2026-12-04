@@ -36,8 +36,9 @@ const total = (list: MiningCatalogue[]): Totals => list.reduce(
 
 export const MINING_CHAIN = MINING_CATALOGUES.filter(c => c.chain)
 
-// all: every gold-mining catalogue (12 / 177 / 3,206 on 4 Dec 2026), used rounded ("more than 3,000 models").
-// chain: the nine downloadable catalogues (9 / 158 / 2,899), used exactly on /about and in llms.txt.
+// all: every gold-mining catalogue (12 / 177 / 3,206 on 4 Dec 2026). Every page uses it, worded as the owner set it
+// on 4 Dec 2026 12:20: "more than 3,000 products from 12 catalogues". chain: the nine downloadable catalogues
+// (9 / 158 / 2,899), kept for reference only; no page prints it.
 export const MINING_TOTALS = { all: total(MINING_CATALOGUES), chain: total(MINING_CHAIN) }
 
 /** The largest round thousand below n, for "more than 3,000" (never "more than" an exact count). */
