@@ -209,7 +209,7 @@ const desc = computed(() => {
 })
 useSeoMeta({
   title, description: desc, ogTitle: title, ogDescription: desc, ogType: 'website', twitterCard: 'summary_large_image',
-  ogImage: () => (stage.value.cover ? `${SITE}${stage.value.cover}` : `${SITE}/gold-mining/hero.webp`),
+  ogImage: () => (stage.value.cover ? `${SITE}${stage.value.cover}` : `${SITE}/gold-mining/og.jpg`),
   // A stage with no family pages yet stays out of the index until its pages are published.
   robots: () => (stage.value.cards.length ? 'index, follow' : 'noindex, follow')
 })

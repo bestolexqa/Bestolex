@@ -689,6 +689,7 @@ const submitQuote = async () => {
         categoryTitle: catTitle,
         productUrl: typeof window !== 'undefined' ? window.location.href : '',
         website: hp.value,
+        formName: 'product_quote',
         isQuoteRequest: true
       }
     })

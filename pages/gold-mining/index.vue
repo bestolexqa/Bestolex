@@ -55,10 +55,11 @@
             </form>
           </div>
         </div>
-        <!-- Owner's 16:9 open-pit mine scene (4 Dec 2026, logo-free version): shown whole, edges faded into the section; mb-16 keeps it above the 64px cut -->
-        <div class="relative flex-[1_1_560px] aspect-video md:aspect-auto md:min-h-[440px] mb-16">
-          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="900" :alt="isAr ? 'منجم ذهب مكشوف: حفارة تحمّل الخام، وشاحنات تعدين، وكسارة فكية وسيور ناقلة وطاحونة كرات، وطاولة غسيل، وخزانات معالجة، وسبائك ذهب' : 'Open-pit gold mine: an excavator loading ore, haul trucks, a jaw crusher, conveyors and a ball mill, a washing table, process tanks and gold bars'"
-            class="absolute inset-0 w-full h-full object-contain gm-fade" fetchpriority="high">
+        <!-- Hero (owner chose A, 4 Dec 2026): eight real catalogue photos cut out and lined up in two rows on a
+             transparent 4:3 picture, so the section's own background shows behind them; mb-16 keeps it above the 64px cut -->
+        <div class="relative flex-[1_1_560px] aspect-[4/3] md:aspect-auto md:min-h-[440px] mb-16">
+          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="1200" :alt="isAr ? 'آلات من خط إنتاج الذهب: حفارة استكشاف، ومجارٍ حلزونية، ومركّز طارد مركزي، ومحطة غسيل متنقلة، وكسارة فكية، وطاحونة رطبة، وطاحونة كروية، وفرن صهر بالحث' : 'Machines from the gold production line: an exploration drill rig, spiral concentrators, a centrifugal concentrator, a mobile washing plant, a jaw crusher, a wet pan mill, a ball mill and an induction melting furnace'"
+            class="absolute inset-0 w-full h-full object-contain" fetchpriority="high">
         </div>
       </div>
     </section>
@@ -261,7 +262,7 @@ const title = computed(() => isAr.value ? 'معدات تعدين الذهب من
 const desc = computed(() => isAr.value
   ? 'معدات تعدين الذهب لكل مرحلة: التنقيب والحفر، والتكسير والطحن، والغسيل والتركيز، والمعالجة والصهر، مع المختبر والمضخات والسلامة. التوريد للشرق الأوسط وأفريقيا.'
   : 'Gold mining equipment for every stage, from exploration and drilling to crushing, gold concentration, processing and smelting. Supply to the Middle East and Africa.')
-useSeoMeta({ title, description: desc, ogTitle: title, ogDescription: desc, ogImage: `${SITE}/gold-mining/hero.webp`, ogType: 'website', twitterCard: 'summary_large_image' })
+useSeoMeta({ title, description: desc, ogTitle: title, ogDescription: desc, ogImage: `${SITE}/gold-mining/og.jpg`, ogType: 'website', twitterCard: 'summary_large_image' })
 useHead(() => ({
   // The hero is the largest element on phones: fetch it with the HTML (batch 2, LCP).
   link: [{ rel: 'preload', as: 'image', href: '/gold-mining/hero.webp', imagesrcset: goldSrcset('/gold-mining/hero.webp'), imagesizes: '(min-width: 768px) 50vw, 100vw', fetchpriority: 'high', key: 'hero-preload' }],

@@ -6,7 +6,7 @@ const PRESETS: { match: RegExp, widths: number[], full: number }[] = [
   // Support and category images: the owner's 4:3 set of 3 Dec 2026, 1280x960 + 800 + 480.
   { match: /^\/gold-mining\/support\/[^/]+\.webp$/, widths: [480, 800], full: 1280 },
   { match: /^\/gold-mining\/covers\/[^/]+\.webp$/, widths: [800, 1200], full: 1588 },
-  // Hub hero: the owner's 16:9 composite of 4 Dec 2026, 1600x900 + 1200 + 800.
+  // Hub hero: transparent 4:3 product line-up (4 Dec 2026), 1600x1200 + 1200 + 800.
   { match: /^\/gold-mining\/hero\.webp$/, widths: [800, 1200], full: 1600 }
 ]
 
