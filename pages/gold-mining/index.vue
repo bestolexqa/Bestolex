@@ -55,9 +55,11 @@
             </form>
           </div>
         </div>
-        <div class="relative flex-[1_1_560px] min-h-[300px] md:min-h-[440px]">
-          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" :alt="isAr ? 'معدات الغسيل وتركيز الذهب من غلاف كتالوج BXC-05: مجاري حلزونية وأجهزة جيج ومركّز طارد مركزي' : 'Washing and gold concentration equipment from the BXC-05 catalogue cover: spirals, jigs and a centrifugal concentrator'"
-            class="absolute inset-0 w-full h-full object-cover gm-mask" style="object-position: 50% 78%" fetchpriority="high">
+        <!-- Hero (owner's picture, 4 Dec 2026 06:05): its edges fade into the section in the file itself (alpha),
+             with a strip of background added at each side so no machine is faded; mb-16 keeps it above the 64px cut -->
+        <div class="relative flex-[1_1_560px] aspect-[1855/941] md:aspect-auto md:min-h-[440px] mb-16">
+          <img src="/gold-mining/hero.webp" :srcset="goldSrcset('/gold-mining/hero.webp')" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="812" :alt="isAr ? 'معدات معالجة خام الذهب: مجارٍ حلزونية، وغربال أسطواني على منصته، وطاحونة كروية، وغربال اهتزازي، ووحدة معالجة بخزان ومضخة' : 'Gold ore processing equipment: spiral concentrators, a trommel screen on its platform, a ball mill, a vibrating screen and a tank-and-pump processing unit'"
+            class="absolute inset-0 w-full h-full object-contain" fetchpriority="high">
         </div>
       </div>
     </section>
@@ -260,7 +262,7 @@ const title = computed(() => isAr.value ? 'معدات تعدين الذهب من
 const desc = computed(() => isAr.value
   ? 'معدات تعدين الذهب لكل مرحلة: التنقيب والحفر، والتكسير والطحن، والغسيل والتركيز، والمعالجة والصهر، مع المختبر والمضخات والسلامة. التوريد للشرق الأوسط وأفريقيا.'
   : 'Gold mining equipment for every stage, from exploration and drilling to crushing, gold concentration, processing and smelting. Supply to the Middle East and Africa.')
-useSeoMeta({ title, description: desc, ogTitle: title, ogDescription: desc, ogImage: `${SITE}/gold-mining/hero.webp`, ogType: 'website', twitterCard: 'summary_large_image' })
+useSeoMeta({ title, description: desc, ogTitle: title, ogDescription: desc, ogImage: `${SITE}/gold-mining/og.jpg`, ogType: 'website', twitterCard: 'summary_large_image' })
 useHead(() => ({
   // The hero is the largest element on phones: fetch it with the HTML (batch 2, LCP).
   link: [{ rel: 'preload', as: 'image', href: '/gold-mining/hero.webp', imagesrcset: goldSrcset('/gold-mining/hero.webp'), imagesizes: '(min-width: 768px) 50vw, 100vw', fetchpriority: 'high', key: 'hero-preload' }],
