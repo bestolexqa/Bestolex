@@ -71,3 +71,24 @@ export function getAttribution (): Attribution & { submit_page?: string } {
   if (!a.returning && ATTRIBUTION_KEYS.some(k => a[k]) && marketingAllowed()) write(localStorage, LOCAL_KEY, a)
   return { ...a, submit_page: (window.location.pathname + window.location.search).slice(0, 500) }
 }
+
+// A short tag for the reference line of a ready-made WhatsApp message, so sales can tell an ad
+// click from a search or social visit without seeing any identifier: AD (Google Ads click id or a
+// paid UTM medium), the UTM source (e.g. FACEBOOK), SEARCH (a search-engine referrer), AI (an
+// AI assistant referrer) or WEB. A UTM campaign, when there is one, follows the tag.
+const SEARCH_RE = /(^|\.)(google|bing|yahoo|duckduckgo|yandex|baidu)\./
+const AI_RE = /(chatgpt\.com|openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com)/
+export function sourceTag (): string {
+  if (typeof window === 'undefined') return 'WEB'
+  const a = read(sessionStorage, SESSION_KEY) || {}
+  const clean = (s?: string) => String(s || '').replace(/[^\w-]/g, '').slice(0, 24)
+  let tag = 'WEB'
+  if (a.gclid || a.gbraid || a.wbraid || /^(cpc|ppc|paid|paidsearch|display)$/i.test(a.utm_medium || '')) tag = 'AD'
+  else if (a.utm_source) tag = clean(a.utm_source).toUpperCase() || 'WEB'
+  else if (AI_RE.test(a.referrer || '')) tag = 'AI'
+  else {
+    try { if (a.referrer && SEARCH_RE.test(new URL(a.referrer).hostname)) tag = 'SEARCH' } catch { /* bad referrer */ }
+  }
+  const camp = clean(a.utm_campaign)
+  return camp ? `${tag}/${camp}` : tag
+}

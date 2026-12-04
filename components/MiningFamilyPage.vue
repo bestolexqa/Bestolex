@@ -33,6 +33,13 @@
               <span class="text-[13px] md:text-sm text-[#5E5F5F] dark:text-gray-400">{{ st.label }}</span>
             </div>
           </div>
+          <!-- Trust points for the buyer abroad (mining-campaign request list, 3 Dec 2026) -->
+          <ul class="list-none m-0 p-0 flex flex-col gap-2">
+            <li v-for="(tp, k) in trustPoints" :key="k" class="flex items-center gap-2.5 text-[15px] md:text-base text-[#333434] dark:text-gray-300">
+              <svg aria-hidden="true" class="w-5 h-5 flex-none text-[#E99E05]" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.58l7.3-7.3a1 1 0 0 1 1.4 0Z" clip-rule="evenodd" /></svg>
+              <span>{{ tp }}</span>
+            </li>
+          </ul>
           <div class="flex flex-wrap gap-3">
             <a href="#models" class="gm-btn-gold">{{ isAr ? 'اطلب عرض سعر' : 'Request a quote' }}</a>
             <a v-if="ctx.stage.catalogue" :href="ctx.stage.catalogue" download :data-catalogue="ctx.stage.code" class="gm-btn-line">{{ isAr ? 'تنزيل الكتالوج (PDF)' : 'Download the catalogue (PDF)' }}</a>
@@ -168,12 +175,8 @@
       </div>
     </section>
 
-    <!-- Mobile: sticky review bar -->
-    <div v-if="cart.count.value" class="md:hidden sticky bottom-0 z-30 bg-white dark:bg-gray-900 border-t border-[#E1E3E3] dark:border-gray-700 px-4 pt-3 pb-4">
-      <NuxtLink :to="localePath('/quote')" class="flex items-center justify-center min-h-[52px] rounded-[10px] bg-[#E99E05] text-[#191919] text-[17px] font-extrabold">
-        {{ isAr ? `مراجعة الطلب (${cart.count.value})` : `Review the request (${cart.count.value})` }}
-      </NuxtLink>
-    </div>
+    <!-- Phones: quote and WhatsApp bar; it becomes «review the request» once the cart has models -->
+    <MiningMobileBar :wa-href="waQuote" anchor="#quick-quote" :locale="locale" />
 
     <MiningQuickForm :product="product" :stage-code="ctx.stage.code || ''" :series-code="familyCode" :locale="locale" />
 
@@ -221,7 +224,9 @@
 </template>
 
 <script setup>
-import { whatsappLink } from '~/utils/leads'
+import { whatsappLink, miningWaText } from '~/utils/leads'
+import { sourceTag } from '~/utils/attribution'
+import { SITE_URL } from '~/utils/seo'
 import { rowId } from '~/utils/miningUi'
 
 const props = defineProps({
@@ -233,13 +238,7 @@ const props = defineProps({
 
 const localePath = useLocalePath()
 const cart = useQuoteCart()
-// The mobile review bar sits at the bottom; lift the floating WhatsApp, back-to-top and cookie buttons above it.
-if (import.meta.client) {
-  const setBar = (on) => document.documentElement.classList.toggle('bx-has-bar', !!on)
-  watch(() => cart.count.value, n => setBar(n > 0))
-  onMounted(() => setBar(cart.count.value > 0))
-  onBeforeUnmount(() => setBar(false))
-}
+const route = useRoute()
 const isAr = computed(() => props.locale === 'ar')
 const t = (v) => (v && typeof v === 'object' ? (v[props.locale] || v.ar || '') : (v || ''))
 const plain = (s) => String(s || '').replace(/[⁦-⁩⁠]/g, '')
@@ -334,7 +333,19 @@ const toggle = (r) => cart.toggle({
 })
 
 const waCatalogue = computed(() => whatsappLink(isAr.value ? `السلام عليكم، أرجو إرسال كتالوج ${props.ctx.stage.code}.` : `Hello, please send me catalogue ${props.ctx.stage.code}.`))
-const waAsk = computed(() => whatsappLink(isAr.value ? `السلام عليكم، لدي سؤال عن ${props.product.name.ar}.` : `Hello, I have a question about ${props.product.name.en}.`))
+// Ready-made WhatsApp messages: product, code, page link and a reference (code · source).
+// The source tag is read in the browser after hydration; the server renders «WEB».
+const src = ref('WEB')
+onMounted(() => { src.value = sourceTag() })
+const pageUrl = computed(() => `${SITE_URL}${route.path}`)
+const waRef = computed(() => `${familyCode.value || props.ctx.stage.code || props.product.id} · ${src.value}`)
+const waQuote = computed(() => whatsappLink(miningWaText({ ar: isAr.value, item: t(props.product.name), code: familyCode.value, url: pageUrl.value, ref: waRef.value })))
+const waAsk = computed(() => whatsappLink(isAr.value
+  ? `السلام عليكم، لدي سؤال عن ${props.product.name.ar}${familyCode.value ? ` (${familyCode.value})` : ''}.\n${pageUrl.value}\nالمرجع: ${waRef.value}`
+  : `Hello, I have a question about ${props.product.name.en}${familyCode.value ? ` (${familyCode.value})` : ''}.\n${pageUrl.value}\nRef: ${waRef.value}`))
+const trustPoints = computed(() => isAr.value
+  ? ['شركة مسجّلة في الدوحة، قطر', 'نورّد إلى أفريقيا والشرق الأوسط', 'نرد خلال ساعات العمل بتوقيت الدوحة (GMT+3)']
+  : ['A registered company in Doha, Qatar', 'We supply to Africa and the Middle East', 'We reply during Doha business hours (GMT+3)'])
 
 // Open the series of a model linked from the search (#m-…) on phones.
 onMounted(() => {

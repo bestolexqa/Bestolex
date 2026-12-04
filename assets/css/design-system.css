@@ -158,4 +158,14 @@ summary:focus-visible {
 .gm-card:hover .gm-frame { border-color: #191919; }
 
 /* Family pages: when the mobile "review the request" bar shows, the floating buttons move above it. */
-@media (max-width: 767px) { html.bx-has-bar .bx-float { transform: translateY(-84px); } }
+/* Gold-mining pages on phones: MiningMobileBar sits at the bottom, so the floating WhatsApp button
+   (a duplicate) is hidden, the other floating buttons sit above the bar, and the page gets room for it. */
+@media (max-width: 767px) {
+  html.bx-mbar-on body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  html.bx-mbar-on a.bx-float[data-wa="float"] { display: none; }
+  html.bx-mbar-on .bx-float { transform: translateY(-76px); }
+}
+.bx-mbar-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 14px;
+  border-radius: 10px; font-size: 16px; font-weight: 800; text-decoration: none; white-space: nowrap;
+}

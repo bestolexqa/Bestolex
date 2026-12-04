@@ -23,6 +23,16 @@ export function whatsappLink(text: string): string {
   return `https://wa.me/97451505014?text=${encodeURIComponent(text)}`
 }
 
+// Ready-made WhatsApp message for the gold-mining pages (mining-campaign request list, 3 Dec 2026):
+// what is asked for, two blank lines the buyer fills in (country and capacity), the page link, and
+// a short reference that tells sales which page and which source the chat came from.
+export function miningWaText (o: { ar: boolean, item: string, code?: string, url: string, ref: string }): string {
+  const what = o.code ? (o.ar ? `${o.item}، كود ${o.code}` : `${o.item}, code ${o.code}`) : o.item
+  return o.ar
+    ? `السلام عليكم، أريد عرض سعر لـ ${what}.\nالدولة: \nالطاقة المطلوبة: \n${o.url}\nالمرجع: ${o.ref}`
+    : `Hello, I would like a quote for ${what}.\nCountry: \nRequired capacity: \n${o.url}\nRef: ${o.ref}`
+}
+
 // Request number shown to the visitor, put in the mail subject and stored with the lead, so
 // sales, the database and the visitor refer to the same request (strategy 2027, 07).
 // Doha date + 6 random characters, e.g. BX-261202-K7Q2XM. The browser makes one for a WhatsApp
