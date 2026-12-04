@@ -3,8 +3,10 @@
     <div class="relative container mx-auto px-4 py-4 flex justify-between items-center">
       <!-- Logo -->
       <NuxtLink :to="localePath('/')" class="flex items-center gap-2 z-50 relative">
-        <NuxtImg src="/logo.png" alt="Bestolex Logo" class="h-10 md:h-12 object-contain dark:hidden" format="webp" loading="eager" />
-        <NuxtImg src="/logo-dark-transparent.png" alt="Bestolex Logo" class="h-10 md:h-12 object-contain hidden dark:block" format="webp" loading="eager" />
+        <!-- A 300 px file covers the 74-89 px slot on 2-3x screens (18 KB); the optimizer was sending
+             1536 px (29 KB). The dark logo is lazy: while it is hidden the browser does not fetch it. -->
+        <img src="/logo-header.webp" width="300" height="162" alt="Bestolex Logo" class="h-10 md:h-12 w-auto object-contain dark:hidden">
+        <img src="/logo-dark-header.webp" width="300" height="162" alt="Bestolex Logo" class="h-10 md:h-12 w-auto object-contain hidden dark:block" loading="lazy" decoding="async">
       </NuxtLink>
 
       <!-- Desktop Navigation -->
