@@ -1,6 +1,8 @@
 <template>
   <!-- Quick request on phones (family_quick_form): name, WhatsApp, country, capacity.
-       The family name and catalogue code are sent with it. Mining-campaign request list, 3 Dec 2026. -->
+       The family name and catalogue code are sent with it. Mining-campaign request list, 3 Dec 2026.
+       onsubmit="return false": a press on «أرسل الطلب» before hydration used to submit the page natively,
+       reloading it and losing what was typed; after hydration the Vue handler sends the request as before. -->
   <section id="quick-quote" class="md:hidden bg-white dark:bg-gray-900 scroll-mt-20" :aria-labelledby="`qq-title-${product.id}`">
     <div class="px-4 py-8 flex flex-col gap-4">
       <div v-if="sentRef" class="border border-[#E1E3E3] dark:border-gray-700 rounded-xl p-5 flex flex-col gap-2" role="status">
@@ -8,7 +10,7 @@
         <p class="m-0 text-[15px] leading-[1.7] text-[#333434] dark:text-gray-300">{{ isAr ? 'رقم الطلب:' : 'Request number:' }} <bdi class="font-display font-bold" data-ref>{{ sentRef }}</bdi></p>
         <p class="m-0 text-[15px] leading-[1.7] text-[#333434] dark:text-gray-300">{{ isAr ? 'نرد عليك عبر واتساب خلال ساعات العمل بتوقيت الدوحة (GMT+3)، ونرسل عرض السعر خلال 3 أيام عمل.' : 'We reply on WhatsApp during Doha business hours (GMT+3), and we send the quotation within 3 working days.' }}</p>
       </div>
-      <form v-else class="border border-[#E1E3E3] dark:border-gray-700 rounded-xl p-5 flex flex-col gap-4" novalidate @submit.prevent="send" @focusin="formStart">
+      <form v-else class="border border-[#E1E3E3] dark:border-gray-700 rounded-xl p-5 flex flex-col gap-4" novalidate onsubmit="return false" @submit.prevent="send" @focusin="formStart">
         <div class="hidden" aria-hidden="true"><label>Website <input v-model="hp" type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
         <div class="flex flex-col gap-1">
           <h2 :id="`qq-title-${product.id}`" class="m-0 font-display font-bold text-[21px]">{{ isAr ? 'طلب عرض سعر سريع' : 'Quick quote request' }}</h2>
@@ -68,6 +70,22 @@ const id = (k) => `qq-${props.product.id}-${k}`
 const L = (ar, en) => (isAr.value ? ar : en)
 
 const f = reactive({ name: '', country: '', other: '', phone: '', capacity: '' })
+
+// The form is hydrated only once it scrolls into view (MiningFamilyPage: hydrate-on-visible), and its code
+// arrives a moment later. A visitor who typed in that moment lost the values: hydration wrote the empty
+// state back into the fields (ads-project test, 4 Dec 2026). Setup runs just before that, with the
+// server-rendered fields still on the page, so whatever is already typed there becomes the starting state.
+// This runs before the country watcher below exists, so a country picked early does not rewrite the phone.
+let typedEarly = false
+if (import.meta.client) {
+  for (const k of ['name', 'country', 'phone', 'capacity']) {
+    const v = document.getElementById(id(k))?.value || ''
+    if (!v) continue
+    f[k] = k === 'phone' || k === 'country' ? v : v.trim()
+    typedEarly = true
+  }
+}
+
 watch(() => f.country, (to, from) => { f.phone = nextPhone(f.phone, from || '', to || '') })
 const err = reactive({})
 const hp = ref('')
@@ -79,8 +97,10 @@ let started = false
 const formStart = () => {
   if (started) return
   started = true
-  trackEvent('quote_form_start', { form_name: 'family_quick_form' })
+  trackEvent('quote_form_start', { form_name: 'family_quick_form', section: 'gold_mining' })
 }
+// A visitor who started before hydration focused the form before the listener existed.
+if (typedEarly) onMounted(formStart)
 
 function validate () {
   for (const k of Object.keys(err)) delete err[k]
