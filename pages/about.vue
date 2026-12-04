@@ -588,8 +588,8 @@ const glanceStats = [
   { n: '2,750 kVA', ar: 'مولدات حتى', en: 'generator sets up to' }
 ]
 
+// Staff unit beside the CEO. "Compliance & export control" removed on the owner's decision (4 Dec 2026 12:58).
 const orgStaff = [
-  { ar: 'الامتثال وضوابط التصدير', en: 'Compliance & export control' },
   { ar: 'التسويق والقنوات الرقمية', en: 'Marketing & digital channels' }
 ]
 
