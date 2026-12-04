@@ -185,7 +185,7 @@
 
     <!-- Shipping and support (owner's decision, 4 Dec 2026 12:20): no compliance text and no export terms on the
          site (Incoterms, payment shares, warranty months, offer validity); they stay internal and in each quotation.
-         The payment notice and the mercury line stay (owner's approvals of 4 Dec 2026). -->
+         Only the payment notice stays (it protects buyers from fraud). Mercury is not mentioned on the site (owner, 12:35). -->
     <section class="ct-gold text-white" aria-labelledby="gm-export">
       <div class="max-w-[1200px] mx-auto px-6 py-16 md:py-[88px] flex flex-wrap gap-10 md:gap-14 items-start">
         <div class="flex-[1_1_360px] flex flex-col gap-[18px]">

@@ -20716,8 +20716,8 @@
               "en": "A pan mill that grinds crushed ore with water to release free gold for gravity recovery. Ten models from 1100 to 1600.\nWe confirm the model from your site data, supply it with spare parts and consumables, and ship to projects in Qatar, the Middle East and Africa; installation, training and maintenance are available through our engineers and technicians."
             },
             "note": {
-              "ar": "بعد الطحن يُستخلص الذهب الحر بالجاذبية في المركّز الطارد المركزي (السنتر فيوج)، ثم يُنظَّف المركّز على الطاولة الهزّازة (الهزاز). لا نورّد أي طلب يذكر الزئبق أو الملغمة، ونوصي بالاستخلاص بالجاذبية (الطرد المركزي والطاولة الهزازة).",
-              "en": "After grinding, the free gold is recovered by gravity in a centrifugal concentrator, and the concentrate is cleaned on a shaking table. We do not supply any request that mentions mercury or amalgamation; we recommend gravity recovery (centrifugal concentrators and shaking tables)."
+              "ar": "بعد الطحن يُستخلص الذهب الحر بالجاذبية في المركّز الطارد المركزي (السنتر فيوج)، ثم يُنظَّف المركّز على الطاولة الهزّازة (الهزاز).",
+              "en": "After grinding, the free gold is recovered by gravity in a centrifugal concentrator, and the concentrate is cleaned on a shaking table."
             },
             "features": {
               "ar": [
@@ -20799,10 +20799,6 @@
                   "a": "حتى ⁦25⁩ مم في كل الموديلات، لذلك تأتي بعد كسارة فكية أو مطرقية. اختر المقاس حسب الطاقة المطلوبة: الموديلات الكبيرة ⁦1500⁩ و⁦1600⁩ بقدرة ⁦18.5⁠–⁠30⁩ كيلوواط."
                 },
                 {
-                  "q": "هل تورّدون معدات للاستخلاص بالزئبق؟",
-                  "a": "لا. لا نورّد أي طلب يذكر الزئبق أو الملغمة، ونوصي بالاستخلاص بالجاذبية (الطرد المركزي والطاولة الهزازة). ونقترح لك خط الطحن والتركيز المناسب لطاقة موقعك."
-                },
-                {
                   "q": "ما المطلوب لعرض السعر، ومتى يصل؟",
                   "a": "أرسل لنا الموديل أو كود ⁦BX⁩ من الجدول، والكمية، وبلد التسليم، وظروف الموقع إن وُجدت. نرد على طلبك خلال ساعات العمل بتوقيت الدوحة، ونرسل عرض السعر خلال ⁦3⁩ أيام عمل."
                 },
@@ -20815,10 +20811,6 @@
                 {
                   "q": "What ore size does a wet pan mill take?",
                   "a": "Up to 25 mm on every model, so it follows a jaw or hammer crusher. Choose the size by the throughput you need: the large 1500 and 1600 models have 18.5–30 kW."
-                },
-                {
-                  "q": "Do you supply equipment for mercury recovery?",
-                  "a": "No. We do not supply any request that mentions mercury or amalgamation; we recommend gravity recovery (centrifugal concentrators and shaking tables). We suggest the grinding and concentration line that fits your site's capacity."
                 },
                 {
                   "q": "What do you need for a quotation, and when will it arrive?",

@@ -148,8 +148,6 @@
           <p v-if="error" class="m-0 text-[15px] text-[#B42318]" role="alert">{{ error }}</p>
           <MiningPaymentNotice />
           <p class="m-0 text-sm leading-[1.7] text-[#444545] dark:text-gray-300">{{ isAr ? 'نراجع الطلب ونرسل لك عرض السعر والتفاصيل الفنية.' : 'We review the request and send you the quotation and technical details.' }}</p>
-          <!-- Mercury policy, approved by the owner on 4 Dec 2026 -->
-          <p class="m-0 text-sm leading-[1.7] text-[#444545] dark:text-gray-300">{{ isAr ? 'لا نورّد أي طلب يذكر الزئبق أو الملغمة، ونوصي بالاستخلاص بالجاذبية (الطرد المركزي والطاولة الهزازة).' : 'We do not supply any request that mentions mercury or amalgamation; we recommend gravity recovery (centrifugal concentrators and shaking tables).' }}</p>
         </form>
       </template>
     </div>

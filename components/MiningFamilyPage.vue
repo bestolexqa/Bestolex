@@ -27,7 +27,7 @@
             <span :lang="isAr ? 'en' : 'ar'" class="text-[17px] text-[#5E5F5F] dark:text-gray-400">{{ isAr ? product.name.en : product.name.ar }}</span>
           </div>
           <p class="m-0 text-[17px] md:text-[18px] leading-[1.8] text-[#333434] dark:text-gray-300">{{ intro }}</p>
-          <!-- Optional family note (wet pan mills: gravity recovery and the mercury policy approved by the owner, 4 Dec 2026) -->
+          <!-- Optional family note (wet pan mills: gravity recovery after grinding) -->
           <p v-if="note" class="m-0 text-[16px] leading-[1.8] text-[#333434] dark:text-gray-300 border-s-4 border-[#E99E05] ps-4">{{ note }}</p>
           <div class="flex flex-wrap gap-y-3.5 border-y border-[#E1E3E3] dark:border-gray-700 py-4">
             <div v-for="(st, k) in heroStats" :key="k" class="flex flex-col gap-0.5 px-[18px] first:ps-0" :class="k ? 'border-s border-[#E1E3E3] dark:border-gray-700' : ''">
