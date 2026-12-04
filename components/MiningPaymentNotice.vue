@@ -1,6 +1,6 @@
 <template>
   <!-- Payment warning for export buyers (mining campaign request, 3 Dec 2026): protects buyers and the company
-       from anyone using the company's name to ask for a transfer. Shown on /quote and in the hub's export section. -->
+       from anyone using the company's name to ask for a transfer. Shown on /gold-mining/quote and in the hub's shipping section. -->
   <div
     role="note"
     class="flex gap-3 rounded-[10px] border p-4 text-[15px] leading-[1.7]"

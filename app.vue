@@ -32,13 +32,13 @@ const siteGraph = JSON.stringify({
       contactPoint: [
         { '@type': 'ContactPoint', telephone: BUSINESS.phonePrimary, contactType: 'sales', areaServed: 'QA', availableLanguage: ['ar', 'en'] },
         { '@type': 'ContactPoint', telephone: BUSINESS.phoneSecondary, contactType: 'customer service', areaServed: 'QA', availableLanguage: ['ar', 'en'] },
-        // Export sales (gold mining and energy): the countries of the /quote form, Qatar excluded (covered above).
+        // Export sales (gold mining and energy): the countries of the /gold-mining/quote form, Qatar excluded (covered above).
         {
           '@type': 'ContactPoint',
           name: 'Export sales',
           telephone: BUSINESS.phonePrimary,
           contactType: 'sales',
-          url: `${SITE_URL}/en/quote`,
+          url: `${SITE_URL}/en/gold-mining/quote`,
           areaServed: LEAD_COUNTRIES.filter(c => c.id !== 'QA').map(c => c.id),
           availableLanguage: ['ar', 'en']
         }

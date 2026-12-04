@@ -10,7 +10,7 @@ const push = (data: Record<string, unknown>) => {
 }
 
 // One generate_lead per request accepted by /api/contact (form or e-mail send).
-// A WhatsApp send from /quote is counted once as quote_whatsapp_submit instead, so a request
+// A WhatsApp send from /quote or /gold-mining/quote is counted once as quote_whatsapp_submit instead, so a request
 // is never counted twice (mining-campaign request list, 3 Dec 2026).
 export function trackLead (params: { formName: string, requestType?: string, productId?: string, method?: string, section?: string, country?: string }) {
   push({

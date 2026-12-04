@@ -258,6 +258,8 @@ const TEXT = {
 }
 const t = computed(() => TEXT[locale.value] || TEXT.ar)
 const isMiningPage = useIsMiningPage()
+// Gold-mining pages send buyers to the mining request, the rest of the site to the Qatar request page.
+const quotePath = computed(() => (isMiningPage.value ? '/gold-mining/quote' : '/quote'))
 
 const companyLinks = computed(() => locale.value === 'ar'
   ? [
@@ -265,7 +267,7 @@ const companyLinks = computed(() => locale.value === 'ar'
       { to: '/services', label: 'الخدمات' },
       { to: '/blog', label: 'المدونة' },
       { to: '/training', label: 'التدريب' },
-      { to: '/quote', label: 'اطلب عرض سعر' },
+      { to: quotePath.value, label: 'اطلب عرض سعر' },
       { to: '/contact', label: 'تواصل معنا' }
     ]
   : [
@@ -273,7 +275,7 @@ const companyLinks = computed(() => locale.value === 'ar'
       { to: '/services', label: 'Services' },
       { to: '/blog', label: 'Blog' },
       { to: '/training', label: 'Training' },
-      { to: '/quote', label: 'Request a Quote' },
+      { to: quotePath.value, label: 'Request a Quote' },
       { to: '/contact', label: 'Contact' }
     ])
 

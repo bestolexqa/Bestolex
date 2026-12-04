@@ -1,5 +1,5 @@
-// Quote request ("طلب العرض"): models added from any family table, kept in the browser (localStorage) until
-// the request is sent by WhatsApp or e-mail from /quote. One request can mix gold mining and energy models.
+// Gold-mining quote request ("طلب العرض"): models added from the gold-mining family tables, kept in the browser
+// (localStorage) until the request is sent by WhatsApp or e-mail from /gold-mining/quote.
 type L = { ar: string, en: string }
 export type QuoteItem = {
   key: string        // code + " / " + model

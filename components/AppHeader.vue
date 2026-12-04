@@ -79,9 +79,13 @@
 
       <!-- Desktop Actions (Language & Theme) -->
       <div class="hidden lg:flex items-center gap-4">
-        <NuxtLink :to="localePath('/quote')" class="flex items-center gap-2 border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-1.5 font-bold text-sm hover:border-primary transition whitespace-nowrap" :aria-label="(locale === 'ar' ? 'طلب العرض، ' : 'Quote request, ') + quoteCount">
+        <!-- Gold-mining pages, or models already picked: the mining request with its count. Elsewhere: the Qatar request page. -->
+        <NuxtLink v-if="miningQuote" :to="localePath('/gold-mining/quote')" class="flex items-center gap-2 border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-1.5 font-bold text-sm hover:border-primary transition whitespace-nowrap" :aria-label="(locale === 'ar' ? 'طلب العرض، ' : 'Quote request, ') + quoteCount">
           {{ locale === 'ar' ? 'طلب العرض' : 'Quote' }}
           <span class="min-w-[22px] h-[22px] px-1.5 rounded-full bg-primary text-[#191919] inline-flex items-center justify-center font-display text-xs font-bold">{{ quoteCount }}</span>
+        </NuxtLink>
+        <NuxtLink v-else :to="localePath('/quote')" class="flex items-center gap-2 border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-1.5 font-bold text-sm hover:border-primary transition whitespace-nowrap">
+          {{ locale === 'ar' ? 'اطلب عرض سعر' : 'Request a quote' }}
         </NuxtLink>
         <!-- Gold-mining pages: export buyers get WhatsApp, not an on-site appointment in Qatar -->
         <a v-if="isMiningPage" :href="miningWa" target="_blank" rel="noopener" data-wa="header" class="flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5b] text-[#0b2e17] font-bold py-2 px-5 rounded-xl transition">
@@ -113,7 +117,7 @@
       </div>
 
       <!-- Mobile quote request -->
-      <NuxtLink :to="localePath('/quote')" class="lg:hidden relative ms-auto me-1 w-11 h-11 flex items-center justify-center text-gray-700 dark:text-gray-200 z-50" :aria-label="(locale === 'ar' ? 'طلب العرض، ' : 'Quote request, ') + quoteCount">
+      <NuxtLink :to="localePath(miningQuote ? '/gold-mining/quote' : '/quote')" class="lg:hidden relative ms-auto me-1 w-11 h-11 flex items-center justify-center text-gray-700 dark:text-gray-200 z-50" :aria-label="miningQuote ? (locale === 'ar' ? 'طلب العرض، ' : 'Quote request, ') + quoteCount : (locale === 'ar' ? 'اطلب عرض سعر' : 'Request a quote')">
         <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 2h3v14H5V6h3z" /><path d="M9 11h6M9 15h4" /></svg>
         <span v-if="quoteCount" class="absolute top-0.5 end-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-primary text-[#191919] text-[11px] font-bold inline-flex items-center justify-center">{{ quoteCount }}</span>
       </NuxtLink>
@@ -151,6 +155,9 @@ const quoteCount = computed(() => quoteCart.count.value)
 
 // Gold-mining pages: WhatsApp instead of "Book Appointment" (mining-campaign request, 3 Dec 2026)
 const isMiningPage = useIsMiningPage()
+// The quote button opens the mining request on mining pages or once models are picked, the Qatar page otherwise
+// (the count comes from localStorage after hydration, so the server always renders the plain Qatar button there).
+const miningQuote = computed(() => isMiningPage.value || quoteCount.value > 0)
 const miningWa = computed(() => whatsappLink(locale.value === 'ar'
   ? 'السلام عليكم، أريد الاستفسار عن معدات تعدين الذهب.'
   : 'Hello, I would like to ask about gold mining equipment.'))

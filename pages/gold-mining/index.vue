@@ -23,7 +23,7 @@
                 : 'Through an international network of specialized manufacturers, Bestolex provides comprehensive gold mining equipment and solutions, from exploration and ore extraction to processing, recovery and gold refining, supported by spare parts, consumables and technical assistance.' }}
             </p>
             <div class="flex flex-wrap gap-3">
-              <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'ابدأ طلب عرض سعر' : 'Start a quote request' }}</NuxtLink>
+              <NuxtLink :to="localePath('/gold-mining/quote')" class="gm-btn-gold">{{ isAr ? 'ابدأ طلب عرض سعر' : 'Start a quote request' }}</NuxtLink>
               <a :href="waLink" target="_blank" rel="noopener" data-wa="quote" class="gm-btn-ghost" :aria-label="isAr ? 'تواصل عبر واتساب على الرقم +974 5150 5014' : 'WhatsApp +974 5150 5014'">
                 {{ isAr ? 'واتساب' : 'WhatsApp' }} <span dir="ltr">+974 5150 5014</span>
               </a>
@@ -165,7 +165,7 @@
         <div class="flex-[1_1_320px] flex flex-col gap-[18px] items-start">
           <h2 class="m-0 font-display font-bold text-[30px] md:text-[38px] leading-[1.25]">{{ isAr ? 'اطلب عرض السعر في ثلاث خطوات' : 'Request a quote in three steps' }}</h2>
           <p class="m-0 text-[17px] md:text-[18px] leading-[1.8] text-[#444545] dark:text-gray-300">{{ isAr ? 'طلب واحد يجمع موديلات من مراحل مختلفة، ومن قسم حلول الطاقة أيضاً.' : 'One request can hold models from different stages, and from the energy section too.' }}</p>
-          <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'ابدأ طلب عرض سعر' : 'Start a quote request' }}</NuxtLink>
+          <NuxtLink :to="localePath('/gold-mining/quote')" class="gm-btn-gold">{{ isAr ? 'ابدأ طلب عرض سعر' : 'Start a quote request' }}</NuxtLink>
         </div>
         <div class="flex-[2_1_560px] flex flex-col gap-10">
           <ol class="list-none m-0 p-0 grid gap-7 grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))]">

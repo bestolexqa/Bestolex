@@ -422,7 +422,7 @@ const submit = async () => {
         isQuoteRequest: true
       }
     })
-    trackLead({ formName: 'sourcing_request', requestType: 'sourcing' })
+    trackLead({ formName: 'sourcing_request', requestType: 'sourcing', section: 'sourcing' })
     statusOk.value = true
     const ref_ = res?.requestId ? t(` رقم الطلب: ${res.requestId}.`, ` Request number: ${res.requestId}.`) : ''
     status.value = t('وصل طلبك.', 'Your request has arrived.') + ref_ + t(' سنتواصل معك قريباً، وإن كانت لديك مرفقات فأرسلها على واتساب +974 5150 5014.', ' We will contact you soon; if you have attachments, send them on WhatsApp +974 5150 5014.')
