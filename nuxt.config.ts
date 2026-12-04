@@ -1,4 +1,5 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { join } from 'node:path'
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
   srcDir: '.', // Use root directory for app files
@@ -96,7 +97,20 @@ export default defineNuxtConfig({
     '@nuxtjs/tailwindcss',
     '@nuxtjs/i18n',
     '@vueuse/nuxt',
-    '@nuxt/image'
+    '@nuxt/image',
+    // The built stylesheet, bundled into the server so server/plugins/inline-entry-css.ts can put it
+    // in a <style> tag (mobile speed, 4 Dec 2026). Nitro bundles the server after the client build
+    // has written this folder; only the entry stylesheet is taken.
+    (_options, nuxt) => {
+      nuxt.hook('nitro:config', (nitroConfig) => {
+        nitroConfig.serverAssets ||= []
+        nitroConfig.serverAssets.push({
+          baseName: 'entry-css',
+          dir: join(nuxt.options.buildDir, 'dist/client', nuxt.options.app.buildAssetsDir),
+          pattern: 'entry.*.css'
+        })
+      })
+    }
   ],
   image: {
     format: ['webp', 'avif', 'jpeg', 'png'],

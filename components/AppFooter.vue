@@ -4,7 +4,7 @@
       <!-- Brand, registration and agency (structure of 2 Dec 2026) -->
       <div class="col-span-2 lg:col-span-3">
         <div class="mb-4">
-          <NuxtImg src="/logo-dark-transparent.png" alt="Bestolex Logo" class="h-12 object-contain" format="webp" loading="lazy" />
+          <img src="/logo-dark-header.webp" width="300" height="162" alt="Bestolex Logo" class="h-12 w-auto object-contain" loading="lazy" decoding="async">
         </div>
         <p class="text-sm text-gray-400 leading-relaxed">{{ isMiningPage ? t.aboutMining : t.about }}</p>
         <div class="space-y-3 mt-6 text-sm">
