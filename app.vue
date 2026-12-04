@@ -78,8 +78,5 @@ useHead(() => ({
 }))
 </script>
 
-<style>
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-</style>
+<!-- Tailwind comes from @nuxtjs/tailwindcss in entry.css. A <style> block here inlined the whole
+     framework a second time into every page (94 KB of HTML), so it was removed (mobile LCP, 4 Dec 2026). -->

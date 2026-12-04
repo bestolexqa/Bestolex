@@ -2,6 +2,7 @@
   <div class="gm bg-white dark:bg-gray-900 text-[#191919] dark:text-white" :dir="isAr ? 'rtl' : 'ltr'">
     <!-- Hero: approved board "1 · صفحة قسم تعدين الذهب" -->
     <section class="ct-gold text-white gm-cut-64">
+      <GmContour />
       <div class="flex flex-wrap items-stretch min-h-[600px] lg:min-h-[680px]">
         <div class="gm-hero-copy flex-[1_1_520px] flex flex-col justify-center">
           <div class="max-w-[580px] flex flex-col gap-[26px]">
@@ -119,6 +120,7 @@
 
     <!-- Support sections -->
     <section class="ct-gold text-white">
+      <GmContour />
       <div class="max-w-[1200px] mx-auto px-6 py-16 md:py-[88px] flex flex-col gap-9">
         <div class="flex flex-col gap-3 max-w-[680px]">
           <h2 class="m-0 font-display font-bold text-[32px] md:text-[42px] leading-[1.2]">{{ isAr ? 'الأقسام المساندة' : 'Support sections' }}</h2>
@@ -187,6 +189,7 @@
          site (Incoterms, payment shares, warranty months, offer validity); they stay internal and in each quotation.
          Only the payment notice stays (it protects buyers from fraud). Mercury is not mentioned on the site (owner, 12:35). -->
     <section class="ct-gold text-white" aria-labelledby="gm-export">
+      <GmContour />
       <div class="max-w-[1200px] mx-auto px-6 py-16 md:py-[88px] flex flex-wrap gap-10 md:gap-14 items-start">
         <div class="flex-[1_1_360px] flex flex-col gap-[18px]">
           <h2 id="gm-export" class="m-0 font-display font-bold text-[30px] md:text-[38px] leading-[1.25]">{{ isAr ? 'الشحن والدعم الفني' : 'Shipping and technical support' }}</h2>
