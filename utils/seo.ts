@@ -26,8 +26,8 @@ export const BUSINESS = {
     'https://www.facebook.com/Bestolex'
   ],
   // One-sentence entity definition reused in Organization/LocalBusiness so every engine reads the same facts.
-  descriptionEn: 'Bestolex Trading of Heavy Equipment and Machinery W.L.L. is a Qatari company in Doha, the exclusive SAB TECH agent in Qatar and an authorised distributor for several international manufacturers under written authorisation letters. It supplies, installs and maintains loading and warehouse systems, waste and recycling equipment, perimeter protection and industrial doors, provides energy solutions, sources any equipment on request, and supplies gold-mining and energy equipment to the Middle East and Africa.',
-  descriptionAr: 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) شركة قطرية في الدوحة، والوكيل الحصري لمنتجات ساب تك في قطر، وموزّع معتمد لعدد من المصانع العالمية بخطابات تفويض مكتوبة. تورّد وتركّب وتصون أنظمة التحميل والمستودعات ومعدات النفايات وإعادة التدوير والحماية المحيطية والأبواب الصناعية، وتقدّم حلول الطاقة، وتورّد أي معدة حسب الطلب، ومعدات تعدين الذهب والطاقة للشرق الأوسط وأفريقيا.',
+  descriptionEn: 'Bestolex Trading of Heavy Equipment and Machinery W.L.L. is a Qatari company in Doha and the exclusive SAB TECH agent in Qatar. It supplies, installs and maintains loading and warehouse systems, waste and recycling equipment, perimeter protection and industrial doors, provides energy solutions, sources any equipment on request, and supplies gold-mining and energy equipment to the Middle East and Africa.',
+  descriptionAr: 'بيستوليكس لتجارة الآلات والمعدات الثقيلة (ذ.م.م) شركة قطرية في الدوحة، والوكيل الحصري لمنتجات ساب تك في قطر. تورّد وتركّب وتصون أنظمة التحميل والمستودعات ومعدات النفايات وإعادة التدوير والحماية المحيطية والأبواب الصناعية، وتقدّم حلول الطاقة، وتورّد أي معدة حسب الطلب، ومعدات تعدين الذهب والطاقة للشرق الأوسط وأفريقيا.',
   knowsAbout: [
     'Dock levelers', 'Dock shelters', 'Scissor lift tables', 'Cargo lifts',
     'Cardboard balers', 'Waste compactors', 'Recycling equipment',

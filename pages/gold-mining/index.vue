@@ -19,8 +19,8 @@
             </h1>
             <p class="m-0 text-[17px] md:text-[19px] leading-[1.8] text-[#D4D5D5] max-w-[520px]">
               {{ isAr
-                ? 'آلات وقطع غيار ومستهلكات لكل مرحلة في خط إنتاج الذهب، للمعدّنين وشركات التعدين في الشرق الأوسط وأفريقيا. نعمل مع شبكة دولية من المصانع المتخصصة، ونحن موزّع معتمد لعدد منها بخطابات تفويض مكتوبة نرسلها عند الطلب.'
-                : 'Machines, spare parts and consumables for every stage of the gold production line, for miners and mining companies in the Middle East and Africa. We work with an international network of specialised manufacturers and are an authorised distributor for several of them, under written authorisation letters available on request.' }}
+                ? 'نعمل مع شبكة دولية من المصانع والمصنّعين المتخصصين لتوفير حلول ومعدات تعدين الذهب، من التنقيب واستخراج الخام إلى المعالجة والاستخلاص وصب السبائك، إلى جانب قطع الغيار والمستهلكات والدعم الفني.'
+                : 'Through an international network of specialized manufacturers, Bestolex provides comprehensive gold mining equipment and solutions, from exploration and ore extraction to processing, recovery and gold refining, supported by spare parts, consumables and technical assistance.' }}
             </p>
             <div class="flex flex-wrap gap-3">
               <NuxtLink :to="localePath('/quote')" class="gm-btn-gold">{{ isAr ? 'ابدأ طلب عرض سعر' : 'Start a quote request' }}</NuxtLink>
