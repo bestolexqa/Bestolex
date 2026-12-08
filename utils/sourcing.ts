@@ -25,8 +25,8 @@ export const SOURCING_SECTORS: SourcingSector[] = [
     icon: 'construction',
     ar: 'المقاولات والبناء',
     en: 'Contracting and construction',
-    itemsAr: ['السقالات', 'خلاطات الخرسانة وهزازاتها', 'محطات خلط الخرسانة', 'مكائن البلوك', 'روافع المواد', 'معدات الطرق، والمعدات الثقيلة عند الطلب'],
-    itemsEn: ['Scaffolding', 'Concrete mixers and vibrators', 'Concrete batching plants', 'Block making machines', 'Material hoists', 'Road equipment, and heavy equipment on request']
+    itemsAr: ['السقالات', 'خلاطات الخرسانة وهزازاتها', 'محطات خلط الخرسانة', 'مكائن البلوك', 'مكائن الإنترلوك (بلاط الأرصفة)', 'روافع المواد', 'معدات الطرق، والمعدات الثقيلة عند الطلب'],
+    itemsEn: ['Scaffolding', 'Concrete mixers and vibrators', 'Concrete batching plants', 'Block making machines', 'Interlock machines (paving blocks)', 'Material hoists', 'Road equipment, and heavy equipment on request']
   },
   {
     id: 'spare-parts',
