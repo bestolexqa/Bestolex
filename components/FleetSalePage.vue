@@ -27,7 +27,7 @@
               <img
                 :src="hero.src"
                 :srcset="heroSrcset"
-                sizes="(min-width: 1280px) 680px, (min-width: 1024px) 56vw, calc(100vw - 2.5rem)"
+                :sizes="heroSizes"
                 :width="hero.w"
                 :height="hero.h"
                 :alt="t(hero.alt)"
@@ -171,7 +171,7 @@
                 <th scope="col" class="fl-sticky align-bottom text-sm font-bold text-[color:var(--fl-muted)]">{{ isAr ? 'المواصفة' : 'Specification' }}</th>
                 <th v-for="u in units" :key="u.key" scope="col" class="align-bottom">
                   <div class="flex flex-col items-start gap-2 pb-1">
-                    <img :src="thumbOf(u.card)" alt="" width="72" height="72" class="fl-plate w-16 h-16 rounded-lg bg-white border border-[color:var(--fl-line)] object-contain" loading="eager" decoding="async">
+                    <img :src="thumbOf(u.card)" alt="" width="72" height="72" class="fl-plate w-16 h-16 rounded-lg bg-white border border-[color:var(--fl-line)] object-contain" loading="lazy" decoding="async">
                     <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="font-display text-lg font-bold text-[color:var(--fl-ink)] hover:text-[color:var(--fl-gold-ink)]">{{ t(u.label) }}</a>
                     <a :href="unitPath(u.number)" @click.prevent="openUnit(u.number)" class="text-xs font-bold text-[color:var(--fl-muted)] underline underline-offset-4 hover:text-[color:var(--fl-ink)]">{{ isAr ? 'صفحة الشاحنة' : 'Truck page' }}</a>
                     <a v-if="u.brochure" :href="u.brochure.url" target="_blank" rel="noopener" @click="trackBrochure(u)" class="text-xs font-bold text-[color:var(--fl-muted)] underline underline-offset-4 hover:text-[color:var(--fl-ink)]">{{ isAr ? 'البروشور (PDF)' : 'Brochure (PDF)' }}</a>
@@ -480,6 +480,7 @@ const t = (v) => (v && typeof v === 'object' ? (v[loc.value] ?? v.ar ?? '') : (v
 const fleet = computed(() => props.product.fleet)
 const units = computed(() => fleet.value.units || [])
 const hero = computed(() => fleet.value.hero || null)
+const heroSizes = '(min-width: 1280px) 680px, (min-width: 1024px) 56vw, calc(100vw - 2.5rem)'
 const heroSrcset = computed(() => (hero.value?.widths || []).map(w => `${hero.value.pattern.replace('{w}', w)} ${w}w`).join(', '))
 const faq = computed(() => props.product.faq?.[loc.value] || [])
 const NR = ['Not recorded', 'غير مسجّل']
@@ -487,7 +488,7 @@ const isNR = (v) => NR.includes(String(v || '').trim())
 
 const heroLine = computed(() => isAr.value
   ? 'أربع شاحنات وقود طيران لـ Jet A / Jet A-1 عملت في مطار حمد الدولي. موجودة في الدوحة ومتاحة للمعاينة، وتُباع منفردة أو مجتمعة، ونشحنها إلى أي دولة.'
-  : 'Four aviation fuel trucks for Jet A / Jet A-1 that served at Hamad International Airport. They are in Doha, open to inspection, sold singly or together, and shipped to any country.')
+  : 'Four refueler trucks (aviation fuel trucks) for Jet A / Jet A-1 that served at Hamad International Airport. They are in Doha, open to inspection, sold singly or together, and shipped to any country.')
 
 // Hour meter as on the truck: five drums, plus the tenths drum when the reading has one.
 const meterDigits = (u) => {
@@ -592,7 +593,14 @@ onMounted(() => {
 onUnmounted(() => window.removeEventListener('keydown', onKey))
 
 // On phones this page has its own action bar, so the site's floating buttons step aside.
-useHead({ bodyAttrs: { class: 'fleet-landing' } })
+// The hero photo is the LCP element and sits ~250 KB into the HTML (header and inline CSS come first), so it
+// is preloaded from <head> with the same srcset the <img> uses (mobile LCP on the Ads landing page, 8 Dec 2026).
+useHead({
+  bodyAttrs: { class: 'fleet-landing' },
+  link: hero.value
+    ? [{ key: 'preload-fleet-hero', rel: 'preload', as: 'image', href: hero.value.src, imagesrcset: heroSrcset.value, imagesizes: heroSizes, fetchpriority: 'high' }]
+    : []
+})
 
 const cellClass = (r, vi, v) => {
   if (r.best === vi) return 'is-best'

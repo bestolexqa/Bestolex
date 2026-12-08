@@ -116,6 +116,32 @@
       </div>
     </section>
 
+    <!-- Car wash machines -->
+    <section id="car-wash" class="py-16 md:py-20">
+      <div class="container mx-auto px-4 md:px-8 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5">
+          <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">{{ t('مكائن غسيل السيارات', 'Car wash machines') }}</h2>
+          <p class="text-lg leading-relaxed text-slate dark:text-gray-300 mb-4">
+            {{ t('لمحطات الغسيل ومراكز الخدمة والمجمعات والفنادق: نبحث عن مكائن غسيل السيارات المناسبة لحجم عملك ونشتريها لك من مصانع حول العالم، ثم نتولى الشحن والتخليص الجمركي والتركيب والتشغيل وتدريب العاملين وقطع الغيار في قطر.',
+                 'For car wash stations, service centres, compounds and hotels: we look for the car wash machines that fit the size of your business and buy them from factories around the world, then handle shipping, customs clearance, installation, commissioning, staff training and spare parts in Qatar.') }}
+          </p>
+          <a href="#request" class="inline-flex items-center gap-2 bg-primary text-[#191919] font-bold px-6 py-3 rounded-lg hover:bg-[#f2b02a] transition">
+            {{ t('اطلب عرضاً لمكائن الغسيل', 'Request a car wash quote') }}
+          </a>
+        </div>
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+          <article v-for="m in carWashTypes" :key="m.en" class="border border-line dark:border-gray-700 rounded-2xl p-5">
+            <h3 class="font-display text-lg font-bold mb-1.5">{{ t(m.ar, m.en) }}</h3>
+            <p class="text-sm text-slate dark:text-gray-400 leading-relaxed">{{ t(m.dar, m.den) }}</p>
+          </article>
+          <p class="sm:col-span-2 text-sm text-slate dark:text-gray-400 leading-relaxed">
+            {{ t('لنحدد الموديل المناسب أخبرنا بعدد السيارات في اليوم، ونوع المركبات (سيارات صغيرة أو دفع رباعي أو حافلات)، والمساحة المتاحة، والماء والكهرباء المتوفرين في الموقع.',
+                 'To pick the right model, tell us how many vehicles you wash per day, the vehicle types (cars, SUVs or buses), the space available and the water and power supply on site.') }}
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- Request size -->
     <section class="py-16 md:py-20">
       <div class="container mx-auto px-4 md:px-8">
@@ -370,10 +396,20 @@ const needs = [
   { ar: 'صور الآلة الحالية ولوحة بياناتها، إن كنت تستبدلها أو تطلب لها قطع غيار.', en: 'Photos of the current machine and its nameplate, if you are replacing it or need parts for it.' }
 ]
 
+const carWashTypes = [
+  { ar: 'مكائن غسيل أوتوماتيكية بالفرش', en: 'Automatic brush car wash machines', dar: 'تتحرك على السيارة الواقفة، لمحطات الغسيل والمجمعات.', den: 'Move over the parked car, for car wash stations and compounds.' },
+  { ar: 'أنفاق الغسيل', en: 'Car wash tunnels', dar: 'خط غسيل بسير ناقل للمحطات كثيرة الحركة.', den: 'A conveyor wash line for high-traffic stations.' },
+  { ar: 'مكائن الغسيل بدون لمس', en: 'Touchless car wash machines', dar: 'غسيل بالماء المضغوط والمنظفات دون فرش.', den: 'High-pressure water and detergent, no brushes.' },
+  { ar: 'محطات الغسيل الذاتي', en: 'Self-service wash bays', dar: 'مواقف غسيل يخدم فيها العميل نفسه بمسدس الضغط.', den: 'Bays where the customer washes the car with a pressure gun.' },
+  { ar: 'مكائن الغسيل بالبخار', en: 'Steam car cleaners', dar: 'تنظيف بالبخار للمقاعد والمحرك والأماكن الضيقة.', den: 'Steam cleaning for seats, engines and tight spots.' },
+  { ar: 'المجففات وتدوير المياه', en: 'Dryers and water recycling', dar: 'مجففات هواء، وأنظمة تعيد استخدام ماء الغسيل.', den: 'Air dryers and systems that reuse the wash water.' }
+]
+
 const faq = [
   { q: { ar: 'ما هي خدمة التوريد حسب الطلب؟', en: 'What is the sourcing on request service?' }, a: { ar: 'خدمة شراء وتوريد للغير من بيستوليكس في الدوحة: نشتري لك أي آلة أو معدة أو جهاز أو قطع غيار لا تجدها في السوق المحلي، من مصانع حول العالم، ونتولى الفحص والشحن والتخليص الجمركي والتركيب والتدريب والصيانة في قطر.', en: "A procurement service from Bestolex in Doha: we buy, on your behalf, any machine, equipment, device or spare part you can't find locally, from factories around the world, and handle inspection, shipping, customs clearance, installation, training and maintenance in Qatar." } },
   { q: { ar: 'ما الفرق بينها وبين منتجات بيستوليكس؟', en: "How is it different from Bestolex's own products?" }, a: { ar: 'منتجاتنا في الأقسام الخمسة (أنظمة التحميل، والنفايات وإعادة التدوير، والحماية المحيطية، والأبواب الصناعية، وحلول الطاقة) نوردها بصفتنا وكلاء وموزّعين. والتوريد حسب الطلب لكل ما عدا ذلك، في أي نشاط.', en: 'Our products in the five sections (loading systems, waste and recycling, perimeter protection, industrial doors and energy solutions) we supply as agents and distributors. Sourcing on request covers everything else, for any activity.' } },
-  { q: { ar: 'هل تورّدون السقالات وخلاطات الخرسانة ومعدات المقاولين؟', en: 'Do you supply scaffolding, concrete mixers and contractor equipment?' }, a: { ar: 'نعم: السقالات، وخلاطات الخرسانة وهزازاتها، ومحطات الخلط، ومكائن البلوك، وروافع المواد، ومعدات الطرق، والمعدات الثقيلة عند الطلب.', en: 'Yes: scaffolding, concrete mixers and vibrators, batching plants, block making machines, material hoists, road equipment, and heavy equipment on request.' } },
+  { q: { ar: 'هل تورّدون السقالات وخلاطات الخرسانة ومعدات المقاولين؟', en: 'Do you supply scaffolding, concrete mixers and contractor equipment?' }, a: { ar: 'نعم: السقالات، وخلاطات الخرسانة وهزازاتها، ومحطات الخلط، ومكائن البلوك والإنترلوك، وروافع المواد، ومعدات الطرق، والمعدات الثقيلة عند الطلب.', en: 'Yes: scaffolding, concrete mixers and vibrators, batching plants, block making and interlock machines, material hoists, road equipment, and heavy equipment on request.' } },
+  { q: { ar: 'هل تورّدون مكائن غسيل السيارات لمحطات الغسيل؟', en: 'Do you supply car wash machines for car wash stations?' }, a: { ar: 'نعم، حسب الطلب: مكائن الغسيل الأوتوماتيكية بالفرش، وأنفاق الغسيل، ومكائن الغسيل بدون لمس، ومحطات الغسيل الذاتي، ومكائن البخار، والمجففات وأنظمة تدوير المياه. نشتريها من مصانع حول العالم، ونتولى الشحن والتخليص الجمركي والتركيب والتشغيل وقطع الغيار في قطر.', en: 'Yes, on request: automatic brush car wash machines, wash tunnels, touchless machines, self-service bays, steam cleaners, dryers and water recycling systems. We buy them from factories around the world and handle shipping, customs clearance, installation, commissioning and spare parts in Qatar.' } },
   { q: { ar: 'هل توفّرون قطع غيار لآلات لم نشترها منكم؟', en: "Do you supply parts for machines we didn't buy from you?" }, a: { ar: 'نعم. أرسل لوحة بيانات الآلة ورقم الموديل وصورة القطعة، ونبحث عن القطعة الأصلية أو البديل المتوافق.', en: 'Yes. Send the nameplate, model number and a photo of the part, and we find the original part or a compatible alternative.' } },
   { q: { ar: 'هل تورّدون خطوط إنتاج كاملة لمصنع جديد؟', en: 'Do you supply complete production lines for a new factory?' }, a: { ar: 'نعم. نحدد معك الطاقة الإنتاجية والمساحة والكهرباء، ونورّد آلات الخط متوافقة مع بعضها، ثم نركّبها ونشغّلها وندرّب الفريق.', en: 'Yes. We agree the capacity, space and power with you, supply the line\'s machines to work together, then install, commission and train the team.' } },
   { q: { ar: 'هل تورّدون مكائن للورش: الحدادة واللحام والنجارة والخياطة؟', en: 'Do you supply machines for workshops: metalwork, welding, carpentry and tailoring?' }, a: { ar: 'نعم، آلة واحدة أو تجهيز الورشة كاملة: مكائن لحام ومخارط ومكابس ثني ومقصات وقطع بالليزر والبلازما، ومناشير ومكائن CNC للخشب، ومكائن خياطة وتطريز صناعية، وضواغط هواء.', en: 'Yes, a single machine or a full workshop: welding machines, lathes, press brakes, shears, laser and plasma cutting, saws and CNC routers for wood, industrial sewing and embroidery machines, and air compressors.' } },
